@@ -1,0 +1,137 @@
+Rule 4. TERRAIN AND THE MAPBOARD
+
+ 4. TERRAIN AND THE MAPBOARD 
+ 4.1 THE MAPBOARDS 
+
+ 4.2 GRID COORDINATES 
+
+ 4.3 FRONT BOUNDARIES 
+
+ 4.4 UNPLAYABLE HEXES 
+
+ 4.5 LAND AND SEA HEXES 
+
+ 4.6 MAPBOARD FEATURES 
+
+ 4.7 ISLANDS 
+
+ 4.8 TERRAIN EFFECTS 
+
+ -->
+ 4.1 THE MAPBOARDS: 
+
+ 4.11 GENERAL DESCRIPTION: The A World at War European mapboard consists of a map of Europe, North Africa and the Middle East. The A World at War Pacific theater mapboard consists of a map of Asia and parts of the Pacific and Indian Oceans.
+
+ 4.12 HEXES: Superimposed over both mapboards is a hexagonal grid, which is used to determine movement. The Pacific mapboard covers approximately four times the area of the European mapboard, and as such, movement rates differ between the two maps.
+
+ 4.13 FEATURES CONFORM TO HEX GRID: National borders (black dashed lines) and geographical features have been rationalized to conform to the hexagonal grid.
+
+ 4.14 UNIQUE TERRAIN: Each theater mapboard has unique terrain: only the European theater has Qattara terrain, and only the Pacific theater has jungle, Himalayan and outback terrain. Mountains, forest and swamps also have different effects in the two theaters in certain instances.
+
+ 4.2 GRID COORDINATES: 
+
+ 4.21 GRID COORDINATES: Each hex of the hex grid superimposed over either mapboard may be located by a specific grid coordinate reference. Thus on the European mapboard Lisbon is V8, Marrakech is EE2, Dublin is H22, Rome is Y22, Berlin is L31, Helsinki is D41, Moscow is H47 and Perm is D61; and on the Pacific mapboard, Tokyo is L32, Manila is W21 and Pearl Harbor is P53.
+
+ 4.3 FRONT BOUNDARIES: 
+
+ 4.31 FRONT BOUNDARIES: Solid red front boundaries separate each mapboard into three fronts. The European mapboard consists of the eastern, western and Mediterranean fronts. The Pacific mapboard consists of the Pacific, Asian and Southeast Asian fronts. Fronts are significant with respect to a variety of situations such as weather and the conduct of offensive operations.
+
+ 4.4 UNPLAYABLE HEXES: 
+
+ 4.41 UNPLAYABLE HEXES: Solid gray areas on the edges of the board are not playable and are impassable to all units, including air and naval units, except where explicitly permitted (see 21.217 for off-board naval movement). Swiss hexes are impassable to ground and air units. The middle four outback hexes are impassable to ground (but not air) units. All other hexes are playable (see 4.43 for impassable hexsides).
+
+ 4.42 GRAY HEX FRAGMENTS AND ISLANDS: Any completely gray land mass is impassable to ground units. Such areas are included on the mapboard for aesthetic purposes only. Thus areas such as the islands east of Athens (DD28 and CC28) do not exist for game purposes. Similarly, gray land fragments are ignored for game purposes. F33 is not considered a one-hex island ( 4.73 ), even though the G32 portion of the island is unplayable.
+
+ 4.43 IMPASSABLE HEXSIDES: Ground movement, ZoCs, combat, redeployment and the tracing of supply lines are not allowed across all-Qattara hexsides (NN25-NN26 and MM26-NN26), all-Himalayan hexsides and all-outback hexsides (the hexsides of all outback hexes along the southern edge of the mapboard and the interior hexsides of the middle four outback hexes). This prohibition does not apply to air operations.
+
+ 4.5 LAND AND SEA HEXES: 
+
+ 4.51 LAND/SEA HEXES: Land terrain is defined as the area inside the shoreline bordering all bodies of water. Hexsides must have land on both sides to allow normal ground movement or combat across them. Similarly, sea hexsides are defined as any hexside having blue on both sides of the hexside, provided the blue is not solely attributable to a river. Naval movement is allowed only across sea hexsides. (EXCEPTION: The Suez canal). Where the red front boundary follows a coastline it is treated as sea for the purposes of this rule.
+
+ 4.52 PARTIAL SEA HEXES: Hexes which are partially sea and partially land are considered both land and sea for all purposes. Naval movement into and out of a partial sea hex is permitted unless land in the hex extends to the edge of the hex so as to block such movement. The dark blue outline around land represents water, and therefore allows naval movement and blocks land movement when it extends to the edge of a hex. For example, on the European mapboard, naval movement is permitted between hexes C27-C28 (northern Scotland) and through hexes CC17-DD17-EE17 (near Tunis) and DD26-EE26-FF26 (near Greece), because the peninsulas in DD17 and EE26 do not extend to the hex boundaries so as to block such movement; on the Pacific mapboard, naval movement is permitted between hexes R23 and R24 (the northern end of Formosa) and between hexes S22 and S23 (the southern end of Formosa). Q&A 
+
+ 4.53 LAKES: Lakes which do not completely cover a hexside have no effect on play and are included on the mapboard for aesthetic purposes only.
+
+ 4.6 MAPBOARD FEATURES: 
+
+ 4.61 URBAN AREAS: 
+
+ 4.611 CITIES: The terms "city" and "cities" include capitals, ports and capital-ports.
+
+ 4.612 CAPITALS: Capitals are cities designated by a star, including those in colonies. Capitals may not be selected for attrition occupation ( 14.6 ). Infantry and replacement units defending in capitals are not subject to a negative DM when attacked by exploiting armor ( 15.33A ) or when subject to a "7" or higher winter effect ( 15.33H ). See 30.2 for details of capitals as supply sources.
+
+ 4.613 OBJECTIVES: Objectives are one-hex islands whose names are printed in red and cities whose names and icons are printed in red. Objectives may not be selected for attrition occupation ( 14.6 ). Infantry and replacement units defending in objectives are not subject to a negative DM when attacked by exploiting armor ( 15.33A ) or when subject to a "7" or higher winter effect ( 15.33H ). Objectives are used for SRs ( 28.6 ).
+
+ 4.614 PORTS: Ports are cities designated by a non-solid circle. Ports may base naval units ( 21.11 ). Brindisi is on the east coast of AA25; naval units may traverse it only via the easternmost of the two water areas within the hex. Similarly, Rosyth (F26) is on the east coast of Scotland, Plymouth (K21) is on the southern coast of its peninsula, Lorient (Nl9) is on the southwest coast of its peninsula and Famagusta (GG34) is on the southeast coast of Cyprus.
+
+ 4.615 CAPITAL-PORTS: Capital-ports are cities designated by a star inside a circle. Capital-ports function as both a port and a capital. The comprehensive list of capital-ports in the game is Algiers, Athens, Helsinki, Lisbon, Oslo, Stockholm, Tripoli and Tunis in Europe; Balikpapan, Bangkok, Batavia, Kuching, Manila, Palembang, Rangoon, Saigon, Seoul, Singapore, Taipei and Tokyo in the Pacific.
+
+ 4.616 OTHER CITIES: Other cities, designated by black dots, have no military significance except for their ability to base air units ( 17.21 ) 
+ and their effect on air defense levels ( 23.42 , 
+ 26.461A ). Such cities have no effect on 
+ ground combat.
+
+ 4.62 FORTIFICATIONS AND FORTRESSES: See rule 32 .
+
+ 4.63 CROSSING ARROWS: Blue crossing arrows permit ground units to move or engage in offensive or attrition combat across all-water hexsides in either direction. In Europe, crossing arrows occur in Denmark (3), Scotland (1), the Turkish Straits (2), the strait of Kerch (1) and the strait of Messina (1). In the Pacific, crossing arrows occur in the Philippines (3), Japan (5) and Sakhalin (1).
+
+ 4.631 The water between land areas connected by crossing arrows is considered to be controlled by the neutral minor country or major power which controls those land areas, therefore air and naval activities over and through the water portion of such hexes are subject to restrictions.
+
+ 4.64 TERRAIN FILLS THE HEX: Sometimes terrain is printed over only a portion of a hex. Swamp, mountain, forest, jungle and jungle/mountain are considered to cover the entire land portion of any hex in which they appear, and therefore affect the DM for seaborne invasions and attacks across hexsides free of such terrain markings. Q&A 
+
+ 4.7 ISLANDS: 
+
+ 4.71 UNPLAYABLE ISLANDS: Islands shown in 
+dark blue are included on the board for aesthetic purposes only. Such islands are not playable, may not be invaded, and are not considered islands for game purposes. 
+
+ 4.72 INVADABLE HEXES: All one-hex islands, including Scapa Flow, I32 (the Danish island containing Copenhagen) and I31, but not the island at the northern tip of Denmark, are invadable. Larger islands may be invaded only at beach hexes. 
+
+ 4.73 ONE-HEX ISLANDS: An island covering more than one hex is not a one-hex island, even if only one hex of it is playable. 
+
+ 4.731 BASING AT ONE-HEX ISLANDS: One NAS may base on a one-hex island, regardless of how many air factors are also based on that island ( 18.13 ). Naval units may only base at one-hex islands which contain a port or port counter.
+
+ 4.732 SUPPLY AND NRs TO ONE-HEX ISLANDS: Supply may be traced to one-hex islands even if they do not contain a port or bridgehead ( 30.331B ). Units may also be NRed into and out of such islands ( 28.511 ).
+
+ 4.74 ISLAND GROUPS: A number of Pacific islands form groups, as follows:
+
+ A. Aleutian Islands (U.S.): Adak, Attu, Kiska, Unalaska, Umnak. 
+
+ B. Bismarck Archipelago (Britain): New Britain, New Ireland, Manus. 
+
+ C. Caroline Islands East (Japan): Oroluk, Ponape, Truk. 
+
+ D. Caroline Islands West (Japan): Palau, Ulithi, Woleai, Yap. 
+
+ E. Ellice Islands (Britain): Funafuti, Niulakita, Niutao. 
+
+ F. Fiji (Britain): Vanua Levu, Viti Levu. 
+
+ G. Gilbert Islands (Britain): Beru, Makin, Nauru, Tamana, Tarawa. 
+
+ H. Hawaiian Islands (U.S.): Hawaii, Kauai, Maui, Necker, Oahu. Midway is considered to be part of the Hawaiian Islands solely for the purpose of determining cumulative Japanese resistance modifiers.
+
+ I. Kurile Islands (Japan): Etorofu, Paramushiro, Uruppa. 
+
+ J. Marianas Islands (U.S. and Japan): Guam (U.S.), Saipan (Japan). 
+
+ K. Marshall Islands (Japan): Bikini, Eniwetok, Kwajalein, Majuro, Wotje. 
+
+ L. New Hebrides (Britain): Efate, Espiritu Santo. 
+
+ M. Society Islands (France): Bora Bora, Tahiti. 
+
+ N. Solomon Islands (Britain): Bougainville, Guadalcanal, New Georgia, San Cristobal, Santa Cruz, Santa Isabel.
+
+ 4.741 CONTROL OF ISLAND GROUPS: At the start of each scenario, each island group is controlled by a major power (EXCEPTION: In the campaign game, the Marianas are split between the U.S. and Japan). Once play begins, rule 29.71 governs the control of island groups. 
+
+ 4.75 TWO-HEX ISLANDS WITHOUT PORTS: For sea supply, sea transport, seaborne invasion and NR purposes, the beach hexes in New Ireland, Palawan and Halmahera are treated as ports. No bridgehead is required. This does not permit air or naval basing in these hexes or permit them to be used in support of naval operations. 
+
+ 4.8 TERRAIN EFFECTS: 
+
+ 4.81 GROUND MOVEMENT: The effects of terrain on ground movement are set out in rule 13.41 .
+
+ 4.82 ATTRITION: The effects of terrain on attrition combat are set out in rule 14.62 . 
+
+ 4.83 GROUND COMBAT: The effects of terrain on offensive ground combat are set out in rule 15.3 .
+
+ 4.84 TERRAIN EFFECTS CHART: The Terrain Effects Chart summarizes the effects of terrain features on movement and combat.

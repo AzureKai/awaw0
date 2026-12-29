@@ -1,0 +1,63 @@
+Rule 80. RESTRICTIONS ON CHINESE FORCES
+
+ 80. RESTRICTIONS ON CHINESE FORCES 
+ 80.1 CHINESE WAR EFFORT 
+
+ 80.2 ATTACKS AT LESS THAN 1:1 ODDS 
+
+ 80.3 GEOGRAPHICAL RESTRICTIONS 
+
+ 80.4 ADVERSE NATIONALIST CHINESE DMs 
+
+ 80.1 CHINESE WAR EFFORT: 
+
+ 80.11 RATIONALE FOR RESTRICTIONS: The Chinese war effort was hampered by Nationalist Chinese corruption, a Communist Chinese shortage of heavy weapons, and political and military infighting between Nationalist and Communist Chinese forces, which both spent considerable time and energy positioning themselves for a showdown after the war. These divisions accrued to Japan's benefit. These weaknesses are reflected in the following restrictions, which apply to the activities of both Nationalist and Communist Chinese forces.
+
+ 80.2 ATTACKS AT LESS THAN 1:1 ODDS: 
+
+ 80.21 PROHIBITED: Nationalist and Communist Chinese units may not carry out or assist in ground attacks at less than 1:1 odds (EXCEPTION: The Flying Tigers may participate in ground attacks by Western Allies units at less than 1:1 odds).
+
+ 80.3 GEOGRAPHICAL RESTRICTIONS: 
+
+ 80.31 NATIONALIST CHINA: 
+
+ A. GROUND UNITS: 
+
+ Until the second Allied player turn following the outbreak of war between Japan and Britain, Nationalist Chinese ground units may not move or make attrition and offensive attacks outside China unless the Chinese resistance level is +3 or more.
+
+ Starting in the second Allied player turn following the outbreak of war between Japan and Britain, Nationalist Chinese ground units may move and attack into the Southeast Asian front unless the Chinese resistance level is -1 or less.
+
+ Whether or not Japan and Britain are at war, Nationalist Chinese units may move and make attrition and offensive attacks outside China if the Chinese
+resistance level is +3 or more.
+
+ B. AIR UNITS: 
+
+ Chinese army air units: 
+ Starting in the second Allied player turn
+following the outbreak of war between Japan and Britain, Nationalist
+Chinese AAF may base and operate in the Southeast Asian Front
+unless the Chinese resistance level is -1 or less.
+ Flying Tigers: 
+ 
+ Starting in the Allied player turn following the outbreak of war
+between Japan and Britain, the Flying Tigers may base and
+operate in the Southeast Asian Front, regardless of the Chinese
+resistance level.
+ Starting in the second Allied player turn following the outbreak
+of war between Japan and Britain, the Flying Tigers may be lent
+to the U.S. if they are based on the Southeast Asian front.
+ 
+ Whether or not Japan and Britain are at war, Chinese and Flying
+Tiger air units may may base and operate outside China if the
+Chinese resistance level is +3 or more.
+ 
+ C. CHINESE AIRBASE PLACEMENT: Chinese airbases may not be placed outside of China unless the Chinese resistance level is +3 or more.
+
+ 80.32 COMMUNIST CHINA: Communist Chinese ground units may not move outside China or make attrition and offensive attacks against Japanese units outside China.
+
+ 80.33 WANGS: Wang infantry units may not move outside China and Manchuria or make attrition or offensive attacks against Allied units outside China
+and Manchuria.
+
+ 80.4 ADVERSE NATIONALIST CHINESE DMs: 
+
+ 80.41 Nationalist Chinese ground units outside China incur a -1 DM when attacked if the Chinese Resistance level is "0" or lower.

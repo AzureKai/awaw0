@@ -1,0 +1,56 @@
+Rule 87. WESTERN EUROPE
+
+ 87. WESTERN EUROPE 
+ 87.1 BELGIUM AND LUXEMBOURG 
+
+ 87.2 IRELAND 
+
+ 87.3 NETHERLANDS 
+
+ 87.4 PORTUGAL 
+
+ 87.5 SPAIN 
+
+ 87.1 BELGIUM AND LUXEMBOURG: 
+
+ 87.11 BELGIUM: Belgium is a neutral minor country worth 15 BRPs, with its capital in Brussels.
+
+ 87.12 LUXEMBOURG: Luxembourg is a neutral minor country worth 5 BRPs, with no capital.
+
+ 87.13 TREATED AS A SINGLE COUNTRY: Belgium and Luxembourg are treated as a single country for the following purposes:
+
+ A. Declarations of war, although a major power may declare war only on one or the other if it wishes ( 50.22A ).
+
+ B. Diplomacy.
+
+ C. Hex control force limits ( 82.32C ).
+
+ 87.2 IRELAND: 
+
+ 87.21 ULSTER: Northern Ireland (Ulster) is an integral part of Britain for all purposes.
+
+ 87.22 EIRE: Southern Ireland (Eire) is a neutral minor country with no BRP value for game purposes. Neither side may enter Eire without a declaration of war costing 10 BRPs.
+
+ 87.23 IRA PARTISANS: If the Allies declare war on Ireland, Germany may construct two partisans, at the rate of one per turn at the normal BRP cost, in any vacant Irish hex not in an Allied ZoC, regardless of which side controls the hex, and whether or not the Allies have conquered Ireland. Germany may also construct partisans in Ireland after a diplomatic result of "7" (one partisan) or "8" (two partisans) for Ireland. Axis partisans may not be constructed in Ulster, although they may move and attack into Ulster once they have been built. Britain loses one BRP each turn for each Irish partisan in or adjacent to Ulster at the end of an Allied combat phase ( 11.71A ). Britain may not attack partisans adjacent to Ulster without a declaration of war against Ireland. If Germany declares war on Ireland, all Irish partisans are immediately and permanently eliminated.
+
+ 87.24 SUBMARINE WARFARE EFFECTS: A "7" or greater diplomatic result for Ireland triggers covert Irish assistance to German U-boats, which increases the Axis Atlantic submarine warfare Strategic Warfare Combat dice roll by one ( 25.725 ). An Axis conquest of Ireland does not trigger this submarine warfare modifier. This result may be negated by a diplomatic result of "2" or "3-4" for Ireland or an Allied conquest of Ireland.
+
+ 87.3 NETHERLANDS: 
+
+ 87.31 NETHERLANDS: The Netherlands is a neutral minor country worth 10 BRPs, with its capital in The Hague.
+
+ 87.4 PORTUGAL: 
+
+ 87.41 PORTUGAL: Portugal is a neutral minor country with no units worth 5 BRPs, with its capital in Lisbon.
+
+ 87.42 EFFECT ON SUBMARINE WARFARE: If the Axis control and fully supply La Coruna, Vigo, Lisbon or Cadiz, Germany receives a favorable modifier for submarine warfare in the Atlantic ( 25.723 ). 
+
+ 87.43 IF PORTUGAL ATTACKED BY WESTERN ALLIES: If the Western Allies declare war on Portugal while Spain is neutral, Spain automatically associates with Germany in the diplomatic phase of the next Axis player turn unless the Axis achieve a "10+" diplomatic result for Spain in that diplomatic phase. 
+
+ 87.5 SPAIN: 
+
+ 87.51 SPAIN: Spain is a neutral minor country worth 30 BRPs, with capitals in Madrid and Tangier. Both capitals must be captured to conquer Spain; for all other purposes, such as supply ( 30.24 ), the mandatory deployment of a Spanish unit in its capital ( 82.54 ) and determining who receives the BRPs for Spain ( 83.3 ), Madrid is considered to be the only Spanish capital. Tangier, as a colonial capital, is a limited supply source ( 30.265 ).
+
+ 87.52 EFFECT ON SUBMARINE WARFARE: If the Axis control and fully supply La Coruna, Vigo, Lisbon or Cadiz, Germany receives a favorable modifier for submarine warfare in the Atlantic ( 25.723 ).
+
+ 87.53 IF PORTUGAL ATTACKED BY WESTERN ALLIES: If the Western Allies declare war on Portugal while Spain is neutral, Spain automatically associates with Germany in the diplomatic phase of the next Axis player turn unless the Axis achieve a "10+" diplomatic result for Spain in that diplomatic phase.

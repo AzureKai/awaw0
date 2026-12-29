@@ -1,0 +1,46 @@
+"use strict"
+const assert = require("node:assert/strict")
+const R = require("../rules"), D = require("../data")
+const port = name => D.all_hexes.find(x => D.hex_city_name[x] === name)
+const start = port("Scapa Flow"), dest = port("Plymouth")
+for (const solo of [false, true]) {
+  let g = R.setup(8, "A3R Europe (Prototype)", { solo })
+  Object.assign(g, { active: solo ? "Solo" : "AW", phasing: "AW", state: "naval_redeployment",
+    nr_done: [], relay_ports: [], air: [], airbases: [], post_combat_supply: Array(2020).fill(0) })
+  g.units.fill(16)
+  g.naval = [6, 3, 1].map((cf, i) => ({ id: "N" + i, nation: "uk", code: "dd", cf, hex: start }))
+  g.sr_used.uk = 8
+  const act = (a, x) => { g = R.action(g, g.active, a, x) }
+  const v = () => R.view(g, g.active)
+  act("select_redeploy", "N0")
+  g.post_combat_supply[dest] = 1
+  assert.ok(!v().actions.redeploy?.includes(String(dest)))
+  g.post_combat_supply[dest] = 2
+  assert.match(v().prompt, /国家 SR 剩余 1/)
+  g.naval.push({ id: "block", nation: "uk", code: "dd", cf: 31, hex: dest })
+  assert.ok(!v().actions.redeploy?.includes(String(dest)), "36-factor port capacity")
+  g.naval.pop()
+  assert.ok(v().actions.redeploy.includes(String(dest)))
+  act("redeploy", String(dest))
+  assert.equal(g.sr_used.uk, 9)
+  act("select_redeploy", "N1")
+  act("redeploy", String(dest))
+  assert.equal(g.naval[1].hex, dest, "remaining factors share the paid nine-factor group")
+  assert.equal(g.sr_used.uk, 9)
+  act("select_redeploy", "N2")
+  act("redeploy", String(dest))
+  assert.equal(g.naval[2].hex, start, "tenth factor needs another SR")
+  act("cancel_redeploy")
+  act("undo")
+  assert.equal(g.naval[1].hex, start)
+  g = JSON.parse(JSON.stringify(g))
+  act("redeploy", String(dest))
+  act("finish_nr")
+  assert.equal(g.phasing, "AS")
+  act("finish_nr")
+  assert.equal(g.state, "strategic_redeployment")
+  assert.equal(g.sr_used.uk, 9, "naval expense survives Allied handoff and ground SR entry")
+  assert.equal(v().sr_remaining.uk, 0)
+  assert.equal(v().sr_remaining.ru, 6)
+}
+console.log("A3R 海军 SR：9战力合组、跨席与陆海共享额度、完整补给、超额拒绝和撤回通过")

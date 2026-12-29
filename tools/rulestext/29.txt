@@ -1,0 +1,111 @@
+Rule 29. HEX CONTROL
+
+ 29. HEX CONTROL 
+ 29.1 INITIAL HEX CONTROL 
+
+ 29.2 HEX CONTROL BY OCCUPATION 
+
+ 29.3 HEX CONTROL BY ISOLATION 
+
+ 29.4 HEX CONTROL BY DIPLOMACY 
+
+ 29.5 MINOR COUNTRY CONQUESTS 
+
+ 29.6 MAJOR POWER CONQUESTS 
+
+ 29.7 PACIFIC ISLAND GROUPS 
+
+ 29.1 INITIAL HEX CONTROL: 
+
+ 29.11 The land hexes controlled by each major power at the start of each scenario are set out in the details of that scenario. Sea hexes are not controlled by anyone.
+
+ 29.2 HEX CONTROL BY OCCUPATION: 
+
+ 29.21 ENTRY INTO HEXES: Once play begins, the control of enemy and neutral hexes is gained by occupying them or moving ground units through them. Placing an enemy-controlled hex in the ZoC of a friendly armor unit does not change the control of the hex. A ground unit must physically enter a hex in order to gain control of it.
+
+ 29.22 MECHANICS OF HEX CONTROL: Each hex is controlled by the last major power to have ground units in it or to move ground units through it, subject to 29.21 and the following:
+
+ A. A major power gains control of a hex when its minor ally or associated minor country units move through the hex.
+
+ B. Hexes in a major power's home country revert to that major power's control if they are recaptured by an ally of that major power (EXCEPTION: Chinese hexes recaptured by Communist China or Russia become Communist Chinese-controlled; hexes recaptured by Nationalist China or other Western Allied units become Nationalist Chinese-controlled). This does not apply to Italian and French hexes after an Italian or French surrender.
+
+ C. If a non-partisan ground unit enters a hex occupied by a friendly partisan, the hex comes under control of the moving unit. 
+
+ 29.23 ELIMINATION OF DEFENDER INSUFFICIENT FOR HEX CONTROL: The elimination of all the defending ground units from a hex by offensive or attrition combat does not give the attacker control of the hex. An attacked hex remains under the defender's control unless the attacker advances a ground unit into the hex. Similarly, if an airborne unit drops on a defended hex and both the attacking airborne unit and the defending ground units are eliminated, the defender retains control of the hex.
+
+ 29.24 TRANSFER OF HEX CONTROL TO ALLIES PROHIBITED: Hex control may not be transferred from a major power to an ally. The movement of friendly ground units through hexes controlled by a major power ally does not change the control of those hexes.
+
+ A. A major power may trace supply and redeploy into and through, and place airbases, rocket bases and port counters in, hexes controlled by an alliance faction partner.
+
+ B. The Western Allies and Russia may trace land supply and TR or SR into and through hexes controlled by the other, if it has their consent to do so, but may not place airbases, rocket bases and port counters in one anothers hexes.
+
+ 29.25 JOINT WESTERN ALLIED CONTROL: 
+
+ A. Hexes controlled by Britain and France are jointly controlled by both countries once Russia goes to war with Germany, provided Britain and France are both at war with Germany.
+
+ B. Hexes controlled by Britain and the U.S. are jointly controlled by both countries provided the U.S. is at war in that theater.
+
+ 29.26 HEX CONTROL BY PARTISANS: Partisans only control enemy hexes while they occupy them ( 11.61 ). When a partisan moves to another hex or is eliminated, the hex it occupied reverts to the control of the major power which previously controlled the hex.
+
+ 29.3 HEX CONTROL BY ISOLATION: 
+
+ 29.31 ISOLATED POCKETS EVAPORATE: 
+The moving side gains control of an enemy hex at the end of the post-combat supply determination segment of its player turn if the enemy hex:
+
+ A. 
+Did not receive full or limited supply during the opponent's previous player turn;
+
+ B. 
+Was not occupied by or adjacent to an enemy ground, air, naval or SW unit, partisan, airbase, rocket base, bridgehead, railhead, port counter, fortress, fortification or IC at the start of the moving player's turn; and
+
+ C. 
+Is adjacent to a supplied hex controlled by the moving player. Q&A 
+
+ Because minor country hexes are considered to be supplied while the minor country is neutral ( 30.48 ), rule 29.31 does not apply to minor country hexes in the first turn they are attacked by a major power. 
+
+ 29.32 TIMING OF SUPPLY: 
+Isolated enemy hexes which come under a player's control without the need for actual occupation receive supply at the end of the post-combat supply determination segment of the moving player's turn if a land supply line can be traced to them, although supply may not be traced through such newly-acquired hexes until the following turn. Hexes acquired in this manner may thus not be used by the moving player's air or naval units during movement and combat, but come under the control of the moving player and receive supply prior to the redeployment phase.
+
+ EXAMPLE: In Summer 1941, German armor units encircle a large pocket of Russian infantry units. The Russian player is unable to break the encirclement, and the Russian infantry units are eliminated at the end of the Russian Summer 1941 post-combat supply determination segment. During the Fall 1941 German movement phase, no German airbases may be built in these hexes, as they are still controlled by Russia. The German player doesn't bother to move units through the pocket. At the end of the German Fall 1941 post-combat supply determination segment, all of the encircled hexes adjacent to supplied German hexes come under German control, and the German player may redeploy units into or through these hexes. Were the pocket several hexes deep, the innermost hexes would not come under German control for another turn or two. 
+
+ 29.4 HEX CONTROL BY DIPLOMACY: 
+
+ 29.41 DIPLOMATIC RESULTS: A major power may obtain control of the hexes in a European minor country after a diplomatic result of "8" or more (Axis) or "-1" or less (Western Allies, Russia). When such a diplomatic result occurs, all hexes in the minor country, except for hexes occupied by units belonging to another alliance faction, immediately come under control of the alliance faction which obtained the diplomatic result ( 82.31 ).
+
+ 29.42 ASSOCIATION: A major power gains control of a minor country's hexes when the minor country associates with the major power, either because of a diplomatic result or enemy attack ( 84.44 ). In the Pacific, Thailand may associate with Japan ( 89.5 ), the Dutch East Indies may associate with Britain ( 89.24 ) and the Philippines are associated with the U.S. ( 89.4 ).
+
+ 29.43 ACTIVATION: A major power gains control of a minor country's hexes when the minor country activates as a minor ally as a result of diplomacy. In the Pacific, Communist China may activate as a Russian minor ally ( 79.11 ).
+
+ 29.44 PERSIA: The Western Allies may gain control of the Persian hexes by activating the Persian BRP route ( 40.524 ). 
+
+ 29.5 MINOR COUNTRY CONQUESTS: 
+
+ 29.51 EUROPE: In the European theater, the initial conquest of a minor country gives the conqueror control of all hexes in the conquered minor country at the end of the conquering major power's player turn ( 83.22 ), unless the minor country survives the first turn of attack and its hexes come under the control of an enemy major power ( 84.21 ).
+
+ 29.52 COOPERATIVE CONQUESTS: If two or more major power alliance partners cooperate in the conquest or reconquest of a major power, key economic area, minor country or colony, the senior alliance partner gains control of the hexes in the conquered area ( 83.5 - EXCEPTION: 29.22B ).
+
+ 29.53 COLONIES: Colonies are treated as minor countries which were conquered prior to the start of the game, and therefore the capture of a colonial capital does not result in the automatic control of the other hexes in the colony.
+
+ 29.54 PACIFIC - INITIAL JAPANESE CONQUESTS: Japan gains control of all hexes in the Dutch East Indies at the end of the first Japanese combat phase in which Japan has conquered Java, Sumatra and South Borneo, other than hexes which contain Allied units ( 89.23 ), and gains control of all hexes in the Philippines at the end of the first Japanese combat phase in which Japan controls Manila, including hexes which contain Allied units ( 89.43 ). All surviving Allied ground units in the Philippines are considered to have surrendered and are eliminated; any American naval units in the Philippines are displaced. This rule applies only to the initial Japanese conquest. Normal hex control rules apply to the Allied reconquest of the Dutch East Indies and the Philippines ( 83.22A ).
+
+ 29.6 MAJOR POWER CONQUESTS: 
+
+ 29.61 MAJOR POWERS: 
+Hex control of a conquered major power is determined according to the surrender rules which apply to that major power.
+
+ 29.7 PACIFIC ISLAND GROUPS: 
+
+ 29.71 HEX CONTROL OF ISLAND GROUPS: 
+The moving side gains control of all unoccupied enemy islands in a Pacific island group ( 4.74 ) at the end of the post-combat supply determination segment of its player turn without actually occupying them if:
+
+ A. 
+At the end of its previous player turn, the moving side had at least one ground unit or uninverted air or naval unit on an island in the group and none of the other islands in the group was occupied by an enemy ground unit, air or naval unit, airbase, rocket base, bridgehead, railhead, port counter or fortification;
+
+ B. 
+The opposing side did not successfully trace sea supply to any island in the island group during its player turn; and
+
+ C. 
+No enemy ground unit or uninverted air or naval unit occupied any island in the island group during the opposing player turn.
+
+ 29.72 EFFECTS: 
+Isolated enemy islands which come under a player's control without the need for actual occupation receive supply at the end of the post-combat supply determination segment of the moving player's turn if sea supply was traced to that island group. Islands acquired in this manner may thus come under the control of the moving player and receive supply prior to the redeployment phase.

@@ -1,0 +1,26 @@
+Rule 65. THE BALTIC STATES
+
+ 65. THE BALTIC STATES 
+ 65.1 CONSIDERED ONE MINOR COUNTRY 
+
+ 65.2 CONQUEST OF THE BALTIC STATES 
+
+ 65.1 CONSIDERED ONE MINOR COUNTRY: 
+
+ 65.11 BALTIC STATES WORTH 15 BRPs: The Baltic States are treated as a single minor country worth 15 BRPs. They are conquered when Riga, Parnu and Tallinn are all controlled by the conquering major power.
+
+ 65.12 CONTROL FOR BRP PURPOSES: Once one side has obtained control of all three cities in the Baltic States, it continues to receive the BRPs for the Baltic States until all three cities come under enemy control and the original controlling major power fails to recapture any one of the three cities during its next player turn.
+
+ 65.2 CONQUEST OF THE BALTIC STATES: 
+
+ 65.21 DECLARATION OF WAR REQUIRED: Occupation of the Baltic States requires a declaration of war costing 10 BRPs, but no offensive operations are necessary for their conquest. The Baltic States do not deploy forces if attacked.
+
+ 65.211 If the Baltic States are still neutral when Germany and Russia go to war, their occupation must still be preceded by a declaration of war.
+
+ 65.22 IMMEDIATE GERMAN OCCUPATION PROHIBITED: If the Nazi-Soviet Pact is in effect, Germany may not declare war on the Baltic States in the first turn of A World at War . Subject to 65.23 , Russia may declare war on the Baltic States at any time, regardless of the RGT level.
+
+In classic A World at War , the Nazi-Soviet Pact has been signed and Germany may not declare war on the Baltic States in Fall 1939.
+
+ 65.23 DELAYED RUSSIAN OCCUPATION OF THE BALTIC STATES: If Russia does not declare war on the Baltic States in the first turn of A World at War , either Germany or Russia may do so on any subsequent turn. Once one side has declared war on and entered the Baltic States, the other side may not enter the Baltic States until the Axis and Russia are at war.
+
+In classic A World at War , the Nazi-Soviet Pact has been signed and if Russia does not declare war on the Baltic States in Fall 1939, Germany may do so.

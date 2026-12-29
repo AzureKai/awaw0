@@ -1,0 +1,115 @@
+Rule 37. INDUSTRIAL CENTERS (ICs)
+
+ 37. INDUSTRIAL CENTERS (ICs) 
+ 37.1 BRP VALUE OF ICs 
+
+ 37.2 LOCATION OF ICs 
+
+ 37.3 MOVEMENT OF ICs PROHIBITED 
+
+ 37.4 CAPTURE OF ICs 
+
+ 37.5 ELIMINATION OF ICs 
+
+ 37.6 NEW ICs 
+
+ 37.7 SUPPLY FROM ICs 
+
+ 37.8 EFFECTS OF ICs ON COMBAT 
+
+ 37.1 BRP VALUE OF ICs: 
+
+ 37.11 STARTING VALUES: 
+At the start of the game, and during each YSS following the outbreak of war, Russia receives BRPs for each IC under its control. Until all of Russia's ICs are mobilized, each IC is worth 10 BRPs.
+
+In classic A World at War , the game starts in Fall 1939.
+
+ 37.12 EFFECT ON UNIT CONSTRUCTION: 
+ICs under Russian control increase the Russian construction limit ( 27.32 ).
+
+ 37.13 INCREASES IN IC VALUE TRIGGERED BY GERMAN ATTACK: 
+If Germany declares war on Russia, the total value of the ICs under Russian control increase by 10 BRPs each turn as follows, unless Russia previously declared war on Japan ( 37.14 ):
+
+ A. Starting in the first Russian player turn after the last mobilized IC has been placed on the board ( 36.11B ), each turn the BRP value of two ICs increases by 5 BRPs each during the Russian unit construction phase. The Russian BRP total immediately increases by the same amount and the Russian construction limit increases in the turn of the IC increases.
+
+ B. An IC worth 15 BRPs may increase its BRP value to 20 BRPs, even though other ICs are still only worth 10 BRPs.
+
+ C. An IC worth 10 BRPs may only increase its BRP value to 20 BRPs in a single turn if no other Russian-controlled ICs may increase in value.
+
+ D. The maximum BRP value of each IC is 20 BRPs.
+
+ E. The BRP value of an IC which is unable to trace a land supply line from the eastern edge of the mapboard may not be increased. Supply from Moscow, which is also an unlimited Russian supply source ( 30.225 ) is not sufficient. This does not preclude a later BRP increase in a subsequent turn if this supply requirement is met.
+
+ F. Russian ICs increase in value by only 5 BRPs per turn if the Russian resistance level was 0 or less at the end of the previous Allied player turn ( 60.31A ).
+
+ 37.14 
+If Russia declares war on Germany or Japan, the value of Russia's ICs remains fixed at 10 BRPs for each IC for the remainder of the game.
+
+ 37.15 
+A Japanese declaration of war on Russia does not allow Russia to increase the BRP value of its ICs and does not change the effect of a subsequent German declaration of war on Russia on the BRP value of Russian ICs ( 37.13 ). 
+
+ 37.16 
+If Russia regains control of an IC which was captured by the Axis, the BRP value of the IC never increases ( 37.43 ).
+
+ 37.17 
+Russian may not increase the value of an IC which is not being counted towards the Russian unit construction limit ( 26.75C ).
+
+ 37.2 LOCATION OF ICs: 
+
+ 37.21 INITIAL LOCATION OF ICs: 
+Russia begins the game with seven ICs, which are placed in Moscow, Leningrad, Stalingrad, Kharkov, Dnepropetrovsk, Rostov and Gorki.
+
+ 37.22 LOCATION OF ADDITIONAL ICs: 
+In addition to its seven starting ICs, Russia mobilizes five additional ICs once the RGT level reaches 10. These additional ICs, as well as ICs constructed by investing RPs in IC production ( 42.24G ), must be constructed, if possible, in Kuybyshev, Magnitogorsk and Sverdlovsk, in that order, and then in any fully supplied, Russian-controlled city in European Russia which does not already contain an IC. The locations of the Russian ICs are shown on the mapboard in gray.
+
+ 37.3 MOVEMENT OF ICs PROHIBITED: 
+
+ 37.31 LOCATION OF ICs FIXED: ICs may not be moved or redeployed.
+
+ 37.4 CAPTURE OF ICs: 
+
+ 37.41 CAPTURE OF ICs: Russian-controlled ICs are captured by the Axis when the hex they occupy comes under Axis control.
+
+ 37.42 EFFECTS OF CAPTURE: When a Russian-controlled IC is captured by the Axis, Russia immediately loses the prorated value of the IC from its current BRP level and the Russian construction limit is recalculated accordingly.
+
+ 37.43 VALUE OF CAPTURED ICs: When the Axis capture an IC, the IC retains its full value and is treated in the same manner as other conquests. The value of captured ICs remains fixed for the remainder of the game, regardless of any subsequent changes in control.
+
+ 37.44 EFFECTS OF RUSSIAN RECAPTURE: If Russia regains control of a captured IC, Russia's construction limit increases ( 27.32 ). The IC is treated as a conquest for BRP purposes ( 35.73A ). 
+
+ 37.5 ELIMINATION OF ICs: 
+
+ 37.51 RUSSIA: Russia may voluntarily eliminate an IC under its control which has been bombed by the Axis ( 26.75 ), but may not otherwise voluntarily eliminate ICs. This results in an immediate Russian loss of BRPs equal to the full value of the IC.
+
+ 37.52 AXIS: The Axis may not eliminate captured ICs.
+
+ 37.6 NEW ICs: 
+
+ 37.61 CONSTRUCTION OF ADDITIONAL ICs: Russia may construct additional ICs in two ways: by mobilization ( 36.21C ) or by investing RPs in their production ( 42.24G ). New ICs must be built in fully supplied, Russian-controlled cities in European Russia which do not already contain an IC. If no such location exists, new ICs must be placed in the Urals box and used to increase Russian oil production ( 37.65 ).
+
+ 37.62 BRPs FROM NEW ICs: Newly constructed ICs are worth 10 BRPs. When a new IC is constructed, Russia immediately adds the 10 BRP value of the IC to its BRP total at the start of its unit construction phase during the turn of construction.
+
+ 37.63 INCREASES IN VALUE: The BRP value of newly constructed ICs increases in the same manner as other ICs ( 37.13 ).
+
+ 37.64 NEW ICs INCREASE THE RUSSIAN CONSTRUCTION LIMIT: The construction of a new IC increases the Russian construction limit in the turn of construction.
+
+ 37.65 ICs AS OIL SOURCES: When an IC is first constructed, Russia may increase the oil production of the Urals box rather than place an IC on the board ( 33.21B ). Once this decision is made, it cannot be reversed; existing ICs may not be used for oil production and an earlier increase in oil production may not be converted into an IC. ICs used in this manner are forfeit and do not modify the Russian resistance level. ICs devoted to oil production produce their first oil counter at the start of the Russian player turn in which the IC is constructed.
+
+ 37.7 SUPPLY FROM ICs: 
+
+ 37.71 LIMITED SUPPLY SOURCE: ICs are a limited supply source for the units in them only.
+
+ 37.72 EFFECTS OF ISOLATION: 
+If units in an IC are unable to draw full supply from another source, the DM of the hex containing the IC is reduced by one for each turn of isolation until the units in the hex defend at face value. This effect is delayed by one turn for every five BRPs in the IC. If full supply to the IC is re-established, the negative DM effects are negated.
+
+EXAMPLE: In Fall 1941, Leningrad, which contains an IC worth 10 BRPs and a fortification, is encircled. In Winter 1941 and Spring 1942, Russian units in Leningrad defend normally (Winter 1941: a +3 DM, because the swamp is frozen (34.23C); Spring 1942: +4). In Summer 1942, the Russian units would be subject to a -1 DM, in Fall 1942 they would be subject to a -2 DM, and so on, until they defended at face value or until the siege was broken.
+
+ 37.8 EFFECTS OF ICs ON COMBAT: 
+
+ 37.81 EFFECTS ON COMBAT: 
+ICs have the following effects on combat:
+
+ A. ATTRITION: 
+ICs may not be selected for attrition occupation ( 14.62C ).
+
+ B. GROUND ATTACKS: 
+Infantry and replacement units defending in ICs are not subject to a -1 DM when attacked by exploiting armor ( 15.33A ).

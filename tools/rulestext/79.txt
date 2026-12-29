@@ -1,0 +1,106 @@
+Rule 79. COMMUNIST CHINA
+
+ 79. COMMUNIST CHINA 
+ 79.1 MINOR COUNTRY 
+
+ 79.2 TERRITORY 
+
+ 79.3 OFFENSIVE OPERATIONS 
+
+ 79.4 UNIT CONSTRUCTION 
+
+ 79.5 BRP COSTS 
+
+ 79.6 SUPPLY 
+
+ 79.7 CONQUEST AND HEX CONTROL 
+
+ 79.8 RELATIONS WITH NATIONALIST CHINA 
+
+ 79.9 RESTRICTIONS ON COMMUNIST CHINESE FORCES 
+
+ 79.1 MINOR COUNTRY: 
+
+ 79.11 COMMUNIST CHINA IS A MINOR COUNTRY: Communist China is a minor country independently at war with Japan. Communist China becomes a Russian minor ally immediately following the outbreak of war between Japan and Russia unless the full Nationalist-Communist cooperation restrictions do not apply ( 53.5 ) and Communist China chooses to retain its status as an independent minor country. This decision is made when war breaks out between Japan and Russia and may not be changed.
+
+ 79.12 TIMING OF PLAYER TURN: Communist China moves at the same time as Nationalist China.
+
+ 79.2 TERRITORY: 
+
+ 79.21 EXTENT: Communist China consists of that part of China north of hex row M and west of the scenario start line. This may vary as a result of Storm Over Asia .
+
+ 79.3 OFFENSIVE OPERATIONS: 
+
+ 79.31 OFFENSIVE OPERATIONS: Communist China may undertake offensive operations and/or attrition attacks against Japan regardless of whether Nationalist China or any other Allied major power conducts offensive operations or makes attrition attacks on the Asian front, subject to the following exceptions:
+
+ A. If Communist China is a Russian minor ally, Communist Chinese and Russian actions must conform.
+
+ B. If Communist China is not a Russian minor ally and Communist and Nationalist China may conduct joint offensive attacks against Japan, either because the Chinese resistance level at the end of the previous turn was +2 or greater ( 53.51A ) or after a second Storm Over Asia National Unity result ( 53.57E ), Communist China's actions must conform with Nationalist China's actions.
+
+ 79.4 UNIT CONSTRUCTION: 
+
+ 79.41 UNIT CONSTRUCTION: Communist Chinese infantry units may be constructed in any hex in China controlled by Communist China or Russia at the start of the Chinese turn which is supplied and not in a Japanese ZoC. The rules governing Communist Chinese unit construction are set out in Storm Over Asia transition rules 9.53 and 11.5:
+
+ A. Communist China may build one infantry factor per turn for each region it controlled at the start of the game, plus one infantry factor and one partisan per turn if China achieved a Storm Over Asia Sinkiang Road result ( Storm Over Asia transition rules 6.810).
+
+ B. If Communist China's construction rate is one infantry factor per turn, it may defer building for one turn in order to rebuild a 2-2 infantry unit.
+
+In classic A World at War , Communist China may construct two infantry factors (one 2-2 infantry unit or two 1-2 infantry units) each turn. Communist Chinese infantry units may be constructed in any hex in China controlled by Communist China or Russia at the start of the Chinese turn which is supplied and not in a Japanese ZoC.
+
+ 79.42 PARTISANS: Communist China may construct one partisan each turn. Communist Chinese partisans may be constructed in any eligible Japanese-controlled hex in China.
+
+ 79.43 CONSTRUCTION PROHIBITED: Communist Chinese units may not be constructed in Nationalist Chinese-controlled hexes, Manchuria or Hong Kong.
+
+ 79.5 BRP COSTS: 
+
+ 79.51 OFFENSIVE OPERATIONS: There is no BRP cost for Communist Chinese offensive operations while it is an independent minor country
+( 82.91B ). If Russia and Japan are at war, Communist China is a Russian minor ally ( 82.91C , 85.61 ) and Russia pays the BRP cost for any Communist
+Chinese offensive operations.
+
+ 79.52 UNIT CONSTRUCTION: There is no cost for Communist Chinese unit construction associated with a region supplied from a Communist Chinese supply source, provided Communist China retains control of the supply source. Otherwise Russia pays the cost of Communist Chinese unit construction, with the construction cost counting against the Russian construction limit.
+
+In classic A World at War , there is no cost for Communist Chinese unit construction if Communist China or Russia controls Yenan. Otherwise Russia pays the cost of Communist Chinese unit construction.
+
+ 79.53 PACIFIC SCENARIOS: In Pacific theater scenarios, there is no BRP cost for Communist Chinese offensive operations or unit construction, regardless of the status of Yenan.
+
+ 79.6 SUPPLY: 
+
+ 79.61 COMMUNIST CHINESE SUPPLY SOURCES: Each city in a Communist Chinese region and the designated Communist Chinese supply source in Eastern China are unlimited supply sources for Communist Chinese units and hexes ( Storm Over Asia transition rule 9.52).
+
+In classic A World at War , Yenan is an unlimited supply source for Communist Chinese units.
+
+ 79.62 OTHER SUPPLY SOURCES: 
+
+ 79.621 RUSSIAN SUPPLY SOURCES: Communist China may draw supply from Russian supply sources, whether or not Russia is at war with Japan.
+
+ 79.622 WESTERN ALLIED SUPPLY SOURCES: Communist China may draw supply from Western Allied supply sources unless Communist China is a Russian minor ally.
+
+ 79.623 NATIONALIST CHINESE SUPPLY SOURCES: Communist China may draw supply from Nationalist Chinese supply sources only if the current Chinese Resistance level is "+2" or greater.
+
+ 79.63 SUPPLY LINES: Communist Chinese supply lines may be traced through hexes controlled by Russia, Nationalist China or the Western Allies, but not through hexes controlled by Japan.
+
+ 79.64 PARTISANS DO NOT REQUIRE SUPPLY: Communist Chinese partisans do not require supply ( 11.51 ).
+
+ 79.65 ISOLATED UNITS: Communist Chinese ground units are never eliminated for lack of supply ( 30.542D ).
+
+ 79.7 CONQUEST AND HEX CONTROL: 
+
+ 79.71 COMMUNIST CHINA MAY NOT BE CONQUERED: Japanese capture of all the cities in a Communist-controlled Chinese region does not result in the conquest of Communist China. Communist China never surrenders.
+
+ 79.72 EFFECT OF JAPANESE CONQUESTS OF COMMUNIST REGIONS: If Japan captures all the cities in a Communist-controlled Chinese region, Russia must pay for the Communist Chinese unit construction associated with that region ( 79.52 ).
+
+ 79.73 HEX CONTROL: For victory determination purposes, hexes controlled by Communist China are considered to be controlled by Russia. If Communist China is a Russian minor ally in a Global War game, Russia receives five BRPs for each Chinese objective controlled by Communist China. Prior to Communist Chinese activation as a Russian minor ally, no one receives the BRPs for Chinese objectives under Communist Chinese control.
+
+ 79.8 RELATIONS WITH NATIONALIST CHINA: 
+
+ 79.81 COOPERATION RESTRICTIONS: Prohibitions against Nationalist-Communist cooperation ( 53.5 ) apply unless:
+
+ A. UNITED FRONT: Storm Over Asia ended with the United Front in existence; and
+
+ B. CHINESE RESISTANCE LEVEL +2: The Chinese resistance level from the previous Chinese player turn was "+2" or greater. Nationalist-Communist cooperation restrictions may be affected by Chinese Storm Over Asia National Unity research ( Storm Over Asia transition rule 6.87).
+
+In classic A World at War , the United Front existed when A World at War starts, so the condition required by 79.81A is met.
+
+ 79.9 RESTRICTIONS ON COMMUNIST CHINESE FORCES: 
+
+ 79.91 REFERENCE: See rule 80 .

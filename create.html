@@ -1,0 +1,61 @@
+<style>
+.scenario_info { display: none }
+.scenario_info.show { display: block; font-style: italic; }
+</style>
+
+<div class="scenario_info show" id="AWAW Europe (Foundation)">
+<input type="hidden" name="sequence" value="3">
+<label><input type="checkbox" id="fleet_opening" name="fleet_opening" value="true"> 改用 1939 年舰队初设草案</label>
+<p>勾选后用 9 支草案 TF 取代 SC 卡水面 TF（潜艇/反潜仍按 SC 卡落位）。各席位可在初设阶段点击 TF 调整驻地。</p>
+<label><input type="checkbox" id="opening_inventory" name="opening_inventory" value="true"> 加载初设库存测试</label>
+<p>在国家兵力页查看德军秋冬两季的待建算子和 Kiel 船坞。可与舰队草案同时启用；启用后覆盖 SC 卡建造池。</p>
+<p>AWAW 欧洲回合基础：国家余额与建造限额、持续控制权、开局中立关系、盟军逐阶段交接。轴心固定先行。<strong>At start 兵力按 1939 年秋 SC 卡落位</strong>：六国地面编成与补充兵（德 8、意 6、法 4、英 6、美 6）、空军（含英国战略轰炸机与大西洋 SW 盒）、法国黎叙/北非驻军、意大利埃塞俄比亚 3 枚 1-3、苏联乌拉尔盒（1 装甲 + 2 步兵 + 1 陆航）、英联邦（加/南非/澳/印）与大西洋美国盒驻军。<strong>水面兵力只上 14 支 TF 算子</strong>（德1 意2 法2 英5 苏2 美2），具名舰与 CA/DD 战力只记在「国家兵力 → TF 构成」，并作为构成算子铺在阵营 TF 构成图的格子里。构成图就是操作台：格首 TF 算子或格子空白 = 选中地图上该 TF 算子；点具名舰/巡洋舰/驱逐舰算子 = 开编成面板，可把它拆分为新 TF 或转给同国另一支 TF（同格随时、跨港走两个港口；本方初设环节与海军换港阶段开放，换港阶段要源 TF 本阶段未动过）。巡洋舰只按偶数战力成对拆出，驱逐舰按 1 战力；潜艇/反潜为独立算子。另有 19 艘船坞在建舰（德 4、意 4、法 4、英 7）与 <strong>1939 秋建造池</strong>（德 20 地面 + 陆航 10、意 5 地面、法 6 地面、苏 17 地面 + 陆航 5、英陆航 5 + 海航 1）及后续回合轨（德 1939 冬 9 枚、英 1940 春陆航 5 + 海航 1、美 1940 春陆航 2 + 海航 8、加 1940 秋与 1941 春各 1）。西盟共有 25 艘已建运输船、5 艘未建；在第三步西盟初设可调整其中 5 艘的大西洋/印度洋分配，默认大西洋 20、印度洋 5。仍未实现：地图精确格与空军基地位置、海军建造限额、船坞下水时机（27.72）、美国 strb/ASW 算子与澳/新空军（数据缺口）、运输任务与 YSS；暂非正式战役。</p>
+</div>
+<div class="scenario_info" id="AWAW Economy &amp; Control Test">
+<p>AWAW 国家账户与控制权：少量德军与波军。柏林相邻格人为设为波兰控制，用于占领、撤回、独立国家预算与取消退款测试。空军可在建造阶段购买；海军建造等待正式兵力池核验。建议 Solo。</p>
+</div>
+<div class="scenario_info" id="Europe">
+<p>
+旧版 AWAW 兼容入口：沿用阵营预算与 AX/AW/AS 独立回合，用于旧规则回归。新建测试请选 AWAW Europe (Foundation)。
+</p>
+</div>
+
+<div class="scenario_info" id="AWAW Poland Rebuild Test">
+<p>波兰免费重建测试：从盟军建造阶段开始，损失池有两枚 1 战力与一枚 2 战力步兵。每季最多免费重建 2 战力；在本国完整补给、非敌 ZOC、回合初控制格落位。取消不消耗额度，撤回同时恢复算子与额度。建议 Solo。</p>
+</div>
+
+<div class="scenario_info" id="AWAW Mobilization Economy Test">
+<p>动员经济验收：从1939秋轴心回合开始前进入，意大利自动增加10 BRP余额和基值；完成轴心回合后英国自动增加10 BRP余额和基值。两国分别选择 8 点和 16 点兵力，确认后可在国家兵力的回合轨查看入池时间。建议 Solo。</p>
+</div>
+
+<div class="scenario_info" id="A3R Europe (Prototype)">
+<p>A3R 优先开发测试原型：已接入国家独立余额、建造费用、主要国家陆军 SR 基础额度和每季 BRP 先手判定。盟军按共享阶段操作：每个阶段先西盟、再苏联，两席完成后才进入下一阶段。每国初始 100 BRP 为测试预算，并非正式剧本数值。首季轴心先行，之后同分沿用上季；苏美默认未对德参战，不计入先手总额。暂借用现有地图及 AWAW 兵力；正式初始兵力、年度经济、宣战、完整 A3R 阶段清单、海军行动及 SR 修正待实现。美国未配置国家 BRP 基数前不开放 SR。</p>
+</div>
+
+<div class="scenario_info" id="Pacific">
+<p>
+太平洋剧本（预留，暂未实现）。
+</p>
+</div>
+
+<div class="scenario_info" id="A3R SR Test">
+<p>战略重部署测试：从盟军海军 SR 开始，英军舰队 6+3 位于 Scapa Flow，陆航 3+2 和步兵位于 London。补给强制完整；用于检查海空合组、共享额度、撤回和盟军交接，并非正式剧本。建议勾选 Solo。</p>
+</div>
+
+<label><input type="checkbox" name="solo" value="true"> Solo 单人测试（一人依次操作 AX、AW、AS）</label>
+
+<script>
+let scenario = document.querySelector("select[name='scenario']")
+if (scenario) {
+	scenario.onchange = function () {
+		document.getElementById("fleet_opening").disabled = scenario.value !== "AWAW Europe (Foundation)"
+		const openingInventory = document.getElementById("opening_inventory")
+		if (openingInventory) openingInventory.disabled = scenario.value !== "AWAW Europe (Foundation)"
+		document.querySelectorAll(".scenario_info").forEach(e=>e.classList.remove("show"))
+		let info = document.getElementById(scenario.value) || document.getElementById("Europe")
+		if (info)
+			info.classList.add("show")
+	}
+	scenario.onchange()
+}
+</script>

@@ -1,0 +1,195 @@
+Rule 77. VICHY FRANCE
+
+ 77. VICHY FRANCE 
+ 77.1 ESTABLISHMENT OF VICHY FRANCE OPTIONAL 
+
+ 77.2 VICHY FRANCE 
+
+ 77.3 VICHY FRENCH HEXES 
+
+ 77.4 VICHY FRENCH UNITS 
+
+ 77.5 ATTACKING VICHY FRANCE 
+
+ 77.6 ATTACKING VICHY FRENCH COLONIES 
+
+ 77.7 VICHY FRANCE AS A DIPLOMATIC TARGET 
+
+ 77.8 VICHY FRANCE AS A GERMAN MINOR ALLY 
+
+ 77.9 ELIMINATION OF VICHY FRANCE 
+
+ 77.1 ESTABLISHMENT OF VICHY FRANCE OPTIONAL: 
+
+ 77.11 AXIS PLAYER HAS OPTION: 
+When France surrenders, the Axis player has the option of creating Vichy France as part of the French surrender process ( 58.3 ).
+
+ 77.2 VICHY FRANCE: 
+
+ 77.21 VICHY FRANCE AS A MINOR COUNTRY: 
+Vichy France consists of the southern portion of France as defined by the Vichy French border, Corsica and all French colonies which became Vichy French, other than colonies subsequently conquered by the Allies. If Vichy France is established by the Axis player, it is a minor country worth 20 BRPs (for the key economic areas of Lyon and Marseilles), plus the BRP value of any Vichy colonies ( 58.31A ), with its capital in Vichy city.
+
+ 77.22 VICHY CITY: 
+Vichy city functions as the capital of Vichy France between the fall of France and the conquest or deactivation of Vichy France and is an unlimited supply source for Vichy units. Vichy city becomes an Axis or Allied limited supply source only if Vichy France associates or allies with one side or the other; it is treated as an ordinary city at all other times.
+
+ 77.3 VICHY FRENCH HEXES: 
+
+ 77.31 CONTROL OF VICHY FRENCH HEXES: 
+Vichy French hexes are neutral and are controlled by neither side except after a Vichy French diplomatic result which specifies that one side or the other gains control of the Vichy French hexes.
+
+ 77.32 AXIS CONTROL: 
+The Axis gain control of the Vichy French hexes after a diplomatic result for Vichy France of 8 or greater.
+
+ 77.33 ALLIED CONTROL: 
+The Allies gain control of the Vichy French hexes after a diplomatic result for Vichy France of -1 or less.
+
+ 77.34 SUPPLY: 
+Neither side may trace supply through Vichy French territory unless it controls the Vichy French hexes (EXCEPTION: Axis units in the Axis player turn following the French surrender).
+
+ 77.4 VICHY FRENCH UNITS: 
+
+ 77.41 AXIS CONTROL VICHY FRENCH FORCES: 
+When Vichy France is established, one Vichy French 2-3 infantry unit must be placed and remain in Vichy city and the capital of each European Vichy French colony until Vichy France associates or allies with one side or the other (EXCEPTIONS: Vichy infantry units in French colonial capitals may be sent to Russia after a 5-6, 7 or 8 diplomatic result for Vichy France; Vichy units in French colonies which become Free French after Vichy deactivation may move freely). The remaining Vichy French forces are placed in Vichy France and are controlled by the Axis, regardless of the French surrender level, until a diplomatic result for Vichy France alters the situation.
+
+ 77.42 REINFORCEMENT OF VICHY COLONIES: 
+While Vichy France is neutral, one 2-3 infantry unit must remain in Vichy city and in each Vichy colonial capital. Vichy colonies may be reinforced by other Vichy units without the need for sea escort by destroyers as follows:
+
+ A. 
+Morocco, Algeria and Tunisia may be reinforced at any time.
+
+ B. 
+Lebanon-Syria may be reinforced by Vichy units only if a diplomatic result of "5-6" or greater for Vichy France is in effect.
+
+ 77.43 PRODUCTION OF VICHY FRENCH UNITS: 
+Axis air production may be used to add Vichy French army air units; Axis military production may be used to add Vichy French infantry units, but not Vichy French armor units ( 42.22A , 42.24A , 42.331 - 333 ).
+
+ 77.44 AIR AND NAVAL NATIONALITY DRMs: 
+Vichy French air and naval units have a Nationality DRM of one. This may be increased if Vichy France is associated or allied with an alliance faction which has achieved an Air or Naval Nationality research result.
+
+ 77.45 VICHY FRENCH NAVAL UNITS: 
+Damaged or unfinished Vichy French naval units may be repaired or completed in the Marseilles shipyard at no BRP cost prior to Vichy activation.
+
+ 77.46 CONSTRUCTION OF VICHY FRENCH UNITS: 
+Regardless of the status of Vichy France, Vichy French units may only be rebuilt in continental Vichy France. Vichy French units may not be rebuilt in Corsica or Vichy colonies.
+
+ 77.5 ATTACKING VICHY FRANCE: 
+
+ 77.51 DECLARATION OF WAR REQUIRED: 
+A declaration of war on Vichy France is permitted only in the following circumstances:
+
+ A. 
+Germany may declare war on Vichy France only if Germany and the U.S. are at war. A German declaration of war on Vichy France may be made at the same time as a German declaration of war on the U.S.
+
+ B. 
+Britain may declare war on Vichy France at any time, and must do so to attack Morocco, Algeria or Tunisia prior to U.S. entry into the war.
+
+ C. 
+The U.S. may declare war on Vichy France once it is at war with Germany.
+
+ 77.52 EFFECT OF AN AXIS DECLARATION OF WAR: If Germany declares war on Vichy France:
+
+ A. All Vichy French ground, air and naval units other than those in Vichy French colonies are permanently eliminated immediately after the German declaration of war on Vichy France.
+
+ B. All hexes in European Vichy France and Corsica are deemed to have been controlled and fully supplied by Germany from the start of the Axis player turn in which it declared war.
+
+ C. Control of Vichy French colonies after a German declaration of war on Vichy France is determined as follows:
+
+ All Vichy French-controlled hexes in Vichy French colonies are deemed to have been controlled, but not supplied, by Germany from the start of the Axis player turn in which Germany declares war on Vichy France until the end of the Axis movement phase of that turn.
+
+ The movement of Axis units into Vichy French-controlled hexes in Vichy French colonies may not be impeded or opposed by Vichy French units.
+
+ If, at the end of the Axis movement phase, there is a German, Italian or Axis minor allied ground unit in a Vichy French colonial capital, the Axis retain control of that colony's hexes and all Vichy French units in that colony are eliminated. Otherwise, all Vichy French-controlled hexes in that colony come under Western Allied control and all Vichy French units in that colony become Free French, including Vichy French units which survived a Western Allied attack on that colony ( 77.62C ).
+
+ D. Germany does not receive the BRPs for conquering Vichy France until the turn after it declares war.
+
+ 77.53 EFFECT OF AN ALLIED DECLARATION OF WAR: If an Allied major power declares war on Vichy France, the Vichy French forces remain in their hexes and are not redeployed to meet the attack. Vichy France associates with Germany if it survives the first turn of the attack. In addition, the Axis may make a reaction die roll for Vichy France during their next diplomatic phase ( 49.633 ). 
+
+ 77.6 ATTACKING VICHY FRENCH COLONIES: 
+
+ 77.61 LEBANON-SYRIA: 
+The Western Allies may attack Lebanon-Syria without a declaration of war on Vichy France or Lebanon-Syria itself, even if the Axis have control of Lebanon-Syria following a diplomatic result of 8 for Vichy France:
+
+ Cost: A British attack on Lebanon-Syria does not cost 10 BRPs for a declaration of war and does not trigger a decrease in the USAT level.
+
+ Resistance: Lebanon-Syria resists the attack.
+
+ Vichy units: Vichy units eliminated in Lebanon-Syria are permanently removed from the Vichy French force pool.
+
+ Vichy reaction triggered: The Axis may make a reaction die roll for Vichy France during their diplomatic phase following such any Western Allied attack on a Vichy colony ( 49.633 ).
+
+ If Vichy France has associated or allied with the Axis, Vichy France and its colonies will be at war with the Western Allies and this rule does not apply.
+
+ 77.62 FRENCH NORTH AFRICA: 
+
+ A. PRIOR TO U.S. ENTRY: If the U.S. is not at war with Germany and Vichy France has not associated or allied with Germany, Britain may only attack Morocco, Algeria or Tunisia by declaring war on Vichy France, with the following effects:
+
+ Cost: The British declaration of war on Vichy France costs 10 BRPs and triggers a -2 decrease in the USAT level.
+
+ Vichy units: Vichy units eliminated in French North Africa are returned to the Vichy French force pool and may be rebuilt.
+
+ Vichy association: Vichy France automatically associates with Germany.
+
+ Vichy reaction triggered: The Axis may make a reaction die roll for Vichy France during their diplomatic phase following the British declaration of war on Vichy France ( 49.633 ).
+
+ B. AFTER U.S. ENTRY: 
+If the U.S. is at war with Germany, the Western Allies may attack Morocco, Algeria or Tunisia without declaring war on Vichy France:
+
+ Cost: A Western Allied attack on Morocco, Algeria or Tunisia does not cost 10 BRPs for a declaration of war. 
+
+ Resistance: The resistance offered to a Western Allied attack on Morocco, Algeria or Tunisia is determined as follows by rolling one die for each attacked colony at the moment the attack occurs (the movement phase if Western Allied ground units enter the Vichy colony by land; the combat phase if the Western Allies conduct a seaborne invasion, ground attack or exploit). The die roll is modified by all the diplomatic modifiers applying to Vichy France at that moment, including DPs placed in Vichy France in that year, whether previously used or not, any spy rings in Vichy France, and any covert operations successfully used against Vichy France when the die roll is made. Morocco, Algeria and Tunisia are treated as separate colonies for the purposes of this rule.
+
+ On a result of "0" or less, the attacked Vichy colony capitulates. All Vichy French units in the colony become Free French, and all hexes in the colony immediately come under either American (if the U.S. is at war with Germany) or British control.
+
+ On a result or "1" or "2", the attacked Vichy colony disintegrates. All Vichy French units in the colony are permanently eliminated, and all hexes in the colony are controlled by no one.
+
+ On a result or "3" or more, the attacked Vichy colony resists. All Vichy French units in the colony are controlled by Germany and may stack, attack and defend with Axis units, and all hexes in the colony immediately come under German control. Vichy units eliminated in the colony are returned to the Vichy French force pool and may be rebuilt.
+
+ Vichy reaction triggered: Regardless of the outcome of the die roll(s) for Vichy colonial resistance, the Axis may make a reaction die roll for Vichy France during their diplomatic phase following any Western Allied attack on a Vichy colony ( 49.633 ).
+
+ 77.63 EFFECT OF AXIS UNITS IN ATTACKED VICHY COLONIES: 
+Axis units in Vichy French colonies which have been attacked by the Western Allies ( 77.6 ) are not counted against the ten-factor limit for Vichy France which applies following a diplomatic result of "8" for Vichy France and do not modify subsequent diplomatic die rolls for Vichy France.
+
+ 77.7 VICHY FRANCE AS A DIPLOMATIC TARGET: 
+
+ 77.71 NAMING VICHY FRANCE: 
+Vichy France may be named as a diplomatic target by either side, but not in the same year as the fall of France other than for a reaction die roll.
+
+ A. 
+The Axis may make a reaction die roll for Vichy France if the Allies declare war on Vichy France or attack a Vichy colony.
+
+ B. 
+The Allies may not name Vichy France unless there is an American ground unit in a port or bridgehead in France, Morocco, Algeria or Tunisia.
+
+ 77.72 FRENCH SURRENDER LEVEL AS A MODIFIER: 
+A positive French surrender level generates a +1 modifier to all Vichy diplomatic die rolls; a negative French surrender level generates a -1 modifier to all Vichy diplomatic die rolls.
+
+ 77.73 FRIENDLY AND ENEMY UNITS AS A MODIFIER: 
+When determining the modifier to Vichy French diplomatic die rolls from the presence of friendly and enemy ground/air factors, only units in continental Vichy France, Corsica and Vichy colonies which have not been attacked by the Western Allies ( 77.6 ) are counted. Units in Vichy colonies which have been attacked by the Western Allies are disregarded.
+
+ 77.8 VICHY FRANCE AS A GERMAN MINOR ALLY: 
+
+ 77.81 ACTIVATION OF VICHY FRANCE: 
+Vichy France may only be activated as a German minor ally by a diplomatic result of "10+" for Vichy France. When activated, all Vichy units become part of the German force pool, and Germany receives the Vichy French BRPs. The prohibition against non-Vichy Axis units entering Vichy French colonies that have not been attacked by Britain or the U.S. continues to apply ( 82.32 , 82.323 , 84.43 , 85.43 ).
+
+ 77.82 NO AREA RESTRICTIONS ON ACTIVE VICHY FORCES: 
+If Vichy France activates as a German minor ally, there are no area restrictions on Vichy unit activity.
+
+ 77.83 VICHY FORCES OUTSIDE FRENCH TERRITORY: 
+Vichy infantry units incur a -1 DM if attacked while outside France or a French colony ( 15.33B ; EXCEPTION: Vichy volunteers fighting on the eastern front following a diplomatic result for Vichy France of 5-6, 7, 8 or 9).
+
+ 77.84 REBUILDING VICHY UNITS: 
+Vichy units may only be rebuilt in the Vichy portion of France proper.
+
+ 77.9 ELIMINATION OF VICHY FRANCE: 
+
+ 77.91 CONQUEST: Vichy France ceases to exist and all Vichy French units are removed from the board at the end of any combat phase in which the city of Vichy is solely occupied or controlled by enemy forces. Free French units are unaffected.
+
+ 77.92 ALLIED RECAPTURE OF PARIS: If the Allies have not declared war on Vichy France and a diplomatic result of -2 or -3 is not in effect, Vichy France ceases to exist and all Vichy French units are removed from the board at the end of any Axis combat phase in which the Axis fail to recapture an Allied-controlled Paris. Free French units are unaffected.
+
+ 77.93 EFFECTS: If Vichy France is eliminated as set out in 77.91 or 77.92 , all hexes in European Vichy France and Corsica pass to German control, unless Allied units have moved into or through them. Any remaining Vichy colonies are controlled by no one.
+
+ 77.94 DIPLOMATIC RESULT OF 0 or -1: A diplomatic result of 0 or -1 for Vichy France, before or after Vichy activation, deactivates Vichy France and all Vichy forces, including those in Vichy colonies, are removed from the board. Vichy France ceases to exist as a political entity, becoming again merely a part of France. After a diplomatic result of -1 for Vichy France, the Vichy French hexes come under Allied control; after a 0 result, the Vichy French hexes are controlled by no one; Vichy colonies that do not have an Axis or Allied unit in their capital are controlled by no one.
+
+ If a diplomatic result of -2 or a -3 for Vichy France is in effect and the Axis name Vichy France as a diplomatic target and achieve a -1 or 0 result, the Allies can avoid the deactivation of Vichy France by choosing a lesser 3-4 result ( 49.53 ).
+
+ 77.95 DIPLOMATIC RESULTS OF -2 or -3: After a diplomatic result of -2 for Vichy France, Vichy France becomes an Allied associated minor country, and after a diplomatic result of -3 for Vichy France, Vichy France becomes an Allied minor ally. In both cases, all Vichy colonies become Free French, along with the forces in them, and Britain receives the prorated BRPs for Vichy France and the Free French colonies. All Vichy French units which survive the change in sides ( 85.5 ) become either British associated minor or minor allied units and, if eliminated, may only be rebuilt in any Allied-controlled hex in continental France.

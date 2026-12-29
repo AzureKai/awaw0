@@ -1,0 +1,167 @@
+Rule 88. THE MIDDLE EAST
+
+ 88. THE MIDDLE EAST 
+ 88.1 OVERVIEW 
+
+ 88.2 ARABIA 
+
+ 88.3 EGYPT AND THE SUEZ CANAL 
+
+ 88.4 ETHIOPIA 
+
+ 88.5 IRAQ AND RELATED AREAS 
+
+ 88.6 PERSIA 
+
+ 88.1 OVERVIEW: 
+
+ 88.11 AREA COVERED: 
+The following countries are considered to be part of the Middle East: 
+
+ A. 
+Arabia.
+
+ B. 
+Egypt, including the Suez canal.
+
+ C. 
+Ethiopia.
+
+ D. 
+Iraq, Kuwait, Lebanon-Syria, Palestine and TransJordan.
+
+ E. 
+Persia.
+
+ 88.2 ARABIA: 
+
+ 88.21 Arabia is a neutral minor country with no BRP value for game purposes. Neither side may enter neutral Arabia without paying 10 BRPs for a declaration of war. Initial conquest of Arabia occurs when the attacker gains control of Kaf and Jauf.
+
+ 88.3 EGYPT AND THE SUEZ CANAL: 
+
+ 88.31 EGYPT: 
+Egypt is a British colony worth 5 BRPs, with Cairo as its capital.
+
+ 88.32 ALEXANDRIA AND SUEZ: 
+The loss of Alexandria and/or Suez affects the USAT level and British and Italian DP allotments, but does not directly cost Britain BRPs. Wafdist control of Suez or Alexandria does not affect the USAT level or Italian DP allotments, but does reduce the British DP allotment.
+
+ 88.33 WAFDIST PARTISANS: Germany may construct and operate up to two Wafdist partisans in Egypt as permitted by the Axis Moslem Unrest production result ( 42.26G ). These results are used to create and expand the Wafdist partisan force pool. Wafdist partisans may be built at the rate of one partisan per turn.
+
+ 88.34 SUEZ CANAL: 
+
+ 88.341 NAVAL ACTIVITIES PERMITTED: The Suez canal consists of hexsides LL30/LL31, MM30/LL31 and MM30/MM31. The Suez canal is treated as a river for all purposes, including ground movement and combat, with the exception that naval units may move through the canal.
+
+ 88.342 REQUIREMENTS: Naval activities through the Suez canal are permitted only if all the hexes adjacent to the canal are under friendly control. For the purposes of air and naval interception, naval units moving through the Suez canal pass through hexes MM30 and LL31. The two hexes south of the canal (the Gulf of Suez) are full sea hexes and are treated accordingly.
+
+ 88.343 SEA ESCORT FROM SUEZ: 
+Allied naval units based in Suez may provide protection for a unit NRing to Basra, Abadan, Ethiopia, the India box, the Australia box, the South Africa box and, provided the Suez canal is open, may sea escort units NRed to a Mediterranean port.
+
+ 88.344 CLOSING THE SUEZ CANAL: The Suez canal may not be used by the Western Allies if any hexes adjacent to it are under Axis, including Wafdist partisan, control. The same applies in reverse if the Axis have captured the Suez canal.
+
+ 88.35 DISPLACEMENT FROM PORT SAID AND SUEZ: Allied naval units displaced from Port Said by Axis ground units go into the Mediterranean and may not move through the Suez canal off the southern edge of the mapboard. Similarly, Allied naval units displaced from Suez by Axis ground units go to the India box, Basra or Abadan, as the Allied player wishes, but may not move through the Suez canal into the Mediterranean. Naval units displaced from Suez are subject to Axis air attacks as they leave Suez or appear in the Persian Gulf.
+
+ 88.36 NRs THROUGH SUEZ: 
+Allied units may be NRed from Suez to the South Africa box ( 28.753 ), the India box ( 28.754 ), the Australia box ( 28.755 ), the Ethiopia box ( 88.422A ), Basra or Abadan. Ground and air units NRed from these locations to Suez may NR further into the Mediterranean during the same turn, provided there are destroyers in Suez to provide sea escort. NRs between Suez and Basra or Abadan do not pass through any mapboard box and therefore do not incur a one-turn delay.
+
+ 88.37 AXIS USE OF THE SUEZ CANAL: 
+The Axis may use the Suez canal for the following three purposes. Other Axis naval activities through the Suez canal and from Suez are prohibited. Axis fleets in Suez which are displaced by Allied ground units are eliminated, even if Basra or Abadan is Axis controlled.
+
+ A. REINFORCEMENT OF ETHIOPIA: Italy may NR one ground unit to Ethiopia each turn before Italy and Britain are at war. The Axis may NR one ground unit to Ethiopia each turn while Britain is neutral following a British surrender if the Axis control the Suez canal.
+
+ B. RAIDERS: Up to three Italian or German ships in total may raid from Suez if the Axis have captured the Suez canal and control Ethiopia ( 21.532C ).
+
+ C. SUBMARINES: German submarines may enter the Indian Ocean SW box if the Axis have captured the Suez canal and control Ethiopia.
+
+ 88.4 ETHIOPIA: 
+
+ 88.41 ETHIOPIA: Ethiopia is an Italian colony with no BRP value, represented by the Ethiopia box. Italy begins the game with three 1-3 infantry units in Ethiopia. If Italy failed to conquer Ethiopia in Gathering Storm , Ethiopia remains neutral and plays no part in A World at War .
+
+ 88.42 ENTERING AND LEAVING ETHIOPIA: Units may enter and leave Ethiopia only during the redeployment phase:
+
+ 88.421 AXIS: Axis units may enter or leave Ethiopia prior to an Allied conquest of Ethiopia as follows: 
+
+ A. The Axis may NR one ground unit to or from Ethiopia each turn through the Suez canal as permitted by 88.37A . Italian units may not be removed from Ethiopia prior to the outbreak of war between Britain and Italy.
+
+ B. The Axis may SR one ground unit to or from Ethiopia each turn off the southern edge of the mapboard if the Axis control one or more of Egyptian hexes NN27-NN30.
+
+ 88.422 WESTERN ALLIES: Western Allied units may enter or leave Ethiopia once the Western Allies are at war with Italy as follows: 
+
+ A. The Western Allies may NR ground units to or from Ethiopia using Indian Ocean transports.
+
+ B. The Western Allies may SR one ground unit to or from Ethiopia each turn off the southern edge of the mapboard if the Western Allies control one or more of Egyptian hexes NN27-NN30.
+
+ C. The Western Allies may SR one ground unit to or from Ethiopia from the South Africa box.
+
+ 88.423 RESTRICTIONS: 
+
+ A. Air and naval units may not enter the Ethiopia box. 
+
+ B. Ground units may not enter and leave the Ethiopia box in the same redeployment phase.
+
+ C. Ground units may not enter or leave the Ethiopia box other than during the redeployment phase and may not TR into Ethiopia.
+
+ D. Western Allied ground units may not enter the Ethiopia box until the Western Allies and Italy are at war.
+
+ 88.424 VOLUNTARY ELIMINATION PROHIBITED: Units in Ethiopia may not be voluntarily eliminated.
+
+ 88.43 CONQUEST OF ETHIOPIA: Ethiopia is conquered by the Allies if there are at least twice as many Western Allied ground factors in Ethiopia as there are Axis ground factors in Ethiopia for one complete game turn plus the following Axis player turn. Ethiopia then surrenders at the end of that Axis player turn, with the following effects:
+
+ A. All Axis units in Ethiopia are eliminated and are removed from their owning country's force pool unless they can trace a supply line from Egypt through one of Egyptian hexes NN27-NN30, in which case the Axis units remaining in Ethiopia are returned to their force pools and may be rebuilt.
+
+ B. Axis raiders and German submarines may not operate in the Indian Ocean from Suez.
+
+ 88.431 EFFECT OF ITALIAN SURRENDER: 
+If Italy surrenders while it still controls Ethiopia, the control of Ethiopia is determined after all Italian units are removed ( 56.3 ). If the Axis have as many or more ground factors in Ethiopia than the Allies, then Germany retains control of Ethiopia. If the Allies have more ground factors in Ethiopia than the Axis, then the Allies conquer Ethiopia. If neither side has factors in Ethiopia then it is controlled by no one until one side or the other moves a unit into it.
+
+ 88.432 RECONQUEST PROHIBITED: Ethiopia may not be reconquered by the Axis.
+
+ 88.44 COMBAT PROHIBITED: 
+Offensive and attrition combat is prohibited in the Ethiopia box.
+
+ 88.45 SUPPLY: 
+All Axis and Western Allied ground units are considered to be in unlimited supply while in Ethiopia.
+
+ 88.46 EFFECT OF CONTROL OF ETHIOPIA: Axis control of Ethiopia is required for Axis naval operations from Suez ( 88.37B , C). Axis control of Ethiopia does not affect Allied naval movement from Suez into the Indian Ocean or any other Allied Indian Ocean activities. 
+ Axis units in Ethiopia are considered to be in Africa for the purposes of 
+diplomatic die rolls for Spain and Vichy France and Italian surrender conditions 
+( 56.11B ). 
+
+ 88.5 IRAQ AND RELATED AREAS: 
+
+ 88.51 IRAQ: 
+Iraq is a British colony with no BRP value, with its capital at Baghdad.
+
+ 88.52 SUPPLY: Baghdad is a limited supply source for the side that controls it ( 30.265 ). The Western Allies may trace sea supply through the Indian Ocean to Basra.
+
+ 88.53 OIL: Mosul is an oil center with the capacity to offset three oil effects ( 33.22B ).
+
+ 88.54 WESTERN ALLIED NRs TO AND FROM BASRA: The Allies may NR units to and from Basra through the Indian Ocean to and from Suez, Abadan, Ethiopia, and the South Africa, India and Australia boxes.
+
+ 88.55 NO AXIS DECLARATION OF WAR ON IRAQ REQUIRED: The Axis may enter Iraq without a declaration of war. If Britain has surrendered and the Axis are not at war with the U.S., Germany must declare war on the U.S. before Axis units may enter Iraq.
+
+ 88.56 PALESTINE, TRANSJORDAN AND KUWAIT: 
+Palestine is a British colony worth 5 BRPs, with Jerusalem as its capital. TransJordan is a British colony with no BRP value, with Amman as its capital. Kuwait is a British colony with no BRP value, with Al Kuwait as its capital. 
+
+ 88.57 ARAB PARTISANS: Germany may construct and operate up to two Arab partisans in Iraq, Kuwait, Palestine, Transjordan, Lebanon/Syria and Arabia, as permitted by the Axis Moslem Unrest research results. These results are used to create and expand the Arab partisan force pool for this area. Arab partisans may be built at the rate of one partisan per turn.
+
+ 88.6 PERSIA: 
+
+ 88.61 PERSIA NEUTRAL: 
+Persia is a neutral country with no BRP value, with its capital in Tehran. Persia may become involved in the war if a major power declares war on it or if the Western Allies open the Persian BRP route. A neutral Russian declaration of war on Persia is considered an Allied declaration of war once Germany and Russia are at war.
+
+ 88.62 ENTRY INTO PERSIA: 
+Axis and Allied units may only enter Persia following an Axis or Allied declaration of war or after opening the Persian BRP route.
+
+ 88.63 PERSIAN PARTISANS: 
+Germany may construct and operate up to two Persian partisans in Persia as permitted by the Axis Moslem Unrest research results if the Allies have declared war on Persia or activated the Persian BRP route ( 11.341A ). These results are used to create and expand the Persian partisan force pool. Persian partisans may be built at the rate of one partisan per turn. 
+
+ 88.64 PERSIAN BRP ROUTE: 
+The Western Allies may open the Persian BRP route on any turn following the initial outbreak of war between Germany and Russia. If the Allies or the Axis have declared war on Persia, then the Persian BRP route may be opened for only 15 BRPs instead of the normal 25 BRPs.
+
+ 88.641 EFFECTS OF OPENING THE PERSIAN ROUTE: 
+The opening of the Persian route by the Western Allies places all Persian hexes, except those under Axis control, under the joint control of all Western Allied major powers and allows off-board NRs to and from Abadan ( 40.524 ). Any Russian-controlled hexes in Persia pass to Western Allied control. The Allies may redeploy units through Persian hexes in the turn in which the Persian route is opened.
+
+ 88.642 AXIS UNITS IN PERSIA: Once the Western Allies have opened the Persian route, Axis units may enter Persia without the need for a declaration of war on Persia. Axis units in Persia when the Western Allies open the Persian route are considered to be in 
+ at least partial supply during the first Axis player turn following the opening of the Persian route.
+
+ 88.643 TEHRAN AS A SUPPLY SOURCE: Tehran is an Allied limited supply source if under Allied control.

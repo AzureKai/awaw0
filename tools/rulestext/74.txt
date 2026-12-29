@@ -1,0 +1,30 @@
+Rule 74. BRITISH ASIAN COLONIES
+
+ 74. BRITISH ASIAN COLONIES 
+ 74.1 BRITISH COLONIES 
+
+ 74.2 EFFECT ON BRITISH BRP LEVEL 
+
+ 74.3 STRAIT OF MALACCA 
+
+ 74.1 BRITISH COLONIES: 
+
+ 74.11 At the start of the game, Britain controls the following Asian colonies:
+
+ A. Burma (10 BRPs). Capital: Rangoon.
+
+ B. Malaya (10 BRPs). Capital: Kuala Lumpur.
+
+ C. Sarawak (0 BRPs). Capital: Kuching.
+
+ D. Hong Kong (5 BRPs).
+
+ E. Singapore (5 BRPs).
+
+ 74.2 EFFECT ON BRITISH BRP LEVEL: 
+
+ 74.21 BRPs ADDED NORMALLY: Beginning in the 1940 YSS, Britain includes the BRP value of its Asian colonies in its BRP total in the same manner as for its Middle Eastern colonies. 
+
+ 74.3 SINGAPORE: 
+
+ 74.31 STRAIT OF MALACCA: Singapore controls the Strait of Malacca (EE11, FF10). Naval activities are not permitted through these two hexes unless Singapore is controlled by friendly forces. Naval activities ending in or passing through hex EE11 (Singapore) may only be intercepted in hex EE11 if the naval activity was on the intercepting player's side of the Strait ( 21.2111 ).

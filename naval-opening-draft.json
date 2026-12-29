@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "name": "1939 秋欧洲舰队初设草案",
+  "ports": {
+    "de": ["Wilhelmshaven", "Kiel"],
+    "it": ["Taranto", "Naples"],
+    "uk": ["Scapa Flow", "Rosyth", "Plymouth", "Gibraltar", "Alexandria"],
+    "fr": ["Brest", "Lorient", "Marseille"],
+    "ru": ["Leningrad", "Sevastopol", "Odessa"]
+  },
+  "taskForces": [
+    { "id": "DE-NORTH", "nation": "de", "name": "北海水面舰队", "port": "Wilhelmshaven", "alternates": ["Kiel"], "factors": { "fastCapital": 6, "cruiser": 4, "destroyer": 4 } },
+    { "id": "IT-CENTRAL", "nation": "it", "name": "中地中海舰队", "port": "Taranto", "alternates": ["Naples"], "factors": { "fastCapital": 6, "cruiser": 6, "destroyer": 6 } },
+    { "id": "GB-HOME", "nation": "uk", "name": "本土舰队", "port": "Scapa Flow", "alternates": ["Rosyth"], "factors": { "fastCapital": 8, "slowCapital": 6, "cruiser": 4, "destroyer": 4, "fastCarrier": 2 } },
+    { "id": "GB-WEST", "nation": "uk", "name": "西部航道分舰队", "port": "Plymouth", "alternates": ["Rosyth", "Gibraltar"], "factors": { "cruiser": 4, "destroyer": 6 } },
+    { "id": "GB-MED", "nation": "uk", "name": "地中海舰队", "port": "Alexandria", "alternates": ["Gibraltar"], "factors": { "slowCapital": 6, "cruiser": 4, "destroyer": 4, "fastCarrier": 2 } },
+    { "id": "FR-ATL", "nation": "fr", "name": "大西洋快速舰队", "port": "Brest", "alternates": ["Lorient"], "factors": { "fastCapital": 6, "cruiser": 4, "destroyer": 4 } },
+    { "id": "FR-MED", "nation": "fr", "name": "地中海舰队", "port": "Marseille", "alternates": [], "factors": { "slowCapital": 6, "cruiser": 4, "destroyer": 4 } },
+    { "id": "SU-BALTIC", "nation": "ru", "name": "波罗的海舰队", "port": "Leningrad", "alternates": [], "factors": { "slowCapital": 4, "cruiser": 2, "destroyer": 4 } },
+    { "id": "SU-BLACK", "nation": "ru", "name": "黑海舰队", "port": "Sevastopol", "alternates": ["Odessa"], "factors": { "slowCapital": 2, "cruiser": 4, "destroyer": 4 } }
+  ]
+}

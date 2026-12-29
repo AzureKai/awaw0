@@ -1,0 +1,221 @@
+Rule 43. ATOMICS
+
+ 43. ATOMICS 
+ 43.1 OVERVIEW 
+
+ 43.2 STRATEGIC ATOMIC ATTACKS 
+
+ 43.3 EFFECTS OF STRATEGIC ATOMIC ATTACKS 
+
+ 43.4 TACTICAL ATOMIC ATTACKS 
+
+ 43.5 MULTI-TARGET ATOMIC ATTACKS 
+
+ 43.1 OVERVIEW: 
+
+ 43.11 RESEARCH: Atomic bombs may only be constructed by Germany, Russia and the U.S (EXCEPTION: Japan may conduct atomic research if permitted by Storm Over Asia transition rule 6.62B). Atomic bomb production requires the research results set out below. All atomic research except atomic general research is subject to the restrictions on RP allocation which apply to high technology projects ( 41.31C ):
+
+In classic A World at War , Japan may not conduct atomic research.
+
+ A. CONTROLLED REACTION: 
+
+ RPs may not be allocated to controlled reaction research until the 1941 YSS.
+
+ An "8+" research result for controlled reaction is required before a research roll made be made for plutonium production or the atomic bomb.
+
+ B. URANIUM SEPARATION: 
+
+ RPs may not be allocated to uranium separation research until the 1944 YSS.
+
+ C. PLUTONIUM PRODUCTION: 
+
+ RPs may not be allocated to plutonium production research until the 1944 YSS.
+
+ D. ATOMIC BOMB: 
+
+ RPs may not be allocated to atomic bomb research until the 1944 YSS.
+
+ RPs allocated to atomic bomb research may not be activated until an "8+" research result for controlled reaction has been achieved and the material for at least one bomb is available.
+
+ Provided the fissionable material is available, a "4-6" atomic bomb research result allows the construction of uranium bombs; a "7+" atomic bomb research result also allows the construction of plutonium bombs.
+
+ 43.12 PRODUCTION OF FISSIONABLE MATERIALS: Atomic bombs require the production of fissionable material from uranium plants and/or plutonium reactors:
+
+ A. URANIUM PLANTS: 
+
+ Uranium plants are a high technology project. Each uranium plant costs 8 RPs. RPs may not be invested in uranium plant production until the 1942 YSS.
+
+ Uranium plants do not begin to produce fissionable material until a research result for uranium separation has been achieved.
+ 
+ The delay in obtaining fissionable material for the first uranium bomb depends on the first research result for uranium separation.
+ A higher research result for uranium separation in a subsequent year may reduce the delay in obtaining fissionable material from uranium plants. The higher result is applied to existing uranium plants from the turn in which it occurs if this speeds production.
+ 
+ Regardless of the level of uranium separation research, each uranium plant produces fissionable material for one additional atomic bomb every four turns after the material for the first bomb is produced.
+ 
+ B. PLUTONIUM REACTORS: 
+
+ Plutonium reactors are a high technology project. Each plutonium reactor costs 6 RPs. RPs may not be invested in plutonium reactor production until the 1943 YSS.
+
+ Plutonium reactors do not begin to produce fissionable material until a research result for plutonium production has been achieved.
+ 
+ The delay in obtaining fissionalbe material for the first plutonium bomb depends on the first research result for plutonium production.
+ A higher research result for plutonium production in a subsequent year may reduce the delay in obtaining fissionable material from plutonium reactors. The higher result is applied to existing plutonium reactors from the turn in which it occurs if this speeds production.
+ 
+ Regardless of the level of plutonium production research, each plutonium reactor produces fissionable material for one additional atomic bomb every two turns after the material for the first bomb is produced.
+
+EXAMPLE: In Fall 1944, the Western Allies achieve an "8" research result for plutonium production and produce a plutonium reactor. That plutonium reactor will produce enough fissionable material for an atomic bomb in five turns (Winter 1945).
+
+In Spring 1945, the Western Allies achieve a "9" research result for plutonium production and produce a second plutonium reactor. The second plutonium reactor will produce enough fissionable material for an atomic bomb in four turns (Spring 1946). The result would not be applied to the plutonium reactor produced in 1944, because it was producing enough fissionable material for an atomic bomb in Winter 1945, and rebuilding it to apply the improved technology would delay production by a turn.
+
+Had the 1945 research result for plutonium production been an "11+", reducing the delay to two turns, it would apply to the 1944 plutonium reactor, which would produce enough fissionable material for an atomic bomb in Fall 1945, rather than Winter 1945.
+
+ 43.13 USE: Once all research conditions are met and sufficient fissionable material is available, atomic bombs are immediately assembled and may be used against enemy strategic, military, air or naval targets. The method of delivery and effect depends upon the type of target selected.
+ Each atomic bomb may only be used once. Is a rule required to make this clear? Disputes have arisen over more obvious points...
+
+ 43.2 STRATEGIC ATOMIC ATTACKS: 
+
+ 43.21 TIMING: Atomic attacks against strategic targets are made by the moving player immediately after resolving SW combat.
+
+ 43.22 DELIVERY: Strategic atomic attacks may be made only by strategic bomber or rocket against any otherwise eligible target, by German advanced submarine against the Atlantic U.S. box, or by Japanese advanced submarines against the Pacific U.S. box.
+
+In classic A World at War , Japan may not conduct atomic attacks.
+
+ 43.221 STRATEGIC BOMBERS: Only strategic bombers may be used to drop an atomic bomb. Army air units used for conventional bombing may not make atomic attacks.
+
+ 43.222 ROCKETS: Rockets may be used to deliver atomic bombs at a range of three European (two Pacific) hexes if a "12+" research result for rockets is in effect.
+
+ 43.223 WESTERN ALLIED ATOMIC ATTACKS: Both American and British strategic bombers and rockets may be used to deliver Western Allied atomic bombs.
+
+ 43.224 ADVANCED SUBMARINES: Germany may make one strategic atomic attack against the U.S. for each advanced submarine factor in the Atlantic SW box. Japan may make one strategic atomic attack against the U.S. for each advanced submarine factor in the Pacific SW box.
+
+In classic A World at War , Japan may not conduct atomic attacks.
+
+ 43.23 TARGETS: Strategic atomic attacks may only be made against eligible bombing targets ( 26.3 ) within range of the required base.
+
+ 43.24 RESOLUTION OF ATOMIC ATTACKS BY STRATEGIC BOMBER: 
+A strategic atomic attack may be made by strategic bomber if at least one strategic bomber factor is unaffected both by air combat with the defender's air units, if any, and the defender's SW combat dice roll. Once it is determined whether a strategic atomic attack by strategic bomber is permitted, the attacker announces whether it is making the attack.
+
+ 43.25 RESOLUTION OF ATOMIC ATTACKS BY ROCKET: 
+Atomic attacks made by rocket ( 43.222 ) may not be intercepted.
+
+ 43.26 RESOLUTION OF ATOMIC ATTACKS BY ADVANCED SUBMARINES: 
+Atomic attacks made by advanced submarines ( 43.224 ) may not be intercepted.
+
+ 43.3 EFFECTS OF STRATEGIC ATOMIC ATTACKS: 
+
+ 43.31 ATOMIC ATTACK MARKERS: 
+
+ 43.311 PLACEMENT OF ATOMIC ATTACK MARKERS: A successful atomic attack results in the placement of an atomic attack marker on the target hex or in the attacked mapboard box, with the effects outlined below.
+
+ 43.312 ONE STRATEGIC ATTACK PER HEX: Each hex may be subject to only one successful strategic atomic attack per game. If more than one atomic bomb is detonated in the same hex in the same turn, these additional atomic attacks are considered tactical atomic attacks against enemy air or naval units in the target hex ( 43.44 ) and have no political or resistance effects. Only one atomic attack marker would be placed. Similarly, subsequent atomic attacks against a hex which has already been subject to a successful strategic atomic attack have no political or resistance effects and do not result in the placement of an atomic marker.
+
+ 43.32 POLITICAL EFFECTS: 
+
+ 43.321 SURRENDER AND RESISTANCE EFFECTS: Successful strategic atomic attacks trigger the following political effects:
+
+ A. GERMAN SURRENDER: The first successful strategic atomic attack against a target in Germany permanently reduces the German surrender level by three; the second such attack permanently reduces the German surrender level by an additional two; each additional attack permanently reduces the German surrender level by an additional one.
+
+ B. RESISTANCE LEVELS: The first successful strategic atomic attack against a hex in Japan, Britain or Russia permanently reduces the target's resistance level by three; the second such attack permanently reduces the target's resistance level by an additional two; each additional attack permanently reduces target's resistance level by an additional one.
+
+ C. WESTERN ALLIED SUSPENSION OF HOSTILITIES: If
+Germany or Japan makes a successful strategic atomic attack against a hex
+in Britain or the U.S., and the Western Allies do not have the atomic bomb,
+the Western Allies suspend hostilities in the relevant theater ( 62.1 ).
+
+ 43.322 NOTIONAL HEX CONTROL: A hex containing an atomic attack marker is considered to be controlled by the attacker for the purposes of resistance level determination, DP calculations and surrender, but not for other purposes.
+
+ 43.33 DIPLOMATIC EFFECTS: 
+
+ 43.331 ONE ADDITIONAL DP RECEIVED: For each successful atomic attack against an enemy target, the United States, Germany and Russia, as the case may be, receives one additional DP in all future YSS.
+
+ 43.332 USAT EFFECTS: Each German atomic attack in Europe causes a deterioration in Germany's relations with the United States, as set out in the USAT Table.
+
+ 43.34 ECONOMIC EFFECTS: 
+
+ 43.341 If a key economic area or IC is subject to successful strategic atomic attack, the owner immediately loses the value of the key economic area or IC; or 25 BRPs, whichever is less, in addition to any BRP losses from conventional bombing, up to the economic value of the target hex ( 26.71 ).
+
+ 43.342 Each successful German or Japanese strategic atomic attack against
+a U.S. box causes the U.S. to lose 25 BRPs, in addition to any BRP losses
+from conventional bombing. Each successful German or Japanese strategic
+atomic attack against the Urals box causes Russia to lose 25 BRPs, in
+addition to any BRP losses from conventional bombing, up to the economic
+value of the Urals box ( 26.71 ).
+
+ 43.343 An atomic attack has no effect on the economic value of the target
+hex for YSS purposes.
+
+ In classic A World at War , Japan may not conduct atomic attacks.
+
+ 43.344 
+For every three BRPs (round down) lost to a strategic atomic attack on a key economic area, IC or mapboard box, the construction limit of the defending major power is reduced by one in its next player turn.
+
+ 43.35 OIL: 
+
+ 43.351 OIL CENTERS: 
+An oil center which is subject to a successful strategic atomic attack incurs the maximum possible damage. Brunei and Palembang may not be subject to strategic atomic attack.
+
+ 43.352 SYNTHETIC OIL PLANTS: 
+A successful strategic atomic attack eliminates all synthetic oil plants in the target hex. Another synthetic oil plant may be built in the same hex for the normal expenditure of RPs.
+
+ 43.36 ATOMIC ATTACK MARKERS PERMANENT: 
+Atomic attack markers may not be removed.
+
+ 43.4 TACTICAL ATOMIC ATTACKS: 
+
+ 43.41 NO RESTRICTION: Tactical atomic attacks may be made against any hex.
+
+ 43.42 MILITARY ATTACKS: 
+
+ 43.421 OFFENSIVE: An atomic attack may be made by the moving player against enemy ground unit(s) during the regular combat phase immediately before making the first combat die roll to resolve an offensive ground attack of 1:1 odds or greater against those units. The defending units must be adjacent to a fully supplied attacking ground unit or in a hex which is the target of a seaborne invasion. Atomic attacks may not be made during overruns, by airborne units which have airdropped, or during exploitation.
+
+ 43.422 DEFENSIVE: 
+An atomic attack may be made by the defender immediately before the attacker makes the first combat die roll to resolve an offensive ground attack against fully supplied defending ground unit(s), after the attacker has announced any offensive tactical atomic attacks ( 43.421 ). The attacker must carry out its attack, with the defender receiving a +1 DM ( 43.424B ). Defensive atomic attacks are permitted in any round of ground combat and against airdrops and exploitation attacks, but not against overruns.
+
+ 43.423 NO INTERCEPTION PERMITTED: 
+Atomic attacks against adjacent ground units may not be intercepted.
+
+ 43.424 EFFECTS: 
+Tactical atomic attacks against enemy ground units have the following effects in the ground combat round for which they are made:
+
+ A. OFFENSIVE: 
+The defender incurs a -1 DM.
+
+ B. DEFENSIVE: 
+The defender receives a +1 DM.
+
+ C. CUMULATIVE EFFECTS: 
+If a player uses more than one atomic bomb in a single round of ground combat, the effects are cumulative. For example, if the attacker made two tactical atomic attacks in conjunction with a ground attack, the defender would incur a -2 DM.
+
+ D. MUTUAL ATOMIC ATTACKS: 
+If both sides use atomic bombs in the same ground combat, the effects cancel.
+
+ 43.43 ADVANCED SUBMARINE ATTACKS: 
+
+ 43.431 TACTICAL ATOMIC ATTACKS: Tactical atomic attacks against naval bases and shipyards may be made by advanced submarine during the combat phase as set out below.
+
+ 43.432 ADVANCED SUBMARINE BASING: Advanced submarines which attempt to make an tactical atomic attack must, at the start of their combat phase, be based in an operational port within 20 (Europe) or 10 (Pacific) hexes of the enemy base.
+
+ 43.433 ADVANCED SUBMARINES IN AN SW BOX: Advanced submarines operating in an SW box may not attempt tactical atomic attacks.
+
+ 43.434 AUTOMATIC SUCCESS: Tactical atomic attacks by advanced submarines automatically succeed.
+
+ 43.435 RESOLVING ATOMIC ATTACKS BY ADVANCED SUBMARINE: A tactical atomic attack by advanced submarine permits the attacker to roll two dice using the "20" row for air squadrons on the Naval Attack Table ( 23.44 ) against ships in port, or the "20" row of the Strategic Warfare Combat Table ( 24.62 ) against ships under construction in a shipyard ( 26.76 ). A critical hit die roll is made for named ships damaged or sunk by an atomic attack ( 20.5241D ).
+
+ 43.436 ADVANCED SUBMARINE ATTACKS AGAINST MAP-BOARD BOXES PROHIBITED: Advanced submarines may not make tactical atomic attacks against Allied naval units in mapboard boxes. For strategic atomic attacks against U.S. boxes, see 43.2 .
+
+ 43.44 STRATEGIC BOMBER AND ROCKET ATTACKS: 
+
+ 43.441 RESOLVED AS ATOMIC ATTACKS AGAINST CITIES: 
+Strategic bombers and rockets may make tactical atomic attacks against air and naval units in enemy bases or against naval units under construction in enemy shipyards. Atomic attacks against more than one of these three types of targets, or a strategic atomic attack against the same hex, require more than one atomic bomb. The delivery of atomic bombs against such targets is handled in the same manner as strategic atomic attacks ( 43.2 ).
+
+ 43.442 EFFECTS AGAINST AIR AND NAVAL UNITS: 
+For each successful atomic attack against enemy air or naval units, the attacker makes one unmodified dice roll using the "20" row for air squadrons on the Naval Attack Table ( 23.44 ) and applies the result as desired against any enemy air or naval units in the target hex. A critical hit die roll is made for named ships damaged or sunk by an atomic attack ( 20.5241D ).
+
+ 43.443 EFFECTS AGAINST SHIPYARDS: 
+For each successful atomic attack against an enemy shipyard, the attacker makes one unmodified dice roll using the "20" row of the Strategic Warfare Combat Table and applies the result as desired against any enemy naval units in the shipyard ( 26.76 ).
+
+ 43.5 MULTI-TARGET ATOMIC ATTACKS: 
+
+ 43.51 TARGET ANNOUNCED IN ADVANCE: 
+If an atomic attack is directed against a hex containing more than one type of target, the attacker must announce the target in advance.
+ Hexes may be rich in atomic targets. For example, a German objective hex may also contain a synthetic oil plant, as well as air units. When an atomic attack is made against such a hex, the attacker must announce whether it is attacking the hex strategically or is attacking the air units in a tactical atomic attack. In this example, the synthetic oil plant would be destroyed by a successful strategic atomic attack against the objective hex, but would be unaffected by a successful tactical atomic attack against the German air units based in the hex.

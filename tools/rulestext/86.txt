@@ -1,0 +1,92 @@
+Rule 86. SCANDINAVIA
+
+ 86. SCANDINAVIA 
+ 86.1 DENMARK 
+
+ 86.2 FINLAND 
+
+ 86.3 NORWAY 
+
+ 86.4 SWEDEN 
+
+ 86.5 GEOGRAPHICAL RESTRICTIONS 
+
+ 86.1 DENMARK: 
+
+ 86.11 DENMARK: Denmark is a neutral minor country worth 10 BRPs with no forces.
+
+ 86.12 DECLARATIONS OF WAR: 
+
+ 86.121 DENMARK AND NORWAY: A major power may declare war on Denmark and Norway as a unit by making a single declaration of war at a cost of 10 BRPs, although a major power may declare war only on one or the other if it wishes ( 50.22B ).
+
+ 86.122 EFFECT OF GERMAN DECLARATION OF WAR: If Germany declares war on Denmark, Denmark does not resist German occupation and all Danish hexes are deemed to have been controlled and fully supplied by Germany from the start of the Axis player turn in which it declared war. In the turn in which Germany declares war on Denmark, Germany and Italy may place airbases in Danish hexes and Axis air units may operate out of those airbases and Copenhagen. Germany receives the prorated Danish BRPs in the turn after it declares war on Denmark, in the same manner as for any other conquest.
+
+ 86.13 NAVAL OPERATIONS: Naval movement through the Kattegat (H32 and H33) is permitted only if Copenhagen and H33 are under friendly or neutral control ( 21.211D ). The beach hex D35 in southern Norway may thus be invaded from Kiel or other Baltic ports only if Copenhagen and H33 are under friendly or neutral control.
+
+ 86.2 FINLAND: 
+
+ 86.21 FINLAND: Finland is a neutral minor country worth 10 BRPs. 
+
+ 86.22 FINLAND AS A DIPLOMATIC TARGET: Finland may be named as a diplomatic target any time during the year that Germany wishes, and whether or not it has placed any DPs in Finland ( 49.423 ).
+
+ 86.23 LIMITS ON AXIS FORCES: No more than five Axis naval/ground/air factors may enter or trace supply into or through Finland, even after Finnish association, activation or if Finland has been conquered by the Allies. No more than one Axis armor unit is permitted. Finnish and Swedish units do not count against this limit.
+
+ 86.24 FINNISH BORDER HEXES: Russia and Finland may fight over the Finnish border hexes ( 67 ).
+
+ 86.25 FINNISH TOUGHNESS: Finnish units are not subject to a -1 DM when defending outside their own country ( 15.33B ).
+
+ 86.3 NORWAY: 
+
+ 86.31 NORWAY: Norway is a neutral minor country worth 10 BRPs.
+
+ 86.32 IRON ORE SHIPMENTS: Swedish iron ore is shipped to Germany every turn ( 86.42 ), and in winter and spring turns is transported via ship along the coast of Norway. Germany's construction limit is reduced by five BRPs each turn that iron ore shipments to Germany are interrupted ( 86.421 ). Iron ore shipments are interrupted during winter and spring turns if either of the following conditions apply:
+
+ A. The Allies control Bergen.
+
+ B. The Allies have mined Norwegian waters, with or without Norwegian consent, and Germany does not control Bergen. 
+
+ 86.33 MINING NORWEGIAN WATERS: The Western Allies may mine Norwegian waters by announcing the fact during the declaration of war phase of any Western Allied fall or winter player turn, provided Germany does not already control Norway. Once the Western Allies announce they are mining Norwegian waters, they may not reverse their decision.
+
+ 86.34 NORWEGIAN CONSENT: If a diplomatic result of "0" or less for Norway is in effect or if Norway has associated with the Western Allies after a German attack, Norway consents to the mining of its waters and there are no diplomatic or political repercussions.
+
+ 86.35 NO NORWEGIAN CONSENT : Mining Norwegian waters without Norwegian consent triggers the following diplomatic and political effects:
+
+ A. The USAT level is reduced by one.
+
+ B. A +1 modifier applies to all future diplomatic die rolls for Norway.
+
+ C. Germany may make a reaction die roll for Norway during its next diplomatic phase.
+
+ 86.36 DURATION OF MINING: The mining of Norwegian waters continues in effect until Germany gains control of Norway diplomatically or by conquering it. If Germany obtains an "8" or greater diplomatic result for Norway in a winter or spring turn, Germany's construction limit is not reduced by five BRPs from the interruption of iron ore shipments because it is deemed to have gained control of Norway from the start of the Axis player turn. See 86.421 for timing.
+
+ 86.37 GERMAN ATOMIC RESEARCH: Norway was the only significant source of the heavy water Germany used in its atomic research program. Germany incurs a -2 modifier for controlled reaction research die rolls if:
+
+ A. The Allies control Oslo; or
+
+ B. A diplomatic result of "1-2" or less for Norway is in effect.
+
+ 86.38 DECLARATIONS OF WAR: A major power may declare war on Norway and Denmark as a unit by making a single declaration of war at a cost of 10 BRPs, although a major power may declare war only on one or the other if it wishes ( 50.22B ).
+
+ 86.4 SWEDEN: 
+
+ 86.41 SWEDEN: Sweden is a neutral minor country worth 15 BRPs. 
+
+ 86.42 IRON ORE SHIPMENTS: Swedish iron ore is shipped to Germany every turn. Iron ore shipments are interrupted if any of the following conditions exist:
+
+ A. The Allies control Stockholm. 
+
+ B. Germany declares war on Sweden and Sweden survives the initial German attack.
+
+ C. A diplomatic result of "0" or less for Sweden is in effect.
+
+ D. The Allies control Bergen or have mined Norwegian waters and Germany does not control Bergen (winter and spring only - 86.32 ). 
+
+ 86.421 EFFECTS: Germany's construction limit is reduced by five BRPs each turn iron ore shipments are interrupted. This determination is made when the Axis construction oil effects are determined. This effect is not cumulative and is reversed if iron ore shipments are restored.
+
+ 86.43 RUSSO-FINNISH WAR: If a Russo-Finnish border war escalates, Swedish infantry units may fight in Finland ( 67.25E ).
+
+ 86.44 SWEDISH TOUGHNESS: Swedish units are not subject to a 1 DM when defending outside their own country ( 15.33B ).
+
+ 86.5 GEOGRAPHICAL RESTRICTIONS: 
+
+ 86.51 GEOGRAPHICAL RESTRICTIONS AFTER ACTIVATION: Finnish, Swedish and Norwegian minor ally units are restricted to Norway, Sweden, Finland, and Russian hexes within three hexes by land of the Finnish border. Scandinavian ground and air units may be sea transported or NRed through the Norwegian North Sea coastal hexes and the Baltic Sea.

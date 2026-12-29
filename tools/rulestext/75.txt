@@ -1,0 +1,63 @@
+Rule 75. RESTRICTIONS ON FRENCH FORCES
+
+ 75. RESTRICTIONS ON FRENCH FORCES 
+ 75.1 HISTORICAL BASIS 
+
+ 75.2 GROUND ATTACKS 
+
+ 75.3 FRENCH UNITS IN BRITAIN 
+
+ 75.4 AXIS OCCUPATION OF PARIS 
+
+ 75.5 FRENCH UNITS CONFINED TO EUROPEAN THEATER 
+
+ 75.6 FRENCH COLONIAL UNITS 
+
+ 75.1 HISTORICAL BASIS: 
+
+ 75.11 France entered the war weakened by internal political strife and haunted by memories of the terrible casualties it suffered in World War I. These political weaknesses, which were distinct from the military incompetence which characterized Italy's war effort, are reflected in the following restrictions on the activities of French forces. These restrictions exist independently of Anglo-French cooperation restrictions ( 53.2 ).
+
+ 75.2 GROUND ATTACKS: 
+
+ 75.21 ATTACKS AT LESS THAN 1:1 ODDS PROHIBITED: French ground units may not carry out or assist in ground attacks at less than 1:1 odds. 
+
+ 75.3 FRENCH UNITS IN BRITAIN: 
+
+ 75.31 FRENCH UNITS PROHIBITED FROM ENTERING BRITAIN: French units may not enter or base in Britain.
+
+ 75.4 AXIS OCCUPATION OF PARIS: 
+
+ 75.41 ADDITIONAL RESTRICTIONS: The following additional restrictions apply while Paris is occupied by Axis ground units. These additional restrictions do not apply if Paris is merely Axis-controlled rather than occupied (i.e., if an Axis unit moved through Paris and did not remain in it). While Paris is occupied by Axis ground units:
+
+ 75.42 DECLARATIONS OF WAR PROHIBITED: France may not make any declarations of war. 
+
+ 75.43 NAVAL UNITS: French naval units may only change base. French naval units may not escort sea supply, conduct naval missions, intercept enemy naval activities, 
+ NR or provide sea escort.
+
+ 75.44 GEOGRAPHICAL RESTRICTIONS: French units may not leave France. French units already outside France may not enter enemy-controlled hexes. 
+
+ 75.45 OFFENSIVE OPERATIONS: France may conduct offensive operations only on the western front. France may conduct offensive operations only in conjunction with an attack on Paris at 1:1 or greater odds. France may not engage in attrition combat unless the Western Allies regain control of Paris.
+
+ 75.46 ATTACK ON PARIS: French attacks against Axis units blocking the movement of Western Allied units to Paris are prohibited. French units are limited to an attack against the Axis units in Paris, as follows:
+
+ A. Such an attack must be at odds of 1:1 or greater ( 75.21 ). French units may not participate in attacks at lower odds, even if such attacks could theoretically lead to the recapture of Paris.
+
+ B. Paris may not be attacked by French units unless at least one attacking Allied ground unit is in supply and is eligible to advance into Paris after combat. British units adjacent to Paris could only advance into Paris if Anglo-French cooperation restrictions do not apply. In rare cases, even if prohibited from advancing into Paris after combat, a British unit could recapture Paris if it were vacant by moving through it, either during movement or exploitation, despite Anglo-French cooperation restrictions.
+
+ C. If France lacks the BRPs to undertake offensive operations or is unable to obtain 1:1 odds against Paris, no attacks may be made by French units. If Axis defensive air support is required to immunize Paris against possible recapture, the Axis player indicates, if he wishes, that defensive air support is being provided to the Axis units in Paris. These calculations must take into account, however, the possible elimination of such defensive air support from Allied interception. Axis air units which commit to flying defensive air support on Paris may not be used for other purposes during the Allied player turn. 
+
+ D. While Paris is occupied by Axis ground units, French air units may only fly missions in support of a legal ground attack on Paris. The permitted air missions are ground support to assist the attack on the Paris hex, counterair missions against Axis air units which are in a position to provide defensive air support for Axis units in the Paris hex, and the interception of such defensive air support. French air units may not fly any other air missions while Paris is occupied by Axis units. If no legal ground attack on Paris is possible, France may not fly any air missions. This does not prohibit French air units from staging or modifying British naval interception die rolls. If the Allies wish, they can decline to carry out the ground attack after French counterair missions have been flown, but the ground attack must be possible. If developments during the Allied turn make the attack on Paris an impossibility, the French air force may no longer carry out any missions and any missions in which they are engaged are aborted. French air units may not participate in a British 1:2 attack on Paris.
+
+ 75.47 NO EFFECT ON BRITAIN: These restrictions apply only to French forces and do not prevent a British attack against Paris.
+
+ 75.48 RECAPTURE OF PARIS: If the Allies succeed in eliminating all Axis forces in Paris and advancing into Paris after combat, other unused French units on the western front may also attack during that combat phase. The sequence of play must be kept in mind. France could not retroactively announce air or naval missions which were previously prohibited. French air units could fly ground support or intercept enemy defensive air support during exploitation on the turn that Paris was recaptured, as this would occur after Paris had been reoccupied by the Allies.
+
+ 75.49 REDEPLOYMENTS PROHIBITED: French redeployments are prohibited in the turn in which France surrenders ( 58.12 ).
+
+ 75.5 FRENCH UNITS CONFINED TO EUROPEAN THEATER: 
+
+ 75.51 French units may not deploy to the Pacific theater.
+
+ 75.6 FRENCH COLONIAL UNITS: 
+
+ 75.61 FRENCH COLONIAL UNITS CONFINED TO COLONIES: The two French 1-3 infantry units which begin the game in French North Africa must remain in the French North African colonies or Libya. The French 1-3 infantry which begins the game in Lebanon-Syria must remain in Lebanon-Syria. If lost, such units may be rebuilt only in the region (French North Africa or Lebanon-Syria) in which they began the game. The three French 1-3 infantry units may not enter France until their status changes as a result of a French surrender.

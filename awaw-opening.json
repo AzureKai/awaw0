@@ -1,0 +1,1420 @@
+{
+  "version": 3,
+  "status": "SC 卡 At start + 1939 秋建造池已落位；水面舰队按 TF 算子落图，构成只记在 TF 构成表。地图精确格、海军建造限额、船坞下水时机（27.72）未接入。",
+  "source": "info/awaw-sc-opening-reference.md（欧洲战役 SC 卡 GerESC/ItalESC/BritESC/FraESC/Rus_ESC/US_ESC）",
+  "gaps": [
+    "us strb 1：数据集中没有美国战略轰炸机算子（air_types.pool_total 为 0），未落位。",
+    "us ASW 1：数据集中没有美国 ASW/ASUB 可变算子，未落位。",
+    "英国 SC 卡舰名在数据集中拼作 Geneisenau / RSovereign / Ramilles / ProtWales（原 Gneisenau / Royal Sovereign / Ramillies / Prince of Wales）。",
+    "英联邦与美国的开局地面部队在地图外，本模型放入地图盒（ca→atl_sw、za→sa、at/in→ind_sw、us→us_atl）；盒间调动尚未开放。",
+    "TF 编组：SC 卡未印 TF 番号与编成，本文件的 TF 按港口与舰种整理（见 naval.taskForces 与 naval_totals），需剧本配套资料核对。",
+    "地图精确格：SC 卡未印地面算子与空军基地的格号，按首都 BFS 每格 2 枚铺开。",
+    "1939 秋海军建造许可（各国 SUB/ASW/运输船）未做成限额：现有建造管线对 SUB/ASW 无每季限次，运输船 5 艘未建由 awaw-transports 记录。",
+    "澳大利亚 1940 秋 AAF 2 与 2×2-2、1×1-2 步兵：数据集没有澳大利亚的 AAF/2-2 算子，未录入回合轨。"
+  ],
+  "nations": {
+    "de": {
+      "ground": [
+        "de_4o6_14",
+        "de_4o6_16",
+        "de_4o6_19",
+        "de_4o6_24",
+        "de_1x3_22",
+        "de_3x3_1",
+        "de_3x3_10",
+        "de_3x3_11",
+        "de_3x3_12",
+        "de_3x3_13",
+        "de_3x3_17",
+        "de_3x3_18",
+        "de_3x3_2",
+        "de_3x3_20",
+        "de_3x3_23",
+        "de_3x3_25",
+        "de_3x3_27",
+        "de_3x3_29",
+        "de_3x3_3"
+      ],
+      "replacements": 8,
+      "air": [
+        {
+          "code": "aaf",
+          "cf": 20
+        },
+        {
+          "code": "atr",
+          "cf": 1
+        }
+      ],
+      "bases": 2,
+      "base_spread": true,
+      "ports": [
+        "Wilhelmshaven",
+        "Kiel"
+      ],
+      "naval": {
+        "taskForces": [
+          {
+            "id": "DE-HOME",
+            "face": 1,
+            "name": "公海舰队",
+            "port": "Wilhelmshaven",
+            "ships": [
+              {
+                "file": "de_bc3_Geneisenau.png",
+                "name": "Geneisenau",
+                "code": "bc",
+                "cf": 3,
+                "factor": "fastCapital"
+              },
+              {
+                "file": "de_bc3_Scharnhorst.png",
+                "name": "Scharnhorst",
+                "code": "bc",
+                "cf": 3,
+                "factor": "fastCapital"
+              },
+              {
+                "file": "de_pb2_GrafSpee.png",
+                "name": "GrafSpee",
+                "code": "pb",
+                "cf": 2,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "de_pb2_Lutzow.png",
+                "name": "Lutzow",
+                "code": "pb",
+                "cf": 2,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "de_pb2_Scheer.png",
+                "name": "Scheer",
+                "code": "pb",
+                "cf": 2,
+                "factor": "slowCapital"
+              }
+            ],
+            "cruiser": 4,
+            "destroyer": 6,
+            "factors": {
+              "fastCapital": 6,
+              "slowCapital": 6,
+              "cruiser": 4,
+              "destroyer": 6
+            },
+            "strength": 22
+          }
+        ],
+        "units": [
+          {
+            "code": "sub",
+            "cf": 1,
+            "port": "Kiel"
+          }
+        ]
+      },
+      "shipyards": [
+        {
+          "yard": "Kiel",
+          "season": "Summer",
+          "level": 2,
+          "file": "de_cv2_GZepelin.png",
+          "name": "Graf Zeppelin"
+        },
+        {
+          "yard": "Kiel",
+          "season": "Fall",
+          "level": 2,
+          "code": "ca",
+          "cf": 2,
+          "name": "CA"
+        },
+        {
+          "yard": "Kiel",
+          "season": "Winter",
+          "level": 3,
+          "file": "de_bb4_Bismarck.png",
+          "name": "Bismarck"
+        },
+        {
+          "yard": "Kiel",
+          "season": "Winter",
+          "level": 4,
+          "file": "de_bb4_Tirpitz.png",
+          "name": "Tirpitz"
+        }
+      ],
+      "naval_totals": {
+        "fastCapital": 6,
+        "slowCapital": 6,
+        "cruiser": 4,
+        "destroyer": 6
+      },
+      "builds": {
+        "ground": [
+          {
+            "id": "de_1x3_33",
+            "release_turn": 0
+          },
+          {
+            "id": "de_2o6_15DAK",
+            "release_turn": 0
+          },
+          {
+            "id": "de_2o6_21DAK",
+            "release_turn": 0
+          },
+          {
+            "id": "de_3x3_30",
+            "release_turn": 0
+          },
+          {
+            "id": "de_3x3_38",
+            "release_turn": 0
+          },
+          {
+            "id": "de_3x3_4",
+            "release_turn": 0
+          },
+          {
+            "id": "de_3x3_42",
+            "release_turn": 0
+          },
+          {
+            "id": "de_3x3_43",
+            "release_turn": 0
+          },
+          {
+            "id": "de_3x3_44",
+            "release_turn": 0
+          },
+          {
+            "id": "de_3x3_49",
+            "release_turn": 0
+          },
+          {
+            "id": "de_3x3_4SS",
+            "release_turn": 0
+          },
+          {
+            "id": "de_3x3_5",
+            "release_turn": 0
+          },
+          {
+            "id": "de_3x3_50",
+            "release_turn": 0
+          },
+          {
+            "id": "de_3x3_51",
+            "release_turn": 0
+          },
+          {
+            "id": "de_4o6_39",
+            "release_turn": 0
+          },
+          {
+            "id": "de_4o6_40",
+            "release_turn": 0
+          },
+          {
+            "id": "de_4o6_41",
+            "release_turn": 0
+          },
+          {
+            "id": "de_4o6_46",
+            "release_turn": 0
+          },
+          {
+            "id": "de_4o6_47",
+            "release_turn": 0
+          },
+          {
+            "id": "de_4o6_48",
+            "release_turn": 0
+          },
+          {
+            "id": "de_3x3_52",
+            "release_turn": 1
+          },
+          {
+            "id": "de_3x3_53",
+            "release_turn": 1
+          },
+          {
+            "id": "de_3x3_54",
+            "release_turn": 1
+          },
+          {
+            "id": "de_3x3_55",
+            "release_turn": 1
+          },
+          {
+            "id": "de_3x3_59",
+            "release_turn": 1
+          },
+          {
+            "id": "de_4o6_56",
+            "release_turn": 1
+          },
+          {
+            "id": "de_4o6_57",
+            "release_turn": 1
+          },
+          {
+            "id": "de_par_es_1",
+            "release_turn": 1
+          },
+          {
+            "id": "de_par_es_2",
+            "release_turn": 1
+          }
+        ],
+        "air": [
+          {
+            "code": "aaf",
+            "cf": 10,
+            "release_turn": 0
+          }
+        ]
+      }
+    },
+    "it": {
+      "ground": [
+        "it_2o5_21",
+        "it_1x3_1",
+        "it_1x3_14",
+        "it_1x3_15",
+        "it_1x3_4",
+        "it_1x3_8",
+        "it_2x3_10",
+        "it_2x3_11",
+        "it_3x3_25"
+      ],
+      "boxes": {
+        "eth": [
+          "it_1x3_1",
+          "it_1x3_14",
+          "it_1x3_15"
+        ]
+      },
+      "replacements": 6,
+      "air": [
+        {
+          "code": "aaf",
+          "cf": 5
+        },
+        {
+          "code": "nas",
+          "cf": 1
+        }
+      ],
+      "bases": 1,
+      "ports": [
+        "Taranto",
+        "Naples"
+      ],
+      "naval": {
+        "taskForces": [
+          {
+            "id": "IT-1",
+            "face": 1,
+            "name": "第 1 舰队",
+            "port": "Taranto",
+            "ships": [
+              {
+                "file": "it_bb3_ADoria.png",
+                "name": "ADoria",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "it_bb3_CDulio.png",
+                "name": "CDulio",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "it_bb3_CCavour.png",
+                "name": "CCavour",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "it_bb3_GCesare.png",
+                "name": "GCesare",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              }
+            ],
+            "cruiser": 6,
+            "destroyer": 5,
+            "factors": {
+              "slowCapital": 12,
+              "cruiser": 6,
+              "destroyer": 5
+            },
+            "strength": 23
+          },
+          {
+            "id": "IT-2",
+            "face": 2,
+            "name": "第 2 舰队",
+            "port": "Naples",
+            "ships": [],
+            "cruiser": 6,
+            "destroyer": 4,
+            "factors": {
+              "cruiser": 6,
+              "destroyer": 4
+            },
+            "strength": 10
+          }
+        ],
+        "units": [
+          {
+            "code": "sub",
+            "cf": 1,
+            "port": "Taranto"
+          }
+        ]
+      },
+      "shipyards": [
+        {
+          "yard": "Genoa",
+          "season": "Spring",
+          "level": 2,
+          "file": "it_bb4_Littorio.png",
+          "name": "Littorio"
+        },
+        {
+          "yard": "Genoa",
+          "season": "Summer",
+          "level": 4,
+          "file": "it_bb4_Impero.png",
+          "name": "Impero"
+        },
+        {
+          "yard": "Trieste",
+          "season": "Spring",
+          "level": 2,
+          "file": "it_bb4_VVeneto.png",
+          "name": "Vittorio Veneto"
+        },
+        {
+          "yard": "Trieste",
+          "season": "Summer",
+          "level": 4,
+          "file": "it_bb4_Roma.png",
+          "name": "Roma"
+        }
+      ],
+      "naval_totals": {
+        "slowCapital": 12,
+        "cruiser": 12,
+        "destroyer": 9
+      },
+      "builds": {
+        "ground": [
+          {
+            "id": "it_1x3_9",
+            "release_turn": 0
+          },
+          {
+            "id": "it_1x3_Abyssinia",
+            "release_turn": 0
+          },
+          {
+            "id": "it_1x3_Eritrea",
+            "release_turn": 0
+          },
+          {
+            "id": "it_2x3_3",
+            "release_turn": 0
+          },
+          {
+            "id": "it_3x3_Alpini",
+            "release_turn": 0
+          }
+        ],
+        "air": []
+      }
+    },
+    "fr": {
+      "ground": [
+        "fr_3o5_21",
+        "fr_1x3_LE",
+        "fr_1x3_Levant",
+        "fr_1x3_Tunisie",
+        "fr_2x3_1",
+        "fr_2x3_10",
+        "fr_2x3_11",
+        "fr_2x3_12",
+        "fr_2x3_16",
+        "fr_2x3_18",
+        "fr_2x3_19",
+        "fr_2x3_2",
+        "fr_2x3_3",
+        "fr_2x3_4",
+        "fr_2x3_5",
+        "fr_2x3_6",
+        "fr_2x3_7",
+        "fr_2x3_8"
+      ],
+      "replacements": 4,
+      "air": [
+        {
+          "code": "aaf",
+          "cf": 5
+        }
+      ],
+      "bases": 1,
+      "ports": [
+        "Brest",
+        "Lorient",
+        "Marseille"
+      ],
+      "naval": {
+        "taskForces": [
+          {
+            "id": "FR-ATL",
+            "face": 1,
+            "name": "大西洋舰队",
+            "port": "Brest",
+            "ships": [
+              {
+                "file": "fr_bb3_Dunkerke.png",
+                "name": "Dunkerke",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "fr_bb3_Strasbourg.png",
+                "name": "Strasbourg",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              }
+            ],
+            "cruiser": 5,
+            "destroyer": 4,
+            "factors": {
+              "slowCapital": 6,
+              "cruiser": 5,
+              "destroyer": 4
+            },
+            "strength": 15
+          },
+          {
+            "id": "FR-MED",
+            "face": 2,
+            "name": "地中海舰队",
+            "port": "Marseille",
+            "ships": [
+              {
+                "file": "fr_bb3_Bretagne.png",
+                "name": "Bretagne",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "fr_bb3_Lorraine.png",
+                "name": "Lorraine",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "fr_bb3_Provence.png",
+                "name": "Provence",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              }
+            ],
+            "cruiser": 5,
+            "destroyer": 5,
+            "factors": {
+              "slowCapital": 9,
+              "cruiser": 5,
+              "destroyer": 5
+            },
+            "strength": 19
+          }
+        ],
+        "units": []
+      },
+      "shipyards": [
+        {
+          "yard": "Lorient",
+          "season": "Fall",
+          "level": 3,
+          "file": "fr_bb4_JeanBart.png",
+          "name": "Jean Bart"
+        },
+        {
+          "yard": "Lorient",
+          "season": "Winter",
+          "level": 2,
+          "code": "ca",
+          "cf": 2,
+          "name": "CA"
+        },
+        {
+          "yard": "Marseille",
+          "season": "Summer",
+          "level": 2,
+          "file": "fr_bb4_Richelieu.png",
+          "name": "Richelieu"
+        },
+        {
+          "yard": "Marseille",
+          "season": "Fall",
+          "level": 2,
+          "code": "ca",
+          "cf": 2,
+          "name": "CA"
+        }
+      ],
+      "naval_totals": {
+        "slowCapital": 15,
+        "cruiser": 10,
+        "destroyer": 9
+      },
+      "builds": {
+        "ground": [
+          {
+            "id": "fr_2x3_9",
+            "release_turn": 0
+          },
+          {
+            "id": "fr_2x3_Alpes",
+            "release_turn": 0
+          },
+          {
+            "id": "fr_2x3_CAC",
+            "release_turn": 0
+          },
+          {
+            "id": "fr_2x3_CEF",
+            "release_turn": 0
+          },
+          {
+            "id": "fr_3o5_CC",
+            "release_turn": 0
+          },
+          {
+            "id": "fr_3o5_GC1",
+            "release_turn": 0
+          }
+        ],
+        "air": []
+      }
+    },
+    "uk": {
+      "ground": [
+        "uk_2o5_31Ind",
+        "uk_2o5_79",
+        "uk_3x4_12",
+        "uk_3x4_13"
+      ],
+      "replacements": 6,
+      "air": [
+        {
+          "code": "nas",
+          "cf": 11
+        },
+        {
+          "code": "aaf",
+          "cf": 8
+        }
+      ],
+      "air_boxes": [
+        {
+          "code": "strb",
+          "cf": 1,
+          "box": "atl_sw"
+        }
+      ],
+      "bases": 1,
+      "ports": [
+        "Scapa Flow",
+        "Rosyth",
+        "Plymouth",
+        "Gibraltar",
+        "Alexandria"
+      ],
+      "naval": {
+        "taskForces": [
+          {
+            "id": "GB-HOME",
+            "face": 1,
+            "name": "本土舰队",
+            "port": "Scapa Flow",
+            "ships": [
+              {
+                "file": "uk_bb4_Nelson.png",
+                "name": "Nelson",
+                "code": "bb",
+                "cf": 4,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "uk_bb4_Rodney.png",
+                "name": "Rodney",
+                "code": "bb",
+                "cf": 4,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "uk_bc3_Hood.png",
+                "name": "Hood",
+                "code": "bc",
+                "cf": 3,
+                "factor": "fastCapital"
+              },
+              {
+                "file": "uk_bc3_Renown.png",
+                "name": "Renown",
+                "code": "bc",
+                "cf": 3,
+                "factor": "fastCapital"
+              },
+              {
+                "file": "uk_bc3_Repulse.png",
+                "name": "Repulse",
+                "code": "bc",
+                "cf": 3,
+                "factor": "fastCapital"
+              },
+              {
+                "file": "uk_cv2_ArkRoyal.png",
+                "name": "ArkRoyal",
+                "code": "cv",
+                "cf": 2,
+                "factor": "fastCarrier"
+              },
+              {
+                "file": "uk_cv2_Courageous.png",
+                "name": "Courageous",
+                "code": "cv",
+                "cf": 2,
+                "factor": "fastCarrier"
+              },
+              {
+                "file": "uk_cv2_Furious.png",
+                "name": "Furious",
+                "code": "cv",
+                "cf": 2,
+                "factor": "fastCarrier"
+              },
+              {
+                "file": "uk_cv2_Glorious.png",
+                "name": "Glorious",
+                "code": "cv",
+                "cf": 2,
+                "factor": "fastCarrier"
+              }
+            ],
+            "factors": {
+              "slowCapital": 8,
+              "fastCapital": 9,
+              "fastCarrier": 8
+            },
+            "strength": 25
+          },
+          {
+            "id": "GB-ROSYTH",
+            "face": 2,
+            "name": "罗塞斯分舰队",
+            "port": "Rosyth",
+            "ships": [
+              {
+                "file": "uk_bb3_Barham.png",
+                "name": "Barham",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "uk_bb3_Malaya.png",
+                "name": "Malaya",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "uk_bb3_QElisabeth.png",
+                "name": "QElisabeth",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "uk_bb3_Ramilles.png",
+                "name": "Ramilles",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "uk_bb3_Resolution.png",
+                "name": "Resolution",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              }
+            ],
+            "cruiser": 6,
+            "destroyer": 4,
+            "factors": {
+              "slowCapital": 15,
+              "cruiser": 6,
+              "destroyer": 4
+            },
+            "strength": 25
+          },
+          {
+            "id": "GB-WEST",
+            "face": 3,
+            "name": "西部航道分舰队",
+            "port": "Plymouth",
+            "ships": [
+              {
+                "file": "uk_bb3_Revenge.png",
+                "name": "Revenge",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "uk_bb3_RoyalOak.png",
+                "name": "RoyalOak",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "uk_bb3_RSovereign.png",
+                "name": "RSovereign",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              }
+            ],
+            "cruiser": 8,
+            "destroyer": 6,
+            "factors": {
+              "slowCapital": 9,
+              "cruiser": 8,
+              "destroyer": 6
+            },
+            "strength": 23
+          },
+          {
+            "id": "GB-GIB",
+            "face": 4,
+            "name": "直布罗陀分舰队",
+            "port": "Gibraltar",
+            "ships": [
+              {
+                "file": "uk_bb3_Valiant.png",
+                "name": "Valiant",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "uk_bb3_Warspite.png",
+                "name": "Warspite",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              }
+            ],
+            "cruiser": 10,
+            "destroyer": 5,
+            "factors": {
+              "slowCapital": 6,
+              "cruiser": 10,
+              "destroyer": 5
+            },
+            "strength": 21
+          },
+          {
+            "id": "GB-MED",
+            "face": 5,
+            "name": "地中海舰队",
+            "port": "Alexandria",
+            "ships": [],
+            "cruiser": 8,
+            "destroyer": 5,
+            "factors": {
+              "cruiser": 8,
+              "destroyer": 5
+            },
+            "strength": 13
+          }
+        ],
+        "units": [
+          {
+            "code": "sub",
+            "cf": 1,
+            "port": "Alexandria"
+          },
+          {
+            "code": "asw",
+            "cf": 1,
+            "box": "atl_sw"
+          }
+        ]
+      },
+      "shipyards": [
+        {
+          "yard": "Glasgow",
+          "season": "Spring",
+          "level": 2,
+          "file": "uk_cv2_Illustrious.png",
+          "name": "Illustrious"
+        },
+        {
+          "yard": "Glasgow",
+          "season": "Spring",
+          "level": 3,
+          "file": "uk_bb4_ProtWales.png",
+          "name": "Prince of Wales"
+        },
+        {
+          "yard": "Glasgow",
+          "season": "Spring",
+          "level": 4,
+          "file": "uk_bb4_Anson.png",
+          "name": "Anson"
+        },
+        {
+          "yard": "Glasgow",
+          "season": "Summer",
+          "level": 4,
+          "file": "uk_bb4_Howe.png",
+          "name": "Howe"
+        },
+        {
+          "yard": "Glasgow",
+          "season": "Fall",
+          "level": 2,
+          "code": "ca",
+          "cf": 2,
+          "name": "CA"
+        },
+        {
+          "yard": "Glasgow",
+          "season": "Fall",
+          "level": 4,
+          "file": "uk_bb4_DukeOfYork.png",
+          "name": "Duke of York"
+        },
+        {
+          "yard": "Glasgow",
+          "season": "Winter",
+          "level": 3,
+          "file": "uk_bb4_KingGeorgeV.png",
+          "name": "King George V"
+        }
+      ],
+      "naval_totals": {
+        "fastCapital": 9,
+        "slowCapital": 38,
+        "fastCarrier": 8,
+        "cruiser": 32,
+        "destroyer": 20
+      },
+      "builds": {
+        "ground": [
+          {
+            "id": "ca_3x4_3Can",
+            "release_turn": 4
+          },
+          {
+            "id": "ca_4o5_2Can",
+            "release_turn": 6
+          }
+        ],
+        "air": [
+          {
+            "code": "aaf",
+            "cf": 5,
+            "release_turn": 0
+          },
+          {
+            "code": "nas",
+            "cf": 1,
+            "release_turn": 0
+          },
+          {
+            "code": "aaf",
+            "cf": 5,
+            "release_turn": 2
+          },
+          {
+            "code": "nas",
+            "cf": 1,
+            "release_turn": 2
+          }
+        ]
+      }
+    },
+    "ru": {
+      "ground": [
+        "ru_3o5_14Mech",
+        "ru_3o5_15Mech",
+        "ru_3o5_1Mech",
+        "ru_3o5_3Mech",
+        "ru_1x3_10",
+        "ru_1x3_11",
+        "ru_1x3_12",
+        "ru_1x3_17Sib",
+        "ru_1x3_19",
+        "ru_1x3_20",
+        "ru_1x3_23",
+        "ru_1x3_24",
+        "ru_1x3_25Sib",
+        "ru_1x3_26",
+        "ru_1x3_31",
+        "ru_2x3_15Sib",
+        "ru_2x3_16_sib",
+        "ru_2x3_1Sib",
+        "ru_2x3_22",
+        "ru_2x3_2Sib",
+        "ru_3x3_10Gds",
+        "ru_3x3_11Gds",
+        "ru_3x3_13",
+        "ru_3x3_18"
+      ],
+      "boxes": {
+        "ural": [
+          "ru_3o5_14Mech",
+          "ru_3x3_13",
+          "ru_3x3_18"
+        ]
+      },
+      "replacements": 0,
+      "air": [
+        {
+          "code": "aaf",
+          "cf": 10
+        }
+      ],
+      "air_boxes": [
+        {
+          "code": "aaf",
+          "cf": 1,
+          "box": "ural"
+        }
+      ],
+      "bases": 1,
+      "ports": [
+        "Leningrad",
+        "Sevastopol",
+        "Odessa"
+      ],
+      "naval": {
+        "taskForces": [
+          {
+            "id": "SU-BALTIC",
+            "face": 1,
+            "name": "波罗的海舰队",
+            "port": "Leningrad",
+            "ships": [
+              {
+                "file": "ru_bb2_Ganut.png",
+                "name": "Ganut",
+                "code": "bb",
+                "cf": 2,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "ru_bb2_Petropavlosk.png",
+                "name": "Petropavlosk",
+                "code": "bb",
+                "cf": 2,
+                "factor": "slowCapital"
+              }
+            ],
+            "cruiser": 3,
+            "destroyer": 3,
+            "factors": {
+              "slowCapital": 4,
+              "cruiser": 3,
+              "destroyer": 3
+            },
+            "strength": 10
+          },
+          {
+            "id": "SU-BLACK",
+            "face": 2,
+            "name": "黑海舰队",
+            "port": "Sevastopol",
+            "ships": [
+              {
+                "file": "ru_bb2_Sevastopol.png",
+                "name": "Sevastopol",
+                "code": "bb",
+                "cf": 2,
+                "factor": "slowCapital"
+              }
+            ],
+            "cruiser": 3,
+            "destroyer": 3,
+            "factors": {
+              "slowCapital": 2,
+              "cruiser": 3,
+              "destroyer": 3
+            },
+            "strength": 8
+          }
+        ],
+        "units": []
+      },
+      "shipyards": [],
+      "naval_totals": {
+        "slowCapital": 6,
+        "cruiser": 6,
+        "destroyer": 6
+      },
+      "builds": {
+        "ground": [
+          {
+            "id": "ru_1x3_33",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_1x3_35Sib",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_1x3_36Sib",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_1x3_4",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_1x3_44",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_2x3_3",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_2x3_43",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_2x3_48",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_2x3_49",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_2x3_5",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_3o5_4Mech",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_3o5_6Mech",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_3o5_7Mech",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_3x3_1Gds",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_3x3_1Shk",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_par_es_1",
+            "release_turn": 0
+          },
+          {
+            "id": "ru_par_es_2",
+            "release_turn": 0
+          }
+        ],
+        "air": [
+          {
+            "code": "aaf",
+            "cf": 5,
+            "release_turn": 0
+          }
+        ]
+      }
+    },
+    "pl": {
+      "ground": [
+        "pl_1x3_Grodno",
+        "pl_1x3_Karpaty",
+        "pl_1x3_Krakow",
+        "pl_1x3_Modlin",
+        "pl_1x3_Narew",
+        "pl_1x3_Prusy",
+        "pl_1x3_Wyszkow",
+        "pl_2x3_Lodz",
+        "pl_2x3_Pomorze",
+        "pl_2x3_Pozam"
+      ],
+      "replacements": 0,
+      "air": [
+        {
+          "code": "aaf",
+          "cf": 2
+        }
+      ],
+      "bases": 0,
+      "ports": [],
+      "naval": {
+        "ships": [],
+        "groups": []
+      },
+      "shipyards": [],
+      "builds": {
+        "ground": [],
+        "air": []
+      }
+    },
+    "us": {
+      "ground": [
+        "us_3x4_13",
+        "us_3x4_14"
+      ],
+      "boxes": {
+        "us_atl": [
+          "us_3x4_13",
+          "us_3x4_14"
+        ]
+      },
+      "replacements": 6,
+      "replacement_box": "us_atl",
+      "bases": 0,
+      "ports": [],
+      "naval": {
+        "taskForces": [
+          {
+            "id": "US-1",
+            "face": 1,
+            "name": "大西洋舰队",
+            "box": "us_atl",
+            "ships": [
+              {
+                "file": "us_bb3_Colorado.png",
+                "name": "Colorado",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "us_bb3_Idaho.png",
+                "name": "Idaho",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "us_bb3_Mississippi.png",
+                "name": "Mississippi",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              }
+            ],
+            "cruiser": 8,
+            "destroyer": 4,
+            "factors": {
+              "slowCapital": 9,
+              "cruiser": 8,
+              "destroyer": 4
+            },
+            "strength": 21
+          },
+          {
+            "id": "US-2",
+            "face": 2,
+            "name": "大西洋分舰队",
+            "box": "us_atl",
+            "ships": [
+              {
+                "file": "us_bb3_NewMexico.png",
+                "name": "NewMexico",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "us_bb3_NewYork.png",
+                "name": "NewYork",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              },
+              {
+                "file": "us_bb3_Texas.png",
+                "name": "Texas",
+                "code": "bb",
+                "cf": 3,
+                "factor": "slowCapital"
+              }
+            ],
+            "cruiser": 6,
+            "destroyer": 2,
+            "factors": {
+              "slowCapital": 9,
+              "cruiser": 6,
+              "destroyer": 2
+            },
+            "strength": 17
+          }
+        ],
+        "units": []
+      },
+      "shipyards": [],
+      "naval_totals": {
+        "slowCapital": 18,
+        "cruiser": 14,
+        "destroyer": 6
+      },
+      "builds": {
+        "ground": [],
+        "air": [
+          {
+            "code": "aaf",
+            "cf": 2,
+            "release_turn": 2
+          },
+          {
+            "code": "nas",
+            "cf": 8,
+            "release_turn": 2
+          }
+        ]
+      }
+    },
+    "ca": {
+      "ground": [
+        "ca_3x4_1Can"
+      ],
+      "boxes": {
+        "atl_sw": [
+          "ca_3x4_1Can"
+        ]
+      },
+      "replacements": 0,
+      "air": [],
+      "bases": 0,
+      "ports": [],
+      "naval": {
+        "ships": [],
+        "groups": []
+      },
+      "shipyards": [],
+      "builds": {
+        "ground": [],
+        "air": []
+      }
+    },
+    "za": {
+      "ground": [
+        "za_3x4_1SAf",
+        "za_1x3_11EAf",
+        "za_1x3_81WAf",
+        "za_1x3_82WAf"
+      ],
+      "boxes": {
+        "sa": [
+          "za_3x4_1SAf",
+          "za_1x3_11EAf",
+          "za_1x3_81WAf",
+          "za_1x3_82WAf"
+        ]
+      },
+      "replacements": 0,
+      "air": [],
+      "bases": 0,
+      "ports": [],
+      "naval": {
+        "ships": [],
+        "groups": []
+      },
+      "shipyards": [],
+      "builds": {
+        "ground": [],
+        "air": []
+      }
+    },
+    "at": {
+      "ground": [
+        "at_1x3_2NZ"
+      ],
+      "boxes": {
+        "ind_sw": [
+          "at_1x3_2NZ"
+        ]
+      },
+      "replacements": 0,
+      "air": [],
+      "bases": 0,
+      "ports": [],
+      "naval": {
+        "ships": [],
+        "groups": []
+      },
+      "shipyards": [],
+      "builds": {
+        "ground": [],
+        "air": []
+      }
+    },
+    "in": {
+      "ground": [
+        "in_2x3_1Ind",
+        "in_1x3_5Ind"
+      ],
+      "boxes": {
+        "ind_sw": [
+          "in_2x3_1Ind",
+          "in_1x3_5Ind"
+        ]
+      },
+      "replacements": 0,
+      "air": [],
+      "bases": 0,
+      "ports": [],
+      "naval": {
+        "ships": [],
+        "groups": []
+      },
+      "shipyards": [],
+      "builds": {
+        "ground": [],
+        "air": []
+      }
+    }
+  }
+}

@@ -1,0 +1,759 @@
+main { background-color: dimgray; }
+#roles { background-color: silver; }
+header { background-color: silver; }
+header.your_turn { background-color: orange; }
+
+/* Keep all status paragraphs inside the shared client's second sidebar row. */
+aside { overflow-y: auto; }
+#status_panel { grid-row: 2; max-height: 200px; overflow-y: auto; padding: 0 6px; }
+#status_panel p { margin: 6px 0; overflow-wrap: anywhere; }
+#status_panel:has(.sortie_title, .sortie_report[open]) { max-height: min(58vh, 530px); }
+#naval_air_buttons { overflow-wrap: anywhere; }
+.sortie_title, .sortie_report summary { font-weight: bold; padding: 5px 0; }
+.sortie_report summary { cursor: pointer; }
+.sortie_source, .sortie_report { padding: 5px 0; border-bottom: 1px solid #8887; }
+.sortie_hint, .sortie_report div { font-size: .9em; }
+.sortie_options, .sortie_footer { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.sortie_footer { position: sticky; bottom: 0; background-color: silver; padding: 5px; }
+.naval_engage_confirm { font-weight: bold; }
+#status_panel:has(#mobilization_plan:not([hidden])) { max-height: min(65vh, 620px); }
+#status_panel:has(#year_plan:not([hidden])) { max-height: min(69vh, 720px); }
+#status_panel:has(#year_record[open]:not([hidden])) { max-height: min(55vh, 560px); }
+#year_record summary { cursor: pointer; font-weight: bold; padding: 5px 7px; }
+#year_record section { padding: 6px 7px; border-top: 1px solid #c3c9c6; overflow-wrap: anywhere; }
+#year_record, #year_plan { font: 14px/1.5 system-ui, sans-serif; background: #f9f8f1; color: #1f3140; margin-block: 5px; }
+#status_panel:has(#war_plan h3) { max-height:min(70vh,660px); }
+#war_plan { font:14px/1.5 system-ui,sans-serif; margin-block:5px; background:#f9f8f1; color:#1f3140; padding:6px; }
+#war_plan button { padding:5px 7px; font:inherit; margin:2px; cursor:pointer; }
+#war_plan button[aria-pressed=true],#war_plan .war_confirm { color:#fff; background:#215e47; }
+#war_plan .war_open { background:#792f24; color:white; margin-right:8px; }
+#war_plan .war_choices { display:grid; grid-template-columns:repeat(auto-fit,minmax(110px,1fr)); }
+#war_plan summary { cursor:pointer; font-weight:bold; padding:6px 0; }
+#war_plan .war_controls { display:flex; flex-wrap:wrap; position:sticky; bottom:0; background:#dee6e6; padding:4px; }
+#war_plan h3,#year_plan h3 { background: #243b4d; color: white; margin: 0; padding: 6px; }
+#year_plan section { padding: 5px 7px; border-bottom: 1px solid #c3c9c6; }
+#year_plan label { display: flex; align-items: center; justify-content: space-between; gap: 4px; padding: 3px 0; }
+#year_plan summary { cursor: pointer; color: #215068; }
+#year_plan select { min-width: 3em; font: inherit; }
+#year_plan .year_controls { background: #dee6e6; padding: 6px; display: flex; flex-wrap: wrap; gap: 5px; position: sticky; bottom: 0; }
+#year_record label { display:flex; align-items:center; justify-content:space-between; padding:6px; }
+#year_record select { font:inherit; }
+#area_journal div { margin-top:6px; border-top:1px solid #c3c9c6; padding-top:4px; }
+#year_plan button.year_rename { font-size:12px; padding:0 5px; color:#235267; }
+#year_plan button { font: inherit; padding: 4px 7px; }
+.year_confirm { color: white; background: #215e47; margin-left: auto; }
+#mobilization_plan { margin: 6px 0; background: #faf9f3; color: #242c36; font-size: 14px; }
+#mobilization_plan h3 { margin: 0; padding: 8px; background: #243b4d; color: white; font-size: 15px; }
+#mobilization_plan p { padding: 0 8px; }
+.mobilization_row { display: grid; grid-template-columns: 1fr auto; gap: 4px; padding: 6px 8px; border-top: 1px solid #d5d6cf; align-items: center; }
+.mobilization_row small { display: block; color: #52616b; }
+.mobilization_row select { font: inherit; min-width: 52px; padding: 3px; }
+.mobilization_submit { display: flex; justify-content: space-between; position: sticky; bottom: 0; background: #e4e7e5; padding: 6px; }
+.mobilization_submit button { padding: 4px 8px; }
+.mobilization_submit button:last-child:enabled { background: #225d44; color: white; }
+#fleet_setup_panel { margin: 6px 0; }
+#fleet_setup_list { list-style: none; margin: 4px 0; padding: 0; }
+#fleet_setup_list li { margin: 4px 0; }
+#fleet_setup_list button { text-align: left; max-width: 100%; }
+
+/* 三阵营颜色 */
+#role_AX { background-color: #222;     color: white; }   /* 黑 / 灰 */
+#role_AW { background-color: #1a5fb4;  color: white; }   /* 蓝 */
+#role_AS { background-color: #c01c28;  color: white; }   /* 红 */
+
+#chat_text .AX { background-color: #222;    color: white; }
+#chat_text .AW { background-color: #1a5fb4; color: white; }
+#chat_text .AS { background-color: #c01c28; color: white; }
+
+/* ============================================================ */
+/* 日志 */
+/* ============================================================ */
+
+#log { background-color: ghostwhite; font-variant-numeric: tabular-nums; }
+#log .h1 { background-color: dimgray; color: ghostwhite; font-weight: bold; padding-top:2px; padding-bottom:2px; text-align: center; }
+#log .h2 { background-color: gainsboro; padding-top:2px; padding-bottom:2px; text-align: center; }
+#log .h3 { background-color: gainsboro; text-align: center; }
+#log .h4 { text-decoration: underline; font-style: italic; }
+#log .ax { background-color: #444;    color: white; }
+#log .aw { background-color: #1a5fb4; color: white; }
+#log .as { background-color: #c01c28; color: white; }
+#log > .i { padding-left: 20px; }
+#log > .ii { padding-left: 32px; }
+#log > div > .i { padding-left: 12px; }
+#log .hex:hover { cursor: pointer; text-decoration: underline; }
+
+.action { cursor: pointer; }
+
+/* ============================================================ */
+/* 地图 */
+/* ============================================================ */
+
+#boardwrap {
+    width: 5956px;
+    height: 4042px;
+}
+
+#map {
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+	width: 5956px;         /* ★ 加回默认值 */
+	height: 4042px;        /* ★ */
+	overflow: clip;
+	box-shadow: 0px 1px 10px rgba(0,0,0,0.5);
+}
+
+#mapsvg {
+    display: block;
+    position: absolute;
+}
+
+
+/* 目标 */
+.target {
+	position: absolute;       /* ★ 关键 */
+	cursor: pointer;
+	pointer-events: auto;
+	background: transparent;
+	/* 不加 z-index（在 .target 的父容器里，由父容器控制层次） */
+}
+/* 移动/部署目标格点击层 */
+#movetargets,
+#combathexes,
+#overflow {
+	position: absolute;
+	inset: 0;
+	z-index: 0;
+	pointer-events: none;
+}
+
+#movetargets_click,
+#combathexes_click {
+	position: absolute;
+	inset: 0;
+	z-index: 60;
+	pointer-events: none;    /* 容器不接收，让子元素接收 */
+}
+
+.target {
+	position: absolute;      /* ★ 关键 */
+	cursor: pointer;
+	pointer-events: auto;    /* ★ 子元素接收 */
+	background: transparent;
+}
+
+/* ============================================================ */
+/* 六角格 */
+/* ============================================================ */
+
+svg .hex { stroke-width: 2; }
+svg .hex.exit { fill: black; fill-opacity: 0.125; }
+svg .hex.action { stroke: ivory; stroke-dasharray: 2 2; stroke-dashoffset: 1; }
+svg .hex.selected { stroke: yellow; stroke-dasharray: none; }
+svg .hex.tip { stroke: yellow; stroke-width: 3; stroke-dasharray: 4 4; }
+
+/* ============================================================ */
+/* 单位计数器 */
+/* 每个单位使用单独的算子图片，由 JS 设置 background-image */
+/* ============================================================ */
+
+#map .unit {
+    position: absolute;
+}
+
+.unit {
+	position: absolute;
+	background-repeat: no-repeat;
+	background-position: 0 0;  
+	border-style: solid;
+	transition: top 200ms, left 200ms, transform 200ms;
+	width: 71px;
+	height: 71px;
+	border-width: 2px;
+	box-sizing: content-box;   /* 保证 71 + 2×2 = 75 = PIECE_BOX */
+}
+
+/* 边框颜色 */
+.unit.ax {
+    background-color: #333;
+    border-color: transparent;
+}
+.unit.al {
+    background-color: #1a5fb4;
+    border-color: transparent;
+}
+.unit.su {
+    background-color: #c01c28;
+    border-color: transparent;
+}
+
+/* 阵营 bevel 边框色（与 units.js 的 bevel 字段一一对应） */
+.unit.bevel_ax      { border-color: transparent; }
+.unit.bevel_al      { border-color: transparent; }
+.unit.bevel_su      { border-color: transparent; }
+.unit.bevel_neutral { border-color: transparent; }
+
+/* ============================================================ */
+/* 单位状态标记（不覆盖算子图片） */
+/* ============================================================ */
+
+/* 已移动：边框变暗 */
+.unit.moved:not(.unsupplied) {
+    border-color: #555;
+}
+
+/* 被打乱（disrupted）：整枚算子去饱和压暗 */
+.unit.disrupted {
+    filter: saturate(0.35) brightness(0.75);
+}
+
+/* 可选动作：白色外发光 */
+.unit.action {
+    box-shadow: 0 0 0 2px white;
+}
+
+/* 可选动作 + 命中：白色 + 黑色双层外发光 */
+.unit.action.hit {
+    box-shadow: 0 0 0 2px white, 0 0 0 4px black;
+}
+
+/* 选中：黄色外发光 */
+.unit.selected {
+    box-shadow: 0 0 0 2px yellow;
+}
+
+/* ============================================================ */
+/* 补给状态标记：右下角覆盖 */
+/* ============================================================ */
+
+.show_supply .unit[data-land-supply]::after {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    color: white;
+    background: #285539;
+    border: 1px solid white;
+    padding: 0 2px;
+    font: bold 12px/15px sans-serif;
+    pointer-events: none;
+}
+.show_supply .unit[data-land-supply="full"]::after { content: "全"; }
+.show_supply .unit[data-land-supply="partial"]::after { content: "限"; background: #805500; }
+.show_supply .unit[data-land-supply="none"]::after { content: "无"; background: #992e29; }
+.show_supply .unit[data-land-supply="exempt"]::after { content: "免"; background: #555; }
+
+/* ============================================================ */
+/* 旋转 */
+/* ============================================================ */
+
+.unit.r0 { transform: rotate(0deg); }
+.unit.r1 { transform: rotate(-90deg); }
+.unit.r2 { transform: rotate(-180deg); }
+.unit.r3 { transform: rotate(-270deg); }
+
+
+/* ============================================================
+ * 单位池（地图下方独立区域，2026-10-10 定稿）
+ * ------------------------------------------------------------
+ * 容量核算：
+ *   AX 147 枚 → 11 列；AW 193 枚 → 17 列；AS 121 枚 → 9 列
+ *   折叠列 161×161（PIECE_BOX 91 + 14×5 偏移）
+ * 池高 360：可用 336（扣内边距），能显示 2 行折叠列 + 余量。
+ * 采用「横向滚动、不换行」——AW 17 列需横滚，但纵向不溢出。
+ * ============================================================ */
+
+#toolbar #country_pools_button, #toolbar #unit_button, #toolbar #mapboxes_button { width: auto; padding: 0 8px; }
+#unit_pools {
+	grid-column: 1;
+	grid-row: 2 / 4;
+	position: relative;
+	z-index: 200;
+	overflow: auto;
+	min-height: 0;
+	padding: 12px;
+	background: #222;
+	color: #eee;
+}
+#country_pools {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 275px), 1fr));
+	align-items: start;
+	gap: 12px;
+}
+.country_pool { min-width: 0; }
+.country_pool h2 { margin: 0; padding: 8px; font-size: 16px; }
+.country_pool h3 { font-size: 13px; }
+.country_pool .pb_body { gap: 4px; }
+.country_pool .force_body .pool_nation { min-height: 0; zoom: 0.65; }
+#country_pools .shop_row { flex-wrap: wrap; row-gap: 2px; }
+.pool_charts, #minor_builds { margin-bottom: 12px; }
+.pool_charts summary, #minor_builds summary { cursor: pointer; padding: 8px; }
+.fleet_chart_links { padding: 4px 8px 8px; }
+.fleet_chart_links a { color: #b9dafa; }
+.fleet_chart_links img { display: block; width: 82px; height: auto; margin-bottom: 4px; }
+#force_pool_countries { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+#force_pool_countries button[aria-pressed="true"] { font-weight: bold; box-shadow: inset 0 -3px #578dc9; }
+#force_pool_board { overflow-x: auto; margin-bottom: 12px; }
+.force_pool_board_bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
+.force_pool_board_bar a { color: #b9dafa; margin-left: auto; }
+.force_pool_empty { margin: 0; padding: 2px 4px; color: #404040; background: #fffffff2; }
+/* 海军备用算子图册（27.7251）：兵力池表右边摆还没上板的舰算子，点它直接下单。 */
+.force_pool_stage { display: flex; align-items: flex-start; gap: 10px; flex-wrap: wrap; }
+.build_tray {
+	flex: 0 0 236px;
+	max-width: 240px;
+	border: 1px solid #4a5a6b;
+	border-radius: 6px;
+	background: #ffffff;
+	padding: 6px 8px;
+	font: 12px system-ui, sans-serif;
+	color: #202020;
+	max-height: 660px;
+	overflow-y: auto;
+}
+.build_tray h3 { margin: 0 0 4px; font-size: 13px; }
+.build_tray .tray_note { margin: 0 0 4px; color: #5a5a5a; line-height: 1.35; }
+.build_tray .tray_yards { margin: 0 0 6px; color: #30506b; font-size: 11px; line-height: 1.3; }
+.tray_group { margin-bottom: 8px; }
+.tray_group h4 { margin: 0 0 3px; font-size: 12px; border-bottom: 1px solid #d8dee4; }
+.tray_sheet { display: flex; flex-wrap: wrap; gap: 4px; }
+.tray_counter {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 66px;
+	padding: 0;
+	border: 0;
+	background: none;
+	cursor: pointer;
+}
+.tray_counter .tray_face { display: block; width: 62px; height: 62px; }
+.tray_counter .tray_caption {
+	max-width: 66px;
+	font: 10px/1.15 system-ui, sans-serif;
+	color: #202020;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+.tray_counter:hover:not(:disabled) .tray_face { outline: 2px solid #578dc9; }
+.tray_counter:disabled { opacity: .4; cursor: default; }
+.tray_cfbar { display: flex; align-items: center; gap: 4px; margin-top: 3px; }
+.tray_step { font: 11px system-ui, sans-serif; padding: 0 6px; }
+.tray_step:disabled { opacity: .4; }
+.tray_cfval { min-width: 14px; text-align: center; font-weight: bold; }
+@media (max-width: 960px) {
+	.build_tray { flex: 1 1 100%; max-width: none; max-height: none; }
+	.tray_counter { width: 74px; }
+}
+.force_pool_sheet { position: relative; min-width: 496px; max-width: 800px; color: #202020; }
+.force_pool_sheet > img { display: block; width: 100%; }
+.force_pool_zone {
+	position: absolute;
+	box-sizing: border-box;
+	overflow: auto;
+	padding: 3px 6px;
+	font: 13px system-ui, sans-serif;
+}
+.force_pool_zone h3 { margin: 0 0 3px; font-size: 13px; }
+.force_pool_counters { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 4px; }
+.force_pool_counters .pool_nation { min-height: 0; max-width: 100%; zoom: 0.6; }
+.force_pool_air_stock { max-width: 100%; }
+.force_pool_air_stock summary { cursor: pointer; list-style-position: outside; margin-left: 12px; }
+.force_pool_air_stock summary .force_pool_counter { vertical-align: middle; }
+.force_pool_construction { margin-top: 8px; }
+.force_pool_construction summary { padding: 8px; cursor: pointer; }
+.force_pool_construction .shop_row { flex-wrap: wrap; }
+.force_pool_counter { display: inline-flex; align-items: center; gap: 4px; margin: 0; padding: 2px; color: #202020; border: 0; background: transparent; }
+.force_pool_counter:focus-visible { outline: 2px solid #1765ae; }
+.force_pool_counter img { display: block; width: clamp(25px, 4vw, 42px); height: auto; }
+#unit_pools .pool_big, #unit_pools .pb_sec { box-shadow: none; }
+.chart_cell {
+	position: absolute;
+	display: flex;
+	flex-wrap: wrap;
+	align-content: center;
+	gap: 2px;
+	overflow: visible;
+}
+/* 同格多艘在建舰：叠成一摞（错开 7%），右下角标艘数；最上面那枚可点。 */
+.chart_cell.is_stack { display: block; }
+.chart_cell.is_stack .force_pool_counter { position: absolute; top: 0; left: 0; }
+.chart_cell.is_stack .force_pool_counter img { width: clamp(20px, 3.2vw, 34px); }
+.chart_cell_count {
+	position: absolute;
+	right: -3px;
+	bottom: -3px;
+	z-index: 30;
+	padding: 1px 4px;
+	border-radius: 8px;
+	background: #1765ae;
+	color: #fff;
+	font: bold 10px/1.2 system-ui, sans-serif;
+	pointer-events: none;
+}
+/* 格子左上角的小入口：展开这一格的加速/推迟/拆毁面板。 */
+.chart_cell_more {
+	position: absolute;
+	top: -7px;
+	left: -7px;
+	z-index: 31;
+	width: 16px;
+	height: 16px;
+	padding: 0;
+	border: 1px solid #6f9bc4;
+	border-radius: 8px;
+	background: #10222f;
+	color: #cfe0f0;
+	font: bold 10px/1 system-ui, sans-serif;
+	cursor: pointer;
+}
+.chart_cell_more:hover { background: #1765ae; color: #fff; }
+/* 21.31/21.34：翻面舰艇角标 + 略暗，提示本回合不能执行海军活动。 */
+.unit.is_inverted { filter: saturate(0.55) brightness(0.82); }
+.inverted_mark {
+	position: absolute;
+	top: -6px;
+	right: -6px;
+	z-index: 40;
+	padding: 0 3px;
+	border-radius: 6px;
+	background: #b3391f;
+	color: #fff;
+	font: bold 9px/12px system-ui, sans-serif;
+	pointer-events: none;
+}
+.shipyard_ops {
+	margin: 6px 8px 10px;
+	padding: 8px 10px;
+	max-width: 620px;
+	border: 1px solid #35597a;
+	border-radius: 6px;
+	background: rgba(10, 18, 27, 0.94);
+	color: #dbe7f2;
+	font: 12px system-ui, sans-serif;
+}
+.shipyard_ops h4 { margin: 0 0 6px; font-size: 12px; color: #9fc4e4; }
+.shipyard_ops_ship { padding: 4px 0; border-top: 1px solid rgba(90, 130, 165, 0.35); }
+.shipyard_ops_ship:first-of-type { border-top: 0; }
+.shipyard_ops_ship strong { display: block; margin-bottom: 3px; }
+.shipyard_ops_verbs { display: flex; flex-wrap: wrap; gap: 4px; }
+.shipyard_ops_verb {
+	padding: 2px 6px;
+	border: 1px solid #4d7ba3;
+	border-radius: 4px;
+	background: #1b3145;
+	color: #e6eef6;
+	font: 11px system-ui, sans-serif;
+	cursor: pointer;
+}
+.shipyard_ops_verb:hover:not(:disabled) { background: #23527d; }
+.shipyard_ops_verb:disabled { opacity: 0.45; cursor: not-allowed; }
+.shipyard_ops_close {
+	margin-top: 8px;
+	padding: 2px 8px;
+	border: 1px solid #4d7ba3;
+	border-radius: 4px;
+	background: transparent;
+	color: #cfe0f0;
+	font: 11px system-ui, sans-serif;
+	cursor: pointer;
+}
+.fleet_status_sheet { position: relative; width: min(100%, 640px); min-width: 400px; }
+.fleet_status_sheet > img { display: block; width: 100%; }
+#fleet_status_sheets { overflow-x: auto; }
+#fleet_status_sheets > details { margin: 6px 8px; }
+.tf_chart_overflow { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0 2px; }
+.tf_chart_overflow_title { flex: 1 0 100%; margin: 2px 4px; font: bold 12px system-ui, sans-serif; color: #cfe0f0; }
+.tf_chart_overflow .chart_cell { position: relative; width: auto; min-width: 132px; height: auto; padding: 3px 5px;
+	flex: 0 0 auto; background: rgba(12, 22, 32, 0.72); border: 1px solid #35597a; border-radius: 4px; }
+.tf_chart_overflow .chart_cell .tf_component { width: 34px; }
+.tf_chart_actions { padding: 0 6px 6px; }
+.tf_chart_actions .tf_ship_actions { background: rgba(12, 22, 32, 0.85); border: 1px solid #35597a;
+	border-radius: 4px; padding: 4px 6px; }
+.chart_cell { cursor: pointer; }
+.tf_factor_counter { background: #26394b; color: white; border-radius: 3px; padding: 2px 4px; font: bold 12px system-ui, sans-serif; }
+.tf_factor_counter img { display: block; width: 30px; height: auto; }
+#pool_release_track { margin: 10px 0; }
+#pool_release_cells { display: flex; gap: 8px; flex-wrap: wrap; padding: 6px; }
+#pool_release_cells section { padding: 4px; border: 1px solid #777; }
+#scheduled_counters { position: absolute; inset: 0; z-index: 30; pointer-events: none; }
+.scheduled_turn_stack { position: absolute; width: 75px; height: 75px; pointer-events: auto; }
+.scheduled_turn_stack img { position: absolute; width: 71px; height: 71px; pointer-events: none; }
+.fleet_chart_links { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+.tf_component { padding: 1px; }
+.tf_component.selected { outline: 2px solid #ffd45e; background: rgba(255, 212, 94, 0.18); border-radius: 3px; }
+.tf_ship_actions { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin: 4px 0 6px; }
+.tf_ship_actions_label { font-size: 13px; color: #e8eef6; }
+.tf_ship_action { font: 13px system-ui, sans-serif; padding: 2px 8px; cursor: pointer; border-radius: 3px;
+	border: 1px solid #3b5a75; background: #1d2d3d; color: #dce8f4; }
+.tf_ship_action:hover { background: #274158; }
+.tf_ship_action:focus-visible { outline: 2px solid #1765ae; }
+.tf_ship_amount { font: 13px system-ui, sans-serif; padding: 1px 2px; border-radius: 3px;
+	border: 1px solid #3b5a75; background: #101a24; color: #dce8f4; }
+.tf_component img { display: block; width: clamp(18px, 2.1vw, 26px); height: auto; }
+.chart_cell .tf_component { flex: 0 0 auto; width: 34px; padding: 0; border: 0; background: transparent; }
+.chart_cell .tf_component img { width: 100%; height: auto; }
+#minor_builds { display: grid; gap: 6px; margin-top: 12px; }
+#minor_builds[hidden] { display: none; }
+#minor_builds .shop_row { flex-wrap: wrap; }
+#pools_naval { margin-top: 12px; }
+#pools_naval summary { cursor: pointer; padding: 8px; }
+
+#pb_naval_body {
+	flex-direction: row;   /* 阵营块横向并排（默认 column） */
+	align-items: flex-start;
+	flex-wrap: nowrap;
+}
+#pb_naval_body .pb_sec {
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+	padding: 3px;
+}
+/* 国籍小标签（堆叠列前置，方便 279 枚里定位） */
+.pool_nation_tag {
+	align-self: center;
+	font-size: 10px;
+	color: #ddd;
+	background: rgba(0, 0, 0, 0.35);
+	border-radius: 3px;
+	padding: 0 4px;
+	margin-right: 2px;
+	flex-shrink: 0;
+	user-select: none;
+}
+
+.pool_big {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	border-radius: 6px;
+	background: #2c2c2c;
+	box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.35);
+	overflow: hidden;
+}
+.pool_big h3 {
+	margin: 0;
+	padding: 4px 8px;
+	font-size: 12px;
+	font-weight: bold;
+	color: #ddd;
+	background: rgba(0, 0, 0, 0.3);
+	user-select: none;
+	flex-shrink: 0;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+.pb_body {
+	flex: 1;
+	min-height: 0;
+	overflow: auto;
+	padding: 6px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+.pb_sec {
+	border-radius: 5px;
+	overflow: hidden;
+	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.07);
+	flex-shrink: 0;
+}
+.pb_sec[data-faction="AX"]      { background: #4a4a4a; }
+.pb_sec[data-faction="AW"]      { background: #a8c8e8; }
+.pb_sec[data-faction="AS"]      { background: #e8b0b0; }
+.pb_sec[data-faction="NEUTRAL"] { background: #c8c8b0; }
+.pb_sec_title {
+	font-size: 12px;
+	font-weight: bold;
+	color: #fff;
+	background: rgba(0, 0, 0, 0.25);
+	padding: 3px 8px;
+	user-select: none;
+}
+.pb_hint {
+	font-size: 11px;
+	color: #999;
+	padding: 4px 2px;
+}
+.build_stat {
+	font-size: 11px;
+	color: #ffe9a8;
+	white-space: nowrap;
+}
+
+.pool {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	border-radius: 6px;
+	overflow: hidden;
+	box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15);
+	flex-shrink: 0;            /* ★ 关键：不被 #unit_pools 压缩 */
+}
+
+/* 阵营背景色 */
+.pool[data-faction="AX"]      { background: #4a4a4a; }   /* 灰色 */
+.pool[data-faction="AW"]      { background: #a8c8e8; }   /* 浅蓝色 */
+.pool[data-faction="AS"]      { background: #e8b0b0; }   /* 浅红色 */
+.pool[data-faction="NEUTRAL"] { background: #c8c8b0; }   /* 浅黄褐（备用） */
+
+.pool_title {
+	padding: 6px 10px;
+	font-size: 13px;
+	font-weight: bold;
+	color: #fff;
+	background: rgba(0, 0, 0, 0.28);
+	user-select: none;
+	letter-spacing: 0.5px;
+	flex-shrink: 0;            /* ★ 标题不压缩 */
+}
+
+.pool_body {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 8px;
+	overflow-x: hidden;
+	overflow-y: auto;          /* ★ 纵滚 */
+	flex-shrink: 0;
+}
+
+/* 每个国家一行：内部堆叠横排 */
+.pool_nation {
+	display: flex;
+	flex-direction: row;
+	align-items: flex-start;
+	gap: 2px;
+	flex-wrap: nowrap;
+	overflow-x: auto;
+	overflow-y: hidden;
+	padding-bottom: 2px;
+
+	/* ★ 关键：不参与 flex 伸缩，按内容高度固定 */
+	flex: 0 0 auto;
+	min-height: 80px;          /* ★ 保底高度，防止被压扁 */
+}
+
+.pool_nation_label {
+	position: absolute;
+	left: 4px;
+	top: 2px;
+	font-size: 10px;
+	color: #fff;
+	opacity: 0.6;
+	pointer-events: none;
+}
+.pool_nation { position: relative; padding-left: 0; }
+
+/* 单列：宽/高由 play.js 内联控制（折叠 161×161 / 展开 n×91 × 91） */
+.pool_column {
+	position: relative;
+	flex-shrink: 0;
+}
+
+/* 滚动条（可选美化） */
+#unit_pools::-webkit-scrollbar { width: 8px; }
+#unit_pools::-webkit-scrollbar-track { background: rgba(0,0,0,0.1); }
+#unit_pools::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.4); border-radius: 4px; }
+#unit_pools::-webkit-scrollbar-thumb:hover { background: rgba(0,0,0,0.6); }
+.pb_body::-webkit-scrollbar, .pool_nation::-webkit-scrollbar { height: 8px; width: 8px; }
+.pb_body::-webkit-scrollbar-track, .pool_nation::-webkit-scrollbar-track { background: rgba(0,0,0,0.15); }
+.pb_body::-webkit-scrollbar-thumb, .pool_nation::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.25); border-radius: 4px; }
+
+/* 建造行：窄栏内允许换行 */
+
+
+
+/* ============================================================
+ * M1：双层算子池 + 格边图层 + 空军
+ * ============================================================ */
+
+/* --- 池子分区：第一部分 兵力池 / 第二部分 可生产算子池 --- */
+.pool_part {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 6px 8px;
+	border-bottom: 1px dashed rgba(0, 0, 0, 0.25);
+}
+.pool_part:last-child { border-bottom: none; }
+
+.pool_part_title {
+	font-size: 11px;
+	font-weight: bold;
+	color: #fff;
+	opacity: 0.85;
+	user-select: none;
+	letter-spacing: 0.5px;
+}
+.pool_part_title_sub { color: #ffb4ab; }
+
+.pool_zone {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+
+/* 无补给消灭小区域：暗红虚线框（本回合重建双倍费用） */
+.pool_zone_starved {
+	background: rgba(150, 36, 30, 0.35);
+	border: 1px dashed #c9584d;
+	border-radius: 6px;
+	padding: 6px;
+}
+
+/* 阵亡待重建算子：灰显 */
+.unit.destroyed {
+	filter: grayscale(1) brightness(0.72);
+	opacity: 0.75;
+	cursor: pointer;
+}
+
+/* --- 可生产算子池（shop）行 --- */
+.pool_part_shop { background: rgba(255, 255, 255, 0.06); }
+.shop_row {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 8px;
+}
+.shop_face {
+	width: 36px;
+	height: 36px;
+	image-rendering: pixelated;
+	background: #333;
+	border-radius: 3px;
+	flex-shrink: 0;
+}
+.shop_name {
+	font-size: 12px;
+	color: #fff;
+	min-width: 84px;
+}
+.shop_row input[type="number"] { width: 52px; }
+.shop_cost {
+	font-size: 11px;
+	color: #ffd97a;
+	min-width: 64px;
+}
+.shop_buy { font-size: 12px; padding: 2px 10px; }
+.shop_actions { display: inline-flex; gap: 4px; }
+.shop_actions .shop_buy:disabled { opacity: .45; }
+
+/* --- 格边图层（#mapsvg > #sides）--- */
+#sides path.hx {
+	fill: none;
+	stroke-width: 5;
+	stroke-linecap: round;
+	pointer-events: none;
+	opacity: 0.8;
+}
+#sides .hx_river    { stroke: #4fc3f7; }              /* 河流 亮蓝 */
+#sides .hx_strait   { stroke: #ba68c8; }              /* 海峡 紫 */
+#sides .hx_imp-land { stroke: #e53935; }              /* 陆上不可通行 红 */
+#sides .hx_imp-sea  { stroke: #123a7a; }              /* 海上不可通行 深蓝 */
+#sides .hx_imp-both { stroke: #ff6f00; }              /* 海陆均不可通行 橙 */
+#sides .hx_other    { stroke: #999; opacity: 0.4; }

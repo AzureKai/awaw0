@@ -1,0 +1,90 @@
+Rule 78. NATIONALIST CHINA
+
+ 78. NATIONALIST CHINA 
+ 78.1 MAJOR POWER 
+
+ 78.2 TERRITORY 
+
+ 78.3 RESISTANCE LEVEL 
+
+ 78.4 ECONOMY 
+
+ 78.5 THE WESTERN ALLIES 
+
+ 78.6 FLYING TIGERS 
+
+ 78.7 RELATIONS WITH COMMUNIST CHINA 
+
+ 78.8 RESTRICTIONS ON NATIONALIST CHINESE FORCES 
+
+ 78.9 SUPPLY 
+
+ 78.1 MAJOR POWER: 
+
+ 78.11 NATIONALIST CHINA IS A MAJOR POWER: Nationalist China is a major power which becomes a Western Allied major power at the start of the Allied player turn following the outbreak of war between Japan and the U.S.
+
+ 78.2 TERRITORY: 
+
+ 78.21 EXTENT: Nationalist China consists of mainland China other than Communist China, Manchuria and Hong Kong.
+
+ 78.3 RESISTANCE LEVEL: 
+
+ 78.31 CHINESE RESISTANCE: At the end of each Chinese player turn, the Chinese Resistance Table is consulted and the results implemented for the following game turn ( 61.11 ). The Chinese resistance level is zero at the start of every scenario.
+
+ 78.4 ECONOMY: 
+
+ 78.41 BRP BASE AND LEVEL: Nationalist China has a BRP base of 40 BRPs and no growth rate. Nationalist China loses five BRPs for each Chinese objective not under Nationalist Chinese control ( 38.37 ). Unless a Chinese objective hex changes hands, the YSS BRP level for Nationalist China is 20 BRPs. The Nationalist Chinese BRP level at the start of some scenarios is less than 20 BRPs to reflect losses already incurred during the year in which the game starts.
+
+ 78.42 BRP GRANTS: The Western Allies may grant BRPs to Nationalist China by a variety of routes ( 40.8 ).
+
+ 78.5 THE WESTERN ALLIES: 
+
+ 78.51 JOINING THE WESTERN ALLIES: Nationalist China joins the Western Allied alliance faction at the start of the Allied player turn following the outbreak of war between Japan and the U.S.
+
+ 78.52 HEX CONTROL: Hexes controlled by Nationalist China are considered to be controlled by the Western Allies.
+
+ 78.53 BASES: The Western Allies may use Nationalist Chinese-controlled hexes as bases for naval, air or strategic bomber missions and may use Nationalist Chinese-controlled ports for naval activities if the hexes in question are supplied from a Western Allied supply source.
+
+ 78.6 FLYING TIGERS: 
+
+ 78.61 THE FLYING TIGERS: Chinese resistance was stiffened considerably by the presence of the American Volunteer Group (the Flying Tigers), commanded by retired American Army Air Corps officer Claire Chennault. This small but effective force is represented by two AAF. In some scenarios these units are part of the Nationalist Chinese at start forces. In others, they are added to the Nationalist Chinese force pool as allowable builds as permitted by the USJT level. The first Flying Tiger is added when USJT reach 20, the second when USJT reach 35.
+
+ A. BASING: The Flying Tigers may base in China, Burma and India, whether or not Japan is at war with the Western Allies.
+
+ B. SUPPLY: The Flying Tigers may be supplied from either Nationalist Chinese or Western Allied supply sources.
+
+ C. COSTS: The construction and offensive operation costs of the Flying Tigers are paid for by Nationalist China.
+
+ D. AIR NATIONALITY DRM: The Flying Tigers use the American Air Nationality DRM. Western Allied radar research results do not modify air combat between the Flying Tigers and Japanese air units bombing China.
+
+ Nationalist China pays the BRP cost of constructing, operating and replacing the Flying Tigers. If Nationalist China is under Japanese pressure, the U.S. may have to grant BRPs to China for the Flying Tigers to be used effectively.
+
+ 78.62 NO SURPRISE EFFECTS: The Flying Tigers are not affected by Japanese surprise effects ( 51.7 ) and may be used to defend Western Allied hexes against the initial Japanese attack.
+
+ 78.63 FLYING TIGERS MAY BE LENT: The Flying Tigers may be lent to the U.S. if the conditions in 52.62 are met.
+
+ 78.7 RELATIONS WITH COMMUNIST CHINA: 
+
+ 78.71 COOPERATION RESTRICTIONS: Prohibitions against Nationalist-Communist cooperation ( 53.5 ) apply unless a Chinese Resistance Table result of "+2" is in effect.
+
+ 78.8 RESTRICTIONS ON NATIONALIST CHINESE FORCES: 
+
+ 78.81 REFERENCE: See rule 80 .
+
+ 78.9 SUPPLY: 
+
+ 78.91 NATIONALIST CHINESE SUPPLY SOURCES: Chunking, Canton, Nanking, Peking and Shanghai are unlimited supply sources for Nationalist Chinese units.
+
+ 78.92 OTHER SUPPLY SOURCES: 
+
+ 78.921 RUSSIAN SUPPLY SOURCES: Nationalist China may draw supply from Russian supply sources, whether or not Russia is at war with Japan and whether or not Nationalist China has joined the Western Allies.
+
+ 78.922 WESTERN ALLIED SUPPLY SOURCES: Nationalist China may draw supply from Western Allied supply sources, whether or not the Western Allies are at war with Japan.
+
+ 78.923 COMMUNIST CHINESE SUPPLY SOURCES: Nationalist China may draw supply from Yenan and Nationalist Chinese supply sources under Communist Chinese control only if the Chinese Resistance level from the last turn was "+2" or more.
+
+ 78.93 SUPPLY LINES: Nationalist Chinese supply lines may be traced through hexes controlled by Russia, Communist China or the Western Allies, but not through hexes controlled by Japan.
+
+ 78.94 PARTISANS DO NOT REQUIRE SUPPLY: Nationalist Chinese partisans do not require supply ( 11.51 ).
+
+ 78.95 ISOLATED UNITS: Nationalist Chinese ground units in China are never eliminated for lack of supply ( 30.542D ).

@@ -1,0 +1,155 @@
+Rule 63. EASTERN EUROPE
+
+ 63. EASTERN EUROPE 
+ 63.1 DEFINITION 
+
+ 63.2 NAZI-SOVIET PACT LINE 
+
+ 63.3 SEPARATE CONQUESTS 
+
+ 63.4 ENTRY INTO EASTERN EUROPE 
+
+ 63.5 RESTRICTIONS ON RUSSIAN ACTIVITIES 
+
+ 63.1 DEFINITION: 
+
+ 63.11 DEFINITION OF "EASTERN EUROPE": 
+Eastern Europe consists of:
+
+ A. 
+Eastern Poland (10 BRPs);
+
+ B. 
+The Baltic States (15 BRPs);
+
+ C. 
+Bessarabia (Rumania east of the eastern front boundary - 5 BRPs); and
+
+ D. 
+The Finnish border hexes (A46/B45/C44 - 5 BRPs).
+
+ 63.12 RULES RELATING TO EASTERN EUROPE: 
+The details relating to the four parts of eastern Europe are found in rules 64 - 67 .
+
+ 63.13 EASTERN EUROPE DISTINCT FROM RUSSIA: 
+The Russian occupation of a part of eastern Europe does not make that area part of Russia for the purposes of weather, movement, unit construction or partisans (EXCEPTION: Russian partisans may be built and may operate in Eastern Poland - 11.33C ). 
+
+ 63.2 NAZI-SOVIET PACT LINE: 
+
+ 63.21 NAZI-SOVIET PACT LINE: 
+
+ A. MAPBOARD PACT LINE: 
+The dotted line running from the north edge of the board to the Black Sea is the partition line agreed to in the historical Nazi-Soviet pact of August 1939. The mapboard Pact line is used to determine the western boundary of the Russian winter zone for attrition ( 14.521 ) and weather ( 34.12 ) purposes.
+
+ B. ACTUAL PACT LINE: 
+If Gathering Storm is played, the actual Pact line may vary from the mapboard Pact line ( Gathering Storm rule 31.4; Gathering Storm transition rule 9.62). The actual Pact line is used to determine political and diplomatic actions.
+
+In classic A World at War , the mapboard Pact line and the actual Pact line are the same.
+
+ C. NO PACT: 
+If the Nazi-Soviet Pact is not in effect, all Axis-controlled hexes are on the Axis side of the Pact line and all Russian-controlled and neutral hexes are on the Russian side of the Pact line ( Gathering Storm transition rule 9.62).
+
+ D. SOUTHERN BOUNDARY: 
+For game purposes, the Pact line is considered to extend along the Russian border with Turkey and Persia.
+
+ E. PACT LINE LOCATION FIXED: 
+Once determined, the location of the Pact line remains the same for the entire game.
+
+ 63.3 SEPARATE CONQUESTS: 
+
+ 63.31 SEPARATE AREAS FOR CONQUEST PURPOSES: 
+All four parts of eastern Europe are treated as separate areas for the determination of conquest and reconquest.
+
+ 63.4 ENTRY INTO EASTERN EUROPE: 
+
+ 63.41 PACT LINE IGNORED ONCE WAR BREAKS OUT: 
+Once Germany and Russia are at war, either side may enter any part of eastern Europe controlled by the other.
+
+ 63.42 DECLARATION OF WAR REQUIRED TO ENTER BALTIC STATES: 
+A declaration of war costing 10 BRPs is required to enter the Baltic States if they are neutral, even if Germany and Russia are at war.
+
+ 63.43 BORDER AREAS: 
+Bessarabia and the Finnish border hexes, if unconquered by Russia when war breaks out between Germany and Russia, remain part of Rumania and Finland, respectively, for the rest of the game. After Germany and Russia go to war, Russia may not enter Bessarabia and the Finnish border hexes without a separate declaration of war costing 10 BRPs against Rumania or Finland unless Rumania or Finland have allied or associated with Germany.
+
+ 63.5 RESTRICTIONS ON RUSSIAN ACTIVITIES: 
+
+ 63.51 RUSSIAN GARRISON REQUIREMENTS: 
+During its initial deployment, Russia must first assign units to its Siberian garrison, based on the number of Russian Storm Over Asia military counters ( 81.41A ). Russia must then meet both its European (ten 2-3 infantry units, eight 3-3 infantry units, six 3-5 armor units and 15 AAF) and Siberian ( 81.41 ) garrison requirements, with Russia determining which garrison has priority. If Russia does not have enough at start forces to meet both its European and Siberian garrison requirements, Russian construction expenditures to bring both garrisons up to their required level take priority over any other. Russia's European garrison requirements apply at the end of each Russian player turn, unless Russia is at war with either Japan or Germany, or Russia is able to declare war on Germany.
+
+In classic A World at War , Russia has enough units to meet both garrison requirements before it is attacked.
+
+ A. GROUND UNITS: 
+Ten Russian 2-3 infantry units, four Russian 3-3 infantry units and six Russian 3-5 armor units must end their turn:
+
+ within four hexes of a hex in Germany; an Axis-controlled Baltic State hex; or an Axis-controlled, neutral or independent Polish or Rumanian hex; or
+
+ within two hexes of an Axis-controlled, neutral or independent Finnish hex.
+
+ B. AIR UNITS: 
+15 Russian AAF must end their turn within three hexes of an Axis-controlled or neutral east Prussian, Baltic or Polish hex.
+
+ C. INSUFFICIENT UNITS: 
+Until Russia has met its garrison requirement:
+
+ Russia must build the required units if possible, and deploy them as part of its garrison; and
+
+ If Russia can transfer units from Siberia, priority must be given to units that are used to meet its garrison requirement.
+ 
+ D. EXCESS UNITS: 
+Units in excess of those listed in 63.51A and B are not subject to the garrison requirements. The following units are therefore free to deploy in any Russian-controlled hex:
+ 
+ One-factor infantry and airborne units.
+ Produced and mobilized units, beyond those required to meet the garrison requirement.
+ Units transferred from Siberia, beyond those required to meet the garrison requirement.
+ Russian associated or minor ally units.
+
+ 63.52 RUSSIAN SURPRISE EFFECTS: 
+Russian surprise effects apply in the first turn of a German invasion after Germany declares war on Russia, in addition to all normal modifiers and movement impairments, as set out in 63.52A .
+
+ A. APPLICATION: 
+The extent to which Russian surprise effects apply depends on the circumstances. Surprise effects apply to Russian minor ally units outside their home country.
+
+ If the RGT level is less than 40, Russian surprise effects apply during both the Axis player turn ( 63.52B ) and the following Russian player turn ( 63.52C ).
+
+ If the RGT level is 40 or more, Russian surprise effects apply only during the Axis player turn ( 63.52B ). There are no surprise effects during the following Russian player turn ( 63.52C ).
+
+In classic A World at War , the Nazi-Soviet Pact has been signed and the
+Russian garrison requirements apply accordingly.
+
+ B. SURPRISE EFFECTS DURING THE AXIS PLAYER TURN: 
+The following surprise effects apply in the first Axis player turn of a German invasion: 
+
+ During the Axis movement phase:
+
+ Russian armor units adjacent to Axis-controlled hexes at the start of the Axis player turn have no ZoC.
+
+ Russian armor units which are not adjacent to Axis-controlled hexes cause Axis ground units to expend only one additional movement factor to leave a hex in their ZoC or to move from one such hex to another, rather than the normal two additional movement factors. During exploitation movement, the ZoC of Russian armor units impairs Axis movement normally.
+
+ During the Axis movement phase and regular combat, Russian infantry units in central and eastern Poland, the Baltic States and Russia that are overrun or attacked by at least one Axis armor unit are subject to a -1 DM unless defending in an objective hex or IC. Other DMs apply normally to such attacks. This -1 DM does not apply to Russian units in the Finnish border hexes, Bessarabia or conquered Balkan countries and does not apply during exploitation movement and combat.
+
+ Russian air units have their Air Nationality DRM reduced by one.
+
+ C. SURPRISE EFFECTS DURING THE RUSSIAN PLAYER TURN: 
+The following surprise effects apply in the first Russian player turn of a German invasion:
+
+ During the Russian movement and redeployment phase, Russian armor units have a movement factor of two and Russian infantry units have a movement factor of one. Russian specialized units and Russian units in the Pacific theater move normally.
+
+ 63.53 RGT RESTRICTIONS: 
+Russian actions are limited by the RGT level, as follows:
+
+ A. COMMUNIST SUBVERSION: If the RGT level is 15 or greater, Russia may attempt to subvert a neutral Balkan minor country.
+
+ B. RUSSIAN DECLARATION OF WAR ON NEUTRAL MINOR COUNTRIES: 
+
+ If the RGT is 0 or more, Russia may declare war on minor neutrals on the Russian side of the Pact line.
+ If the RGT level is 25 or greater, Russia may declare war on minor neutrals on the German side of the Pact line, except minor countries in which Germany or Italy has an economic interest or which are controlled by the Axis.
+
+ If the RGT level is 35 or greater, Russia may declare war on minor neutrals on the German side of the Pact line, except minor countries controlled by the Axis.
+
+In classic A World at War , RGT start at 0 and Russia may declare war on the Baltic States.
+
+ C. GERMAN OIL SUPPLIES: 
+If the RGT level is 45 or greater, Russia may cut off Germany's oil supplies if it controls Ploesti or any minor country through which Germany must trace an oil supply line.
+
+ D. RUSSIAN DECLARATION OF WAR ON GERMANY: 
+If the RGT level is 50 or greater, Russia may declare war on Germany.

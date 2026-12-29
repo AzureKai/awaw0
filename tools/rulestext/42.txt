@@ -1,0 +1,385 @@
+Rule 42. PRODUCTION
+
+ 42. PRODUCTION 
+ 42.1 PRODUCTION 
+
+ 42.2 PRODUCTION COSTS 
+
+ 42.22 AIR 
+
+ 42.23 NAVAL 
+
+ 42.24 MILITARY 
+
+ 42.25 ATOMIC 
+
+ 42.26 INTELLIGENCE 
+
+ 42.3 FORCE POOL INCREASES 
+
+ 42.331 AIR UNITS 
+
+ 42.332 INFANTRY 
+
+ 42.333 ARMOR 
+
+ 42.334 NAVAL UNITS 
+
+ 42.1 PRODUCTION: 
+
+ 42.11 EFFECTS OF GENERAL RESEARCH: RPs invested in production generate force pool increases or other results without the need for a die roll. Production costs are reduced by one for each general research breakthrough in the relevant category.
+
+ 42.12 MINIMUM EXPENDITURE OF ONE RP REQUIRED: 
+Regardless of the number of general research breakthroughs achieved or other factors reducing production costs ( 42.26D-F ), at least one RP must be used for each factor, increment of force pool increase or other result. For example, after two air breakthroughs, the RP costs of air factor force pool additions ( 42.22A ) in a single year are: one RP for the first five BRPs of air units; one additional RP for the next five BRPs of air units, two additional RPs for the next five BRPs of air units, and so on. Thus 15 BRPs of air units would cost four RPs, while 20 BRPs of air units would cost seven RPs.
+
+ 42.13 SELECTION OF PRODUCTION PROJECTS: During their player turn (EXCEPTION: Ultra and Magic increases are triggered at the end of the research phase), the Axis, Western Allies, Russia and Japan may each select any number of production projects (EXCEPTIONS: No more than one of each of the following may be produced each turn: airbases, naval air training, shipbuilding, ports, fortifications, railheads, synthetic oil plants, ICs, uranium plants and plutonium reactors).
+
+ 42.14 RPs in production projects are activated when they take effect. In most cases this will be during the unit construction phase.
+
+ 42.15 An alliance faction may not name the same production project twice in the same year (EXCEPTIONS: Airbases, ports, fortifications and railheads).
+
+ 42.16 PRODUCTION RESTRICTIONS: 
+
+ A. FULL YEARS ONLY: Production is prohibited in years in which war breaks out; RPs may not be allocated to production until the first YSS occurs in A World at War (EXCEPTION: Production is allowed in 1940 unless the first turn of A World at War does not occur until 1941).
+
+In classic A World at War , RPs may not be allocated to production until the 1940 YSS.
+
+ B. LIMITS ON PRODUCTION RESULTS LIMITED BY YEAR: The number of increments of production that may be triggered in production projects that create air and military units is limited according to the year: 1936-41: one increment in each year; 1942: two increments; 1943: three increments; and so on. Up to five BRPs of surplus production may be carried over into a subsequent year ( 42.335 ). This restriction applies to the following production projects:
+
+In classic A World at War , the one production increment limit applies in 1940 and 1941.
+
+ Air:
+
+ Air production (army air, naval air, interceptors).
+
+ Strategic bomber production.
+
+ Air transport production.
+
+ Military:
+
+ Military production (infantry, armor, flak).
+
+ Specialized unit production.
+
+ 42.17 REVEALING PRODUCTION RESULTS: Production results are announced as follows:
+
+ A. FORCE POOL INCREASES: The triggering of RPs for force pool increases are announced during the unit construction phase in which the RPs are triggered, whether or not this results in an immediate force pool increase (EXCEPTION: Newly produced interceptors ( 42.22A ) and strategic bombers ( 42.22B ) are immediately placed in the SW box, provided the owning major power commits to their construction in the turn of production - 27.91A ). A player may not conceal the triggering of RPs for force pool increases, even if the force pool increase itself is deferred ( 42.336 ).
+
+ B. NAVAL AIR TRAINING, SHIPBUILDING, OIL PLANTS, ICs: Increases in naval air training and shipbuilding are announced in the unit construction phase in which they are first applicable, whether or not they are used. Additional oil plants or industrial centers are announced the turn they are placed.
+
+ C. WINTER PREPARATION: Winter preparation results are announced at the start of the game turn in which they are triggered ( 34.434B ).
+
+ D. SHOCK ARMIES: Shock army results are announced when Russian 3-3 infantry units exceed normal stacking or attacking limits.
+
+ E. FORTIFICATIONS: The use of RPs for fortifications is revealed when the fortification is constructed.
+
+ F. ATOMIC FACILITIES: The construction of atomic facilities is not announced.
+
+ 42.2 PRODUCTION COSTS 
+
+ 42.21 EXPLANATION OF PRODUCTION COSTS: The first number listed is the RP cost of the first factor or other increment added to the force pool or the first production result generated, the second number the RP cost of the second factor or increment, and so on. Three dots indicate the production profile continues for the fifth and subsequent increments, as set out on the research record sheets. The costs apply each year: force pool additions during a previous year have no effect on the cost of subsequent force pool additions.
+
+ 42.22 AIR: 
+
+ A. AIR FORCE POOL INCREASES: 2, 3, 4, 5 Each result allows the alliance faction to add five BRPs of army air, naval air or interceptors, in any combination, to the force pool of one or more eligible major powers or minor countries in that alliance faction.
+
+ Army and naval air units are added in the unit construction phase in which the RPs are triggered.
+
+ Interceptors are added to the owning major power's force pool and placed in a SW box for immediate use at the end of the research phase in which the RPs are triggered, provided the provided the owning major power commits to their construction in the turn of production ( 27.91A ).
+
+ France may not produce naval air units or interceptors; Russia may not produce naval air units; Italy may not produce interceptors; China may not produce army air, naval air or interceptors.
+
+ The Axis may add Vichy army air.
+
+ The Western Allies may add Australian army air squadrons to complete an Australian AAF after an intermediate Storm Over Asia result for Australian air research ( Storm Over Asia transition rule 6.92H). This production is allowed whether or not Japan and the Western Allies are at war. Additional Western Allied production of Australian army air is prohibited.
+ The Western Allies may not add Australian naval air units, even if Australia has a naval air training rate. Australia's naval air force is limited by its Storm Over Asia naval air training research result.
+ The Western Allies may add Indian army air squadrons to complete an Indian AAF after an intermediate Storm Over Asia result for Indian air research ( Storm Over Asia transition rule 6.97G). This production is allowed whether or not Japan and the Western Allies are at war. Additional Western Allied production of Indian army air is prohibited.
+ 
+In classic A World at War , the Western Allies may not produce Australian army or naval air units or Indian air units.
+
+ Remnants may be retained for future use ( 42.336 ). 
+
+ B. STRATEGIC BOMBERS: 2, 3, 4, 5 only after a 10+ research result for strategic bombers. Each result allows the alliance faction to add five BRPs of strategic bomber factors to the force pool of one or more eligible major powers in that alliance faction.
+
+ Strategic bombers are added to the owning major power's force pool and placed in a SW box for immediate use at the end of the research phase in which the RPs are triggered, provided the provided the owning major power commits to their construction in the turn of production ( 27.91A ).
+
+ Western Allied strategic bomber production in Europe is a separate production project from American strategic bomber production in the Pacific. Western Allied strategic bomber production for European use may begin in 1940; American strategic bomber production for Pacific use may begin in 1944.
+
+ Italy, France and China may not produce strategic bombers. See 24.23 and 42.331B for restrictions.
+
+ Remnants may be retained for future use ( 42.336 ).
+
+ C. AIR TRANSPORTS: 3, 4, 5, 6... Each result allows the alliance faction to add an air transport factor to the force pool of an eligible major power in that alliance faction. Italy, France and China may not produce air transport units.
+
+ D. JETS: One jet factor is added to the force pool of the eligible major powers in the rolling alliance faction, at no additional RP cost, for each research result for jets. A "9" research result for jets adds one jet factor; a "10" result, two jet factors; an "11" result, three jet factors, and a "12+" result, four jet factors. Germany, Japan and Russia may create no more than four jet factors; Britain and the U.S. may each create no more than two jet factors; Italy, France and China may not create jets.
+
+ An 18-step jet result in Gathering Storm or Storm Over Asia gives Germany, Britain, Russia or Japan a prototype jet factor in 1942.
+ One jet factor is added to the German, Japanese, Russian, British or American force pool, at no additional RP cost, for each research result for jets. A "9" research result for jets adds one jet factor; a "10" result, two jet factors; an "11" result, three jet factors, and a "12+" result, four jet factors. The prototype jet factor from an 18-step jet result in Gathering Storm or Storm Over Asia counts as the jet factor from a "9" research result. Germany, Japan and Russia may create no more than four jet factors; Britain and the U.S. may each create no more than two jet factors; Italy, France and China may not create jets.
+ 
+ E. AIRBASES: 1, 1 for no more than two additional airbases each year, at the rate of one airbase per turn. Germany, Italy, Japan, Russia, Britain and the U.S. only.
+
+ 42.23 NAVAL: 
+
+ A. SUBMARINES: 
+
+ CONVENTIONAL SUBMARINES: 1 submarine factor for each RP, no limit. RPs allocated to conventional submarine production must be activated during the year in which they are allocated. Germany, Italy, Japan, Britain and the U.S. only.
+
+ ADVANCED SUBMARINES: 
+
+ An 18-step advanced submarine result in Gathering Storm or Storm Over Asia gives Germany or Japan a prototype advanced submarine in 1942.
+ One advanced submarine factor is added to the German or Japanese force pool, at no additional RP cost, for each research result for advanced submarines. A "9" research result for advanced submarines adds one advanced submarine factor; a "10" result, two advanced submarine factors; and so on, up to a maximum of six advanced submarine factors on a "14+" result. The prototype advanced submarine from an 18-step advanced submarine result in Gathering Storm or Storm Over Asia counts as the advanced submarine from a "9" research result. Germany and Japan only.
+
+ B. ASW: 2, 3, 4, 5... Each result allows an eligible major power to add one ASW factor to its force pool. Japan, Britain and the U.S. only.
+
+ C. TRANSPORTS: 1 transport for each RP, no limit. RPs allocated to transport production must be activated during the year in which they are allocated. Japan, Britain and the U.S. only. 
+
+ D. NAVAL AIR TRAINING: 3, 4, 5, 6 for each level of naval air training, to a maximum increase of four per year, at the rate of one increase per turn.
+
+ Germany, Italy, Japan, Britain and the U.S. only.
+ The Western Allies may increase the Australian naval air training rate to one only if Storm Over Asia ended with at least two steps of Australian naval air training research and Britain did not achieve a second Storm Over Asia Australian naval air training result. The Australian naval air training rate may not be increased to more than one ( Storm Over Asia transition rule 6.93).
+ 
+In classic A World at War , the Western Allies may not produce Australian naval air training.
+
+ E. SHIPBUILDING: 2, 3, 4, 5 for each shipbuilding increase, to a maximum increase of four per year, at the rate of one increase per turn. All major powers except Russia and China. 
+
+ Each shipbuilding increase must be assigned to a specific shipyard controlled by the relevant alliance faction at the start of the game. The shipbuilding level of captured shipyards (27.713) may not be increased.
+
+ The shipbuilding level of each shipyard may only be increased by production by one each year. This restriction does not apply to shipbuilding increases from mobilization.
+
+ American shipbuilding may not be increased through production (as opposed to mobilization) in a theater until the U.S. is either at war in that theater or the U.S. tension level for that theater is greater than 50.
+
+ Australian and Indian shipbuilding may not be increased, regardless of the Storm Over Asia research results for Australian and Indian shipbuilding.
+ 
+The last bullet of rule 42.23E applies in classic A World at War , as written, although in classic A World at War there is no Indian shipbuilding.
+
+ F. PORTS: 3 per port, for no more than two port counters each year, at the rate of one port counter per turn. Japan and the U.S. only.
+
+ 42.24 MILITARY: 
+
+ A. INFANTRY, ARMOR, AND FLAK FORCE POOL INCREASES: 
+2, 3, 4, 5... Each result allows the alliance faction to add five BRPs of infantry, armor and flak units, in any combination, to the force pool of one or more major powers or minor countries in that alliance faction. See 42.332 and 42.333 for restrictions. Remnants may be retained for future use ( 42.336 ). 
+
+ B. SPECIALIZED UNIT FORCE POOL INCREASES: 
+2, 3, 4, 5... Each result allows the alliance faction to add one factor of airborne, Chindits, marines or commandos to the force pool of an eligible major power in that alliance faction, up to the maximum allowed for each major power.
+
+ C. FORTIFICATIONS: 
+1 and five BRPs for each fortification, for a maximum of four fortifications per year, at the rate of one fortification per turn (EXCEPTION: Japanese fortifications do not require an RP expenditure). Instead of a fortification, two beach defenses may be constructed ( 32.53 ) or an island group may be fortified ( 32.61 ); this decision is made when the RP is triggered. Germany, Japan, Russia, Britain, and the U.S. only.
+
+ D. RAILHEADS: 
+2 and five BRPs for each railhead, for a maximum of four railheads per year, at the rate of one railhead per turn. Germany, Italy, Japan, Russia, Britain, and the U.S. only.
+
+ E. ROCKET BASES: 
+Two rocket bases are added to the force pool of the eligible major powers in the rolling alliance faction, at no additional RP cost, for each of the first three research results for rockets. One such rocket base may be used to launch flying bombs, and the other may be used to launch rockets. A "9" research result for rockets adds two rocket bases; a "10" result, two more rocket bases; and an "11" or "12+" result, another two rocket bases. A "12+" research result for rockets does not add any additional rocket bases beyond those from an "11" result; instead it increases the range of rockets and allows them to carry atomic warheads. Germany, Japan, Russia and the U.S. may create no more than six rocket bases, three of which may launch flying bombs and three of which may launch rockets; Britain, Italy, France and China may not create rockets.
+
+ An 18-step rocket result in Gathering Storm or Storm Over Asia gives Germany, Russia, the U.S. or Japan a prototype rocket base in 1942.
+ Research results for rockets allow rocket bases to be placed, at no additional RP cost, as set out in 26.61 . A "9" research result for rockets allows two rocket bases to be placed; a "10" result, four rocket bases; an "11" or "12+" result, six rocket bases. The prototype rocket factor from an 18-step rocket result in Gathering Storm or Storm Over Asia counts as one of the rocket bases from a "9" research result. Germany, Japan, Russia and the U.S. only.
+
+ F. SYNTHETIC OIL PLANTS: 
+5 for each oil plant, to a maximum of two plants per year, at the rate of one plant per turn. Synthetic oil plants are produced at the start of the owning player's turn and thus may be used as an oil source in the turn they are produced. Germany only; Japan may produce one oil plant if it achieves 15 steps of Storm Over Asia economic preparation research and may produce a second oil plant if it achieves 18 steps of Storm Over Asia economic preparation research ( Storm Over Asia transition rule 6.54D).
+ 
+In classic A World at War , Japan may not produce synthetic oil plants.
+
+ G. INDUSTRIAL CENTERS (ICs): 
+5 for each IC, to a maximum of two ICs per year, at the rate of one IC per turn. Russia only.
+
+ H. WINTER PREPARATION: 
+3, once per year, up to a maximum winter preparation level of six. In addition, the European Axis and Japan may achieve automatic winter preparation results ( 34.442 ). Such automatic results do not count against the production limit of one winter preparation result per year. Winter preparation results apply to all members of the alliance faction which achieves the result. Germany, Japan and the Western Allies only.
+
+ I. SHOCK ARMIES: 
+2, 3, with two results permitted each year, to a maximum of six results. Each shock army result allows the Russian player to designate one 3-3 infantry unit as a shock army each turn. Shock armies may overstack at the end of the movement phase and may attack in excess of the normal limit of two ground units from a hex, up to a limit of three shock armies (nine factors) per ground attack. Shock armies may be taken as combat losses in the same manner as other ground units, but otherwise are eliminated once ground combat is resolved, prior to advancing after combat, regardless of the outcome. Shock armies may not be used for overruns, seaborne invasions, exploitation attacks or attritions. Russia only.
+
+ 42.25 ATOMIC: 
+
+ A. URANIUM PLANTS: 8 for each uranium plant, at the rate of one plant per year. Uranium plants are a high technology project. RPs may not be invested in uranium plants until the 1942 YSS. Uranium plants do not begin to produce material for atomic bombs until an "8" or greater research result for uranium separation has been achieved. Germany, Russia and the U.S. only (EXCEPTION: Japan may produce uranium plants if permitted by Storm Over Asia transition rule 6.62B).
+
+ B. PLUTONIUM REACTORS: 6 for each plutonium reactor, at the rate of one plutonium reactor per year. Plutonium reactors are a high technology project. RPs may not be allocated to the production of plutonium reactors until the 1943 YSS. Plutonium reactors do not begin to produce material for atomic bombs until an "8" or greater research result for plutonium production has been achieved. Germany, Russia and the U.S. only (EXCEPTION: Japan may produce plutonium reactors if permitted by Storm Over Asia transition rule 6.62B).
+
+In classic A World at War , Japan may not produce uranium plants or plutonium reactors.
+
+ 42.26 INTELLIGENCE: 
+
+ A. CODEBREAKING: European codebreaking ("Ultra") and Pacific codebreaking ("Magic") production results are achieved separately - the Western Allies may achieve one result of each type each year. Codebreaking production results are announced at the end of the research phase, immediately before Ultra and Magic cards are drawn ( 48.11 ).
+
+ B. ULTRA: 3, with one result permitted each year. Germany and Britain only.
+
+ C. MAGIC: 3, with one result permitted each year. Japan and the U.S. only.
+
+ D. RUSSIAN OCCUPATION POLICIES: 4, 5, 6, with a maximum of three results permitted each game. Each Russian occupation policies result permits Germany to build one Vlasov infantry factor each turn once Germany and Russia are at war. Germany only.
+
+ The cost of Russian occupation polices is reduced:
+ 
+ By one if the Ukraine has activated as a German minor ally (a "10" diplomatic result for the Ukraine).
+ By intermediate Gathering Storm occupation policies research results, indicated by a circled number on the Gathering Storm research record sheet. These intermediate results generate one or two research points towards the next German occupation policies result (① or ④ = one RP; ② or ⑤ = two RPs).
+ 
+ Each Gathering Storm occupation policies research result generates an occupation policies research result in A World at War , permitting the construction of Vlasov units starting in the first turn of war between Germany and Russia in accordance with A World at War rule 44.32 ( Gathering Storm transition rule 6.75A).
+ 
+In classic A World at War , the cost of Russian occupation policies is not reduced.
+
+ If Russian resistance drops to zero or less, the Axis gain an additional Russian occupation policies result ( 60.41 ) and may construct one additional Vlasov factor each turn ( 60.42 ). There is no cost to this result, and it is distinct from normal Russian occupation policies production results.
+ 
+ E. CHINESE OCCUPATION POLICES: 4, with a maximum of one result each year. A Chinese occupation policies result permits Japan to build one Wang infantry factor each turn, up to a limit of one 1-2 and one 2-2 infantry unit for each of Peking, Nanking, Shanghai, Canton and Chungking controlled by Japan, subject to Japanese Storm Over Asia Chinese Puppets research effects ( Storm Over Asia transition rule 6.76). Japan only.
+
+ Chinese occupation policies production is permitted only if Japan achieved at least three steps of Storm Over Asia Chinese Puppets research.
+ 
+In classic A World at War , Japan may allocate RPs to Chinese occupation policies production.
+
+ The cost of Chinese occupation policies is reduced:
+ 
+ If the Chinese resistance level is below zero (-1 for a Chinese resistance level of -1; -2 for a Chinese resistance level of -2; and so on).
+
+ For Japanese Storm Over Asia Chinese Puppets research beyond that required for Chinese occupation policies production (-1 for one result, -2 for nine steps).
+ 
+ Japan starts A World at War with one Chinese occupation policies result if it achieved two Storm Over Asia Chinese Puppets results.
+ 
+In classic A World at War , the cost of Chinese occupation policies production is not reduced by pre-war research and Japan does not start with a Chinese occupation policies result.
+
+ Japan starts with Wang infantry factors in its At Start forces as follows:
+ 
+ One Storm Over Asia Chinese Puppets result: one factor.
+ Nine steps of Storm Over Asia Chinese Puppets research: two factors.
+ A second Storm Over Asia Chinese Puppets result: three factors.
+
+ F. INDIAN SUBVERSION: 4, with a maximum of one result each year. An Indian subversion result permits Japan to build one Indian National Army infantry factor and one Indian partisan each turn up to a limit of one 1-2 and one 2-2 infantry unit for each of Calcutta, Colombo, Dacca and Rangoon controlled by Japan, plus two Indian partisans regardless of the number of objectives controlled ( 72.92B , 72.93B , subject to Japanese Storm Over Asia Indian subversion research effects (Storm Over Asia transition rule 6.77 ). Japan only.
+
+ Indian subversion production is permitted only if Japan achieved at least three steps of Storm Over Asia Indian subversion research.
+ 
+In classic A World at War , Japan may allocate RPs to Indian subversion production.
+
+ The cost of Indian subversion is reduced:
+ 
+ For each of Calcutta, Colombo, Dacca and Rangoon under Japanese control (-1 for one of the four objectives, -2 for two of the four objectives, and so on).
+ For Japanese Storm Over Asia Indian subversion research beyond that required for Indian subversion production (-1 for one result, -2 for nine steps).
+ 
+ Japan starts A World at War with one Indian subversion result if it achieved two Storm Over Asia Indian subversion results.
+ In classic A World at War , the cost of Indian subversion production is not reduced by pre-war research and Japan does not start with an Indian subversion result.
+
+ Japan starts with Indian National Army infantry factors in its At Start
+forces as follows:
+ 
+ One Storm Over Asia Indian subversion result: one factor.
+ Nine steps of Storm Over Asia Indian subversion research: two factors.
+ A second Storm Over Asia Indian subversion result: three factors.
+
+ G. MOSLEM UNREST: 
+2, 3, with two results permitted each year. Each Moslem unrest result allows Germany to add one Middle Eastern partisan to its force pool. Germany only.
+
+ Three and nine steps of Gathering Storm Moslem unrest research, as indicated by a "★", generate one research point towards the next Axis Moslem unrest result.
+ 
+In classic A World at War , the cost of Moslem unrest is not reduced.
+
+ H. WESTERN ALLIED PARTISANS: 
+2, 3, with two results permitted each year. Each Western Allied partisan result allows the Western Allies to add one Western Allied partisan to their force pool. Western Allies only.
+
+ I. RUSSIAN PARTISANS: 
+2, 3, with two results permitted each year. Each Russian partisan result allows Russia to add one Communist partisan to its force pool. Russia only.
+
+ 42.3 FORCE POOL INCREASES: 
+
+ 42.31 FORCE POOLS: Force pool increases may be generated either by mobilization ( 36.3 ) or by the investment of RPs in production ( 42.2 ).
+
+ 42.32 TIMING: Force pool additions are announced during the unit construction phase following the result, whether or not they are constructed at that time.
+
+ 42.33 FORCE POOL LIMITS: Each major power is limited to the number of units set out on its force record sheets. In addition, the following restrictions apply:
+
+ 42.331 AIR UNITS: Army and naval air units may be added to force pools by either mobilization or production. Interceptor, strategic bomber, air transport and jet force pools may be increased only by production, subject to the following restrictions:
+
+ A. JETS: Jets are produced, at no additional RP cost, when research results for jets are achieved.
+
+ B. STRATEGIC BOMBERS: Strategic bombers may not be produced by a major power which has not achieved at least one 10+ result for strategic bombers. The Western Allies begin with one 10+ result for strategic bombers and one British and one American strategic bomber factor already built. Western Allied strategic bomber force pool additions for European use must be allocated so the British and American strategic bomber force pools remain at equal strength, with any odd factor going to either major power at the Western Allied players discretion ( 24.23 ).
+
+ 42.332 INFANTRY: 
+
+ A. AXIS: 
+
+ No more than three Italian infantry factors may be added per year from production.
+
+ No more than three Vichy French infantry factors may be added per year from production.
+
+ B. WESTERN ALLIES: 
+
+ No more than three British infantry factors may be added per year from production and no more than three British infantry factors may be added from production and mobilization in the same turn.
+
+ The Australian and Indian infantry force pools may each be increased by up to three infantry factors of any denomination (one 2-2 and one 1 2; or three 1-2s) in any Allied player turn following the outbreak of war between Britain and Japan or in Spring 1942, whichever is earlier (EXCEPTION: British flags in Australia and India may allow the production of Australian and Indian 1-2 and 2-2 infantry units prior to the outbreak of war between Britain and Japan. This affects only the timing of the production. The three-factor maximum limit still applies).
+ 
+In classic A World at War , Australian and Indian infantry units may not be produced until the Allied player turn following the outbreak of war between Britain and Japan or in Spring 1942, whichever is earlier.
+
+ If France has been conquered, Britain may add one Free French 2-3 infantry unit to its force pool from production for each French colony under Western Allied control. Once added, these Free French units remain in the British force pool even if the total number of French colonies under Western Allied control later decreases.
+
+ 42.333 ARMOR: 
+
+ A. GERMANY: 
+Germany may mobilize or produce:
+
+ 3-6 or 4-6 armor units, up to its limit of 12 such armor units, if it did not mobilize these 12 armor units in Gathering Storm .
+ 5-6 armor units:
+ 
+ in the year after the outbreak of war between Germany and Russia (two Gathering Storm German armor research results).
+ once war breaks out between Germany and Russia (15 or more steps of Gathering Storm German armor research results).
+
+In classic A World at War , Germany may produce 5-6 armor units in the year after the outbreak of war between Germany and Russia.
+
+ B. ITALY: 
+Italy may mobilize or produce a maximum of four 2-5 or 3-5 armor units, as permitted by the level of Gathering Storm Italian armor research ( Gathering Storm transition rule 4.42).
+ 
+In classic A World at War , Italy may mobilize or produce only 2-5 armor units.
+
+ C. JAPAN: 
+Japan may mobilize or produce 3-3 and 4-3 armor units, in any combination, as permitted by the level of Storm Over Asia Japanese armor research, up to a maximum of three such armor units. If Japan converts Storm Over Asia armor units to 3-3 or 4-3 armor units, it may
+mobilize or produce 1-3 and 2-3 armor units, up to the Japanese force pool limit (three 1-3 and three 2-3 armor units) ( Storm Over Asia transition rule
+4.3213).
+ 
+In classic A World at War , Japan may mobilize or produce 3-3 armor units.
+
+ D. BRITAIN: 
+Britain may mobilize or produce:
+ 
+ a maximum of four 2-5 or 3-5 armor units, as permitted by the level
+of Gathering Storm British armor research ( Gathering Storm 
+transition rule 4.52).
+ a maximum of three 4-5 armor units.
+ one Free French 3-5 armor unit if France has been conquered and
+Paris is under Allied control (production only).
+
+In classic A World at War , Britain may mobilize or produce only 2-5
+and 4-5 armor units.
+
+ E. FRANCE: 
+France may mobilize or produce a maximum of four 3-5 or
+4-5 armor units, as permitted by the level of Gathering Storm French
+armor research ( Gathering Storm transition rule 4.62).
+ 
+In classic A World at War , France may produce one 3-5 or 4-5 armor
+unit, using an improvised unit if the additional French armor units
+included with Gathering Storm are not available.
+
+ F. U.S.: 
+The U.S. may mobilize or produce 5-6 armor units.
+
+ G. RUSSIA: 
+Russia may mobilize or produce 4-5 armor units. Russia may mobilize or produce 5-6 armor units if it has completed its armor research ( Gathering Storm transition rules 4.72C, 6.41B).
+
+In classic A World At War , Russia may mobilize or produce 5-6 armor units.
+
+ H. MINOR COUNTRIES: Minor country armor units may not be
+produced.
+
+ 42.334 NAVAL UNITS: Fleet (destroyer, cruiser, named capital ships) and carrier (CVE, CVL, CV, CVB) units do not have force pools and may be constructed and repaired without any investment of RPs. Heavy and light ship construction is restricted only by the constructing major power's shipbuilding rate and shipyard capacity. There is no limit to the extent of submarine, ASW and transport force pool additions.
+
+ 42.3341 SUBMARINE FORCE POOL INCREASES: Western Allied and Japanese RPs may not be assigned to submarine production until the 1942 YSS.
+
+ 42.3342 JAPANESE ASW FORCE POOL INCREASES: Japanese RPs may not be assigned to ASW production until the 1943 YSS.
+
+ 42.3343 JAPANESE TRANSPORT FORCE POOL INCREASES: Japanese RPs may not be assigned to transport production until the 1943 YSS.
+
+ 42.3344 PORT PRODUCTION: Western Allied and Japanese RPs may not be assigned to port production until the 1942 YSS. 
+
+ 42.335 SURPLUS PRODUCTION: An alliance faction may defer the use of up to five BRPs of force pool increases from production for each production project until a subsequent year. No more than five BRPs of production may be carried over from year to year for each production project. Deferred production is announced during the unit construction phase in which the RPs are triggered ( 42.17A ). Deferred military production may be used to produce heavy armor units even if the heavy armor could not be built when the military production was deferred.
+
+ 42.336 PRODUCTION AND MOBILIZATION: The deferral of force pool increases from production may be used in two ways:
+
+ A. Some or all of the deferred production may be used for production for the same project in a subsequent year, whether or not RPs are subsequently allocated to that project.
+
+ B. Some or all of the deferred production may be used in conjunction with mobilization points to mobilize one additional air factor or ground unit, as the case may be, in the current or a subsequent turn. No more than one additional air factor or ground unit may be mobilized in this manner each turn. When this is done, the air factor or ground unit generated is subject to the delay associated with mobilization.
+
+ EXAMPLE: In Spring 1940 Russia has one military breakthrough and triggers an RP placed in military production, generating five BRPs of ground units. The Russian player adds one 3-3 infantry to his force pool in Spring 1940 and may retain the other two BRPs of military production until 1941, or add it to a Russian mobilization to generate additional ground units.

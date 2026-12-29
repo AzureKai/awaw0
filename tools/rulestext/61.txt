@@ -1,0 +1,151 @@
+Rule 61. CHINESE SURRENDER
+
+ 61. CHINESE SURRENDER 
+ 61.1 DETERMINING CHINESE SURRENDER 
+
+ 61.2 MODIFIERS 
+
+ 61.3 FORCE POOL EFFECTS 
+
+ 61.4 OTHER EFFECTS 
+
+ 61.1 DETERMINING CHINESE SURRENDER: 
+
+ 61.11 CHINA NEVER SURRENDERS: 
+Nationalist China never formally surrenders, but the Nationalist Chinese government can disintegrate under Japanese pressure. At the end of each Chinese player turn, the Chinese Resistance Table is consulted. The result applies from the beginning of the next Japanese player turn and until the end of the next Chinese player turn, when another determination of the Chinese resistance level is made. 
+
+ 61.12 TIMING: 
+China's resistance level is determined at the end of each Allied player turn ( 54.12 ) and at the start of the game.
+
+The determination of the Chinese resistance level at the start of the game only affects games where Storm Over Asia has been played. In classic A World at War , the initial Chinese resistance level is 0.
+
+ Chinese Resistance Table - 61.11 
+
+ -1 
+
+ For every three unbuilt Nationalist Chinese ground factors, (0-2 factors: no effect; 3-5 factors; -1; 6-8 factors: -2; and so on).
+
+ -1 
+
+ If ten or more Wang infantry factors are in China.
+
+ -1 
+
+ If China did not achieve at least three steps of Storm Over Asia Burma Road research or the Burma Road is closed.
+
+ -1 
+
+ Japanese or Communist control of each of Peking, Shanghai, Nanking, Canton and Chungking (-1 for each city).
+
+ +1 
+
+ For every ten ground and air factors in the Nationalist Chinese force pool, including unbuilt units (round up).
+
+ +1 
+
+ For every five British, American or Russian ground/air factors in Nationalist China, Communist China or Manchuria.
+
+ +1 
+
+ China achieved a second Storm Over Asia China Lobby result.
+
+ +1 
+
+ If Communist China does not control any Chinese regions.
+
+ Results 
+
+ -3 
+
+ The CTL of all Nationalist Chinese units is reduced by -1.
+
+ -2 
+
+ Nationalist China may not carry out offensive operations.
+
+ -1 
+
+ Nationalist Chinese units may not operate outside China.
+
+ 0 
+
+ No effect.
+
+ +1 
+
+ Nationalist Chinese units operating outside China are not subject to a -1 DM.
+
+ +2 
+
+ All restrictions on Nationalist-Communist cooperation are lifted.
+
+ +3 
+
+ Nationalist Chinese units may operate in any Asian front hex other than in Russia.
+
+ Explanation: Check at the end of each Chinese player turn and implement the result. Results are cumulative - each result includes all lesser results on its side of a "0" result.
+
+ 61.2 MODIFIERS: 
+
+ 61.21 UNBUILT UNITS: Unbuilt partisans do not affect Chinese resistance levels.
+
+ 61.22 NATIONALIST CHINESE FORCE POOL: When determining the size of the Nationalist Chinese force pool for Chinese resistance purposes:
+
+ A. Starting Chinese infantry units, replacements and army air factors count.
+
+ B. Chinese infantry units from Storm Over Asia Chinese army research ( Storm Over Asia transition rule 6.81) and Flying Tiger army air units ( 78.6 ) count, once added to the Chinese force pool.
+
+ C. Chinese partisans, Chinese units that have defected ( 61.32 ) and Communist Chinese units do not count.
+
+ 61.23 AIR FACTORS IN CHINA: 
+
+ A. British, American and Russian air factors in China must be uninverted in a fully supplied, operational air base to modify Chinese resistance.
+
+ B. The Flying Tigers do not count as American air factors.
+
+ 61.3 FORCE POOL EFFECTS: 
+
+ 61.31 NATIONALIST DEFECTIONS: 
+If the Chinese resistance level is less than zero at the end of an Allied player turn, one unbuilt Chinese replacement or infantry factor is considered to have defected and is removed from play for each negative Chinese resistance level, to a maximum loss of three factors per turn (Chinese resistance -1: 1 factor; Chinese resistance -2: 2 factors; Chinese resistance -3: 3 factors). China does not remove units if the Chinese resistance level is zero or higher or if it does not have unbuilt units.
+
+ A. UNITS REMOVED: 
+
+ If the Chinese resistance level is -1, China removes a replacement or a 1-2 infantry unit.
+
+ If the Chinese resistance level is -2. China removes any combination of replacements and infantry units that total two factors.
+
+ If the Chinese resistance level is -3, China removes any combination of replacements and infantry units that total three factors.
+
+ B. SOURCE OF REMOVED UNITS: 
+Only unbuilt units are removed. The number of factors removed is limited to the number of unbuilt Chinese units at the end of the turn.
+
+ C. LIMIT ON DEFECTIONS: 
+Nationalist Chinese defections are subject to the following limits:
+
+ No more than three factors may defect in a single turn.
+ Defections may not reduce Nationalist China's ground unit force level to less than 15 ground factors, plus any additional infantry units from Chinese army research, Chinese elite unit research and Chinese military counters.
+ 
+ D. WANG FORCE POOL INCREASES: 
+
+ For each Nationalist factor that defects, Japan adds one Wang infantry factor, unbuilt, to its force pool.
+
+ Japan may defer adding a 1-2 Wang infantry unit to its force pool in order to add a 2-2 Wang infantry unit in a subsequent turn.
+
+ Wang infantry units added to Japan's force pool from Nationalist defections do not count against the normal Wang force pool limits (one 1-2 and one 2-2 infantry unit for each of Peking, Nanking, Shanghai, Canton and Chungking controlled by Japan - A World at War rules 42.26E , 44.33 ; plus up to three additional Wang factors from Japanese Storm Over Asia Chinese Puppets research - Storm Over Asia transition rule 6.76), subject to the proviso that the Wang force pool from all sources is limited by the counter mix (six 1-2 and six 2-2 Wang infantry units, for a total of 18 Wang infantry factors).
+
+ If the Wang force pool has reached its maximum, additional Nationalist units that defect are simply removed from play.
+
+ Wang infantry units added to Japan's force pool from Nationalist defections do not count against the construction limit for Wang units.
+
+ 61.32 SUBSEQUENT TURNS: 
+
+ A. DEFECTORS NOT COUNTED WHEN CALCULATING THE CHINESE RESISTANCE LEVEL: 
+Nationalist units that have defected are not considered to be unbuilt when calculating the Chinese resistance level in subsequent turns.
+
+ B. CHINESE RESISTANCE INCREASES: 
+If the Chinese resistance level is positive at the end of a subsequent game turn, the 61.31 process is reversed - Wang units defect and China's force pool is increased. This may not result in China's force pool exceeding its original size.
+
+ 61.4 OTHER EFFECTS: 
+
+ 61.41 REFERENCE: 
+Details as to the specific application of other Chinese resistance results are found in rules 78 - 80 .

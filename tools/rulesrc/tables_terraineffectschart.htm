@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Terrain Effects Chart</title>
+
+<meta content="text/html; charset=windows-1252" http-equiv="Content-Type" />
+<link rel="stylesheet"  type="text/css"   href="../awawrules.css" />
+
+<style>
+
+/* Paragraph Definitions */
+
+p.fpTR8N, div.fpTR8N {
+    font-family:"Times New Roman";
+    font-size:8.0pt;
+    text-align:left;
+    margin-left:8.0pt;
+    margin-right:2.0pt;
+    margin-top:2.0pt;
+    margin-bottom:2.0pt;
+    }
+
+p.fpTR8B, div.fpTR8B {
+    font-family:"Times New Roman";
+    font-size:8.0pt;
+    font-weight: bold;
+    text-align:left;
+    margin-left:6.0pt;
+    margin-right:2.0pt;
+    margin-top:2.0pt;
+    margin-bottom:2.0pt;
+    }
+
+p.fpTR10B, div.fpTR10B {
+    font-family:"Times New Roman";
+    font-size:10.0pt;
+    font-weight: bold;
+    text-align:center;
+    margin-top:4.0pt;
+    margin-bottom:4.0pt;
+    }
+
+p.fpTR16B, div.fpTR16B {
+    font-family:"Times New Roman";
+    font-size:16.0pt;
+    font-weight: bold;
+    text-align:center;
+    margin-top:4.0pt;
+    margin-bottom:4.0pt;
+    }
+
+/* Table Cell Definitions */
+
+td.fpBbNlt {
+   vertical-align:"center";
+   border-left:solid windowtext   .75pt;
+   border-top:solid windowtext    .75pt;
+   border-bottom:solid windowtext 1.5pt;
+   padding:0in 0in 0in 0in;
+   }
+
+td.fpBlbNt {
+   vertical-align:"center";
+   border-left:solid windowtext   1.5pt;
+   border-top:solid windowtext    .75pt;
+   border-bottom:solid windowtext 1.5pt;
+   padding:0in 0in 0in 0in;
+   }
+
+td.fpBltr {
+   vertical-align:"center";
+   border-left:solid windowtext   1.5pt;
+   border-top:solid windowtext    1.5pt;
+   border-right:solid windowtext  1.5pt;
+   padding:0in 0in 0in 0in;
+   }
+
+td.fpBlNt {
+   vertical-align:"center";
+   border-left:solid windowtext   1.5pt;
+   border-top:solid windowtext    .75pt;
+   padding:0in 0in 0in 0in;
+   }
+
+td.fpBrbNlt {
+   vertical-align:"center";
+   border-left:solid windowtext   .75pt;
+   border-top:solid windowtext    .75pt;
+   border-right:solid windowtext  1.5pt;
+   border-bottom:solid windowtext 1.5pt;
+   padding:0in 0in 0in 0in;
+   }
+
+td.fpBlrbNt {
+   vertical-align:"center";
+   border-left:solid windowtext   1.5pt;
+   border-top:solid windowtext    .75pt;
+   border-right:solid windowtext  1.5pt;
+   border-bottom:solid windowtext 1.5pt;
+   padding:0in 0in 0in 0in;
+   }
+
+td.fpBrNlt {
+   vertical-align:"center";
+   border-left:solid windowtext   .75pt;
+   border-top:solid windowtext    .75pt;
+   border-right:solid windowtext  1.5pt;
+   padding:0in 0in 0in 0in;
+   }
+
+td.fpBtNl {
+   vertical-align:"center";
+   border-left:solid windowtext   .75pt;
+   border-top:solid windowtext    1.5pt;
+   padding:0in 0in 0in 0in;
+   }
+
+td.fpBtrNl {
+   vertical-align:"center";
+   border-left:solid windowtext   .75pt;
+   border-top:solid windowtext    1.5pt;
+   border-right:solid windowtext  1.5pt;
+   padding:0in 0in 0in 0in;
+   }
+
+td.fpNlt {
+   vertical-align:"center";
+   border-left:solid windowtext   .75pt;
+   border-top:solid windowtext    .75pt;
+   padding:0in 0in 0in 0in;
+   }
+
+</style>
+
+
+</head>
+
+<body>
+
+<table align="center" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="730" colspan="4" class="fpBltr"><p class="fpTR16B">Terrain Effects Chart - <a href="../4.htm#4p84">4.84</a></p></td>
+  </tr>
+
+  <tr>
+    <td width="100" class="fpBlNt"><p class="fpTR10B">Terrain</p></td>
+    <td width="90" class="fpNlt"><p class="fpTR10B">Image</p></td>
+    <td width="280" class="fpNlt"> <p class="fpTR10B">Effect on basing, movement,<br>supply and redeployment</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR10B">Effect on Combat</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Beach</p></td>
+    <td width="90" class="fpNlt"><center><img name="beach" SRC="../images/beach.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">None.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">Units defending against seaborne invasion receive a +1 DM (even if some of the attacking units are attacking from adjacent land hexes) unless at least half the invading ground factors are marines.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Capital</p></td>
+    <td width="90" class="fpNlt"><center><img name="capital" SRC="../images/capital non-objective.jpg" align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Capitals are either limited or unlimited supply sources; a capital may base up to five air factors.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">A hex containing a capital may not be selected for attrition occupation; infantry and replacement units defending in a capital are not subject to a -1 DM when attacked by exploiting armor or when subject to a 9 or higher winter effect.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Capital-port</p></td>
+   <td width="90" class="fpNlt"><center><img name="capital port" SRC="../images/capital port.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Capital-ports are either limited or unlimited supply sources; a capital-port may base up to five (or, in jungle hexes, three) air factors and 50 naval factors; units may be NRed to and from capital-ports.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">A hex containing a capital-port may not be selected for attrition occupation; infantry and replacement units defending in a capital-port are not subject to a <br>-1 DM when attacked by exploiting armor or when subject to a 9 or higher winter effect.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">City</p></td>
+   <td width="90" class="fpNlt"><center><img name="city" SRC="../images/city.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">A city may base up to five (or, in Pacific theater one-hex islands or jungle or jungle/mountain hexes, three) air factors; a hex containing two cities may base up to ten air factors.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">None.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Clear</p></td>
+   <td width="90" class="fpNlt"><center><img name="clear" SRC="../images/clear.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">None.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">None; defending units receive a basic +2 DM.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Crossing Arrow</p></td>
+   <td width="90" class="fpNlt"><center><img name="crossing arrow" SRC="../images/crossing arrow.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">ZoCs do not extend across crossing arrow hexsides; naval movement through a crossing arrow strait is prohibited unless both hexes are under friendly control. </p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">A hex may not be selected for attrition occupation across a crossing-arrow; units defending against attack from across a crossing-arrow receive a +1 DM (negated by an airborne drop onto the defending units or if some of the attacking units attack from a hex which is not across the crossing-arrow).</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+   <td width="100" class="fpBlNt"><p class="fpTR8B">Forest</p></td>
+   <td width="90" class="fpNlt"><center><img name="forest" SRC="../images/forest.jpg"  align="center" width="90" height=75></img></center></td>
+   <td width="280" class="fpNlt"><p class="fpTR8N">Ground units must expend an additional movement factor to enter forest hexes; armor units exploiting from breakthrough hexes containing forest have their movement factor reduced by one (Europe); exploitation from forest hexes is prohibited, and ZoCs do not extend into forest hexes (Pacific).</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">Forest hexes may not be selected for attrition occupation unless designated for attrition occupation by Russia during a Russian winter attrition; units defending in forest hexes receive a +1 DM.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Fortification</p></td>
+    <td width="90" class="fpNlt"><center><img name="fortification" SRC="../images/fortification.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">ZoCs do not extend across enemy fortified hexsides; ground units in fortifications are not eliminated by isolation (but the DM of the hex is reduced by one each turn).</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">Ground units may not attrition across a fortified enemy hexside; units defending behind a fortified hexside receive a +1 DM (unless also attacked across a non-fortified hexside).</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Fortress</p></td>
+    <td width="90" class="fpNlt"><center><img name="fortress" SRC="../images/fortress.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">ZoCs do not extend across enemy fortified hexsides; ground units in fortresses are not eliminated by isolation (but the DM of the hex is reduced by one each turn).</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">Ground units may not attrition across a fortified enemy hexside; units defending behind a fortress line receive a +2 DM (unless also attacked across a non-fortified hexside).</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Front Boundary</p></td>
+    <td width="90" class="fpNlt"><center><img name="front boundary" SRC="../images/front boundary.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">None.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">An alliance may only conduct attrition combat on a front if less than 15 BRPs of offensive actions are carried out on that front.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Himalayas</p></td>
+    <td width="90" class="fpNlt"><center><img name="himalayas" SRC="../images/himalayas.jpg" align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Ground movement, redeployment and the tracing of supply lines are prohibited across all-Himalayan hexsides; this prohibition does not apply to air operations.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">Ground combat is prohibited across all-Himalayan hexsides.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Industrial<br>Center</p></td>
+    <td width="90" class="fpNlt"><center><img name="industrial center" SRC="../images/industrial center.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Russian-controlled ICs are limited supply sources and delay the effects of isolation for Russian and Russian minor country units in their hex only.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">A hex containing an IC may not be selected for attrition occupation; infantry and replacement units defending in an IC are not subject to a -1 DM when attacked by exploiting armor or when subject to a 9 or higher winter effect.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">One-Hex<br>Islands</p></td>
+    <td width="90" class="fpNlt"><center><img name="one-hex island" SRC="../images/one-hex island.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">A one-hex island may base one NAS; sea supply lines may be traced to one-hex islands even if they do not contain a port or bridgehead; units may be NRed to and from one-hex islands.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">Units defending against seaborne invasion receive a +1 DM unless at least half the invading ground factors are marines.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Jungle</p></td>
+    <td width="90" class="fpNlt"><center><img name="jungle" SRC="../images/jungle.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Ground units must expend an additional movement factor to enter jungle hexes; exploitation from breakthrough hexes containing jungle is prohibited (EXCEPTION: Japanese armor units); ZoCs do not extend into jungle hexes.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">Jungle hexes may not be selected for attrition occupation (EXCEPTION: Japanese ground units and the Chindit may occupy jungle hexes as a result of attrition); units defending in jungle hexes receive a +1 DM (EXCEPTION: Units defending against attacks by Chindits do not receive +1 DM).</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Jungle/Mountain</p></td>
+    <td width="90" class="fpNlt"><center><img name="jungle-mountain" SRC="../images/jungle-mountain.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Ground units must expend an additional movement factor to enter jungle/mountain hexes; exploitation from breakthrough hexes containing jungle/mountain is prohibited; ZoCs do not extend into jungle/mountain hexes. Land supply may be traced into, but not out of, non-port jungle/mountain hexes in New Guinea.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">Jungle/mountain hexes may not be selected for attrition occupation; units defending in jungle/mountain hexes receive a +2 DM (EXCEPTION: Japanese units defending against attacks by Chindits receive only a +1 DM).</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Lake</p></td>
+    <td width="90" class="fpNlt"><center><img name="lake" SRC="../images/lake.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Ground movement, redeployment and the tracing of supply lines is prohibited across all-water lake hexsides (EXCEPTION: Supply lines may be traced over frozen lake hexes); ZoCs do not extend across all-water lake hexsides.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">Ground combat is prohibited across all-water lake hexsides.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Mountain</p></td>
+    <td width="90" class="fpNlt"><center><img name="mountain" SRC="../images/mountain.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Ground units must expend an additional movement factor to enter mountain hexes; armor units exploiting from breakthrough hexes containing mountain have their movement factor reduced by one (Europe); exploitation from mountain hexes is prohibited, and ZoCs do not extend into mountain hexes (Pacific).</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">Mountain hexes may not be selected for attrition occupation unless designated for attrition occupation by Russia during a Russian winter attrition; units defending in mountain hexes receive a +1 DM.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">National<br>Boundary</p></td>
+    <td width="90" class="fpNlt"><center><img name="national boundary" SRC="../images/national boundary.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Movement into a neutral country requires a declaration of war. </p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">Attacks into a neutral country require a declaration of war.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Objective</p></td>
+    <td width="90" class="fpNlt"><center><img name="objective" SRC="../images/objective.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Objectives may be limited or unlimited supply sources; no more than two ground units and five air factors may be SRed to and from each objective.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">A hex containing an objective may not be selected for attrition occupation; infantry and replacement units defending in an objective are not subject to a -1 DM when attacked by exploiting armor or when subject to a 9 or higher winter effect.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Ocean</p></td>
+    <td width="90" class="fpNlt"><center><img name="ocean" SRC="../images/ocean.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Ground units may only cross all-water hexsides if carried by destroyers or transports. </p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">Air and naval combat is permitted; ground combat is prohibited.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Oil Center</p></td>
+    <td width="90" class="fpNlt"><center><img name="oil center" SRC="../images/oil center.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">None; an undamaged synthetic oil plant is an unlimited supply source for the European Axis alliance faction.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">None.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Outback</p></td>
+    <td width="90" class="fpNlt"><center><img name="outback" SRC="../images/outback.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Ground movement, redeployment and the tracing of supply lines is prohibited across all-outback hexsides; this prohibition does not apply to air operations.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">Ground combat is prohibited across all-outback hexsides.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Partial Land-<br>Sea Hexes</p></td>
+    <td width="90" class="fpNlt"><center><img name="partial land-sea hex" SRC="../images/partial land-sea hex.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Partial land-sea hexes are considered both land and sea hexes for all purposes.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">None.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Port</p></td>
+    <td width="90" class="fpNlt"><center><img name="port" SRC="../images/port.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Ports may base up to five (or, in Pacific theater one-hex islands or jungle or jungle/mountain hexes, three) air factors and 50 naval factors; units may be NRed to and from ports.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">None; commandos may conduct seaborne invasions against an undefended hex containing a port.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Qattara<br>Depression</p></td>
+    <td width="90" class="fpNlt"><center><img name="qattara depression" SRC="../images/qattara depression.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Ground movement, redeployment and the tracing of supply lines is prohibited across all-Qattara hexsides; this prohibition does not apply to air operations.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">Ground combat is prohibited across all-Qattara hexsides.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">River</p></td>
+    <td width="90" class="fpNlt"><center><img name="river" SRC="../images/river.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">ZoCs do not extend across river hexsides (Pacific). </p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">A hex may not be selected for attrition occupation across a river hexside; units defending against attack from across a river receive a +1 DM (this is negated by an airborne drop onto the defending units or if some of the attacking units attack from a hex which is not across the river).</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Swamp</p></td>
+    <td width="90" class="fpNlt"><center><img name="swamp" SRC="../images/swamp.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Ground units must expend an additional movement factor to enter swamp hexes; armor units exploiting from breakthrough hexes containing swamp have their movement factor reduced by one (Europe); exploitation from swamp hexes is prohibited, and ZoCs do not extend into swamp hexes (Pacific).</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">Swamp hexes may not be selected for attrition occupation; units defending in swamp hexes receive a +1 DM; frozen swamp hexes are treated as clear hexes for all purposes.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="100" class="fpBlNt"><p class="fpTR8B">Switzerland</p></td>
+    <td width="90" class="fpNlt"><center><img name="switzerland" SRC="../images/switzerland.jpg"  align="center" width="90" height=75></img></center></td>
+    <td width="280" class="fpNlt"><p class="fpTR8N">Swiss hexes are impassible to ground and air units.</p></td>
+    <td width="260" class="fpBrNlt"><p class="fpTR8N">None.</p></td>
+  </tr>
+
+  <tr style="height:.8in;">
+    <td width="730" colspan="4" class="fpBlrbNt"><p class="fpTR8N">The defensive strength of a ground unit equals its printed combat strength multiplied by its net Defense Multiplier (DM). Defending ground units receive a basic +2 DM (have their combat strength doubled), which is then subject to additional positive (<a href="../15.htm#15p32">15.32</a>) and negative (<a href="../15.htm#15p33">15.33</a>) DMs. Units never defend at less than face value. </p></td>
+  </tr>
+
+</table>
+
+<p style="margin-top: 1 in;">&nbsp;</p>
+
+</body>
+
+</html>

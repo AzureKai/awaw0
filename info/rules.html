@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>AWAW — Rules</title>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/common/client.css">
+<style>
+body { max-width: 40em; margin: 2em auto; padding: 0 1em; line-height: 1.6; }
+</style>
+</head>
+<body>
+<h1>A World At War — 规则</h1>
+
+<p>
+本模组遵循 GMT《A World At War》官方规则。
+完整在线规则（含所有勘误，截至 2026-06-30）：
+</p>
+<ul>
+<li><a href="https://www.aworldatwar.org/rules/index.html" target="_blank">Official Online Rules</a>
+<li><a href="https://www.aworldatwar.org/rules/source/8.htm" target="_blank">8 — Sequence of Play</a>
+<li><a href="https://www.aworldatwar.org/rules/source/playerturnsop.htm" target="_blank">玩家回合次序表</a>
+<li><a href="https://www.aworldatwar.org/rules/source/tables/combatresultstable.htm" target="_blank">战斗结果表（CRT）</a>
+<li><a href="https://www.aworldatwar.org/rules/source/tables/terraineffectschart.htm" target="_blank">地形效果表</a>
+</ul>
+
+<h2>本模组实现进度</h2>
+<table border="1" cellspacing="0" cellpadding="4">
+<tr><th>里程碑</th><th>内容</th><th>状态</th></tr>
+<tr><td>M0</td><td>阵营模型 / 部署 / 移动 / 简化战斗 / 回合循环</td><td>完成</td></tr>
+<tr><td>M1a</td><td>格边数据接入（不可通行 / 河流 / 海峡）· 陆格限制 ·
+	德国空军算子（可变战力拆分/合并/转场）· BRP 费用占位</td><td>完成</td></tr>
+<tr><td>M1b</td><td>初始配置阶段（整局仅一次：各方首回合从池部署本国格——
+		含德国本土（hex.csv ge→de 归一）与所属殖民地（意=利比亚；
+		法=北非/黎凡特；英=埃及/巴勒斯坦），
+	地面入陆/海岸格、空军入城市/港口设施格（容量 15 点/设施，超置红框、
+	「完成初始配置」把关，单算子可反复部署/撤回）· 海岸格语义（既视为陆亦视为海，地面与空军可站）·
+	可建造上限模型（制造消耗上限 = 剧本总值 − 在场 − 池中 − 孤立区，
+	地图每消灭 1 战力上限 +1；正常消灭即时回上限，断供消灭先入孤立算子区、
+	过该侧下一回合释放）· 三小区可建造兵力池（60/30/10 横排：
+	可建造算子池 / 待部署·待重建池 / 孤立算子区）· 目标态重入容错 ·
+	多国籍空军人型（由 images/AIR 底图扫描生成，含中立阵营分区；
+	xx 备用底图与 AAS/空军基地暂缓；hex.csv ge→de 已由源表人工统一）
+	· 备用算子池（海军）：images/NAVAL 279 枚清单生成，整行置于三小区下方，
+	堆叠同待部署池（列=国籍+人型，点击展开），仅展示待 M3 接入</td><td>完成</td></tr>
+<tr><td>M2</td><td>移动力与地形消耗 / 河流强渡惩罚 / ZOC / 官方 CRT / 撤退与推进 /
+	补给判定（断供消灭归区）/ 损步承受交互 / 天气 / 外交 / 研究解锁 /
+	「生产」扩大剧本总值（与「制造」区分）/ 空军基地算子与容量接入（18.14）/
+	官方 24 章费用表</td><td>计划</td></tr>
+<tr><td>M3</td><td>海军算子（复用可变战力机制；备用算子池已按 images/NAVAL 预生成展示——
+	固定战力面直接以底图，可变战力面参照空军，M3 接战力数字与游戏）/ 空中任务（制空、支援、轰炸）/ 战略战 / 情报</td><td>计划</td></tr>
+</table>
+
+<p>
+注意：当前为占位经济 —— 各方开局 BRP 与制造/重建费用（空军 1 BRP/战力，
+地面 ≈ 战力×步数÷2，断供双倍）并非官方 24 章费用表；「制造」已按可建造上限
+模型实现，但「生产」（扩大剧本总值）未接入。空军转场每回合 1 格，未实现航程
+多格机动。设施格容量已按官方 18.11/18.12 实现：每个城市/港口提供 5 战力（15 点）驻留容量，
+同格设施叠加（城+港=30 点）；AAF 类 3 点/战力、NAS 1 点/战力；转场与部署均须满足
+所在格容量。空军基地为可放置算子（18.14），接入待 M2；搜索/攻击/掩护 AAS
+三型暂缓，不入可建造池（随 M3 空中任务一并制作）。
+地面堆叠 2 单位为规则 12.11 基础限（特化单位/桥头堡豁免待接入）。
+他国空军人型（含中立阵营）已由 images/AIR 底图扫描生成并入可建造算子池
+（信息行：剧本战力总值 0、速度/费用占位，待 M2 剧本表接入后可部署；
+xx 国籍底图为未单独制作 AAS/运输机国家的替换用，暂缓制作）。
+CRT 与防御倍率为 M0 占位实现。正式对局请以官方规则为准。
+</p>
+</body>
+</html>

@@ -1,0 +1,59 @@
+Rule 12. STACKING
+
+ 12. STACKING 
+ 12.1 STACKING LIMITS 
+
+ 12.2 WHEN STACKING LIMITS APPLY 
+
+ 12.3 POLITICAL RESTRICTIONS 
+
+ 12.4 AIR AND NAVAL STACKING LIMITS 
+
+ 12.1 STACKING LIMITS: 
+
+ 12.11 BASIC STACKING LIMITS: Stacking limits refer to the number of non-specialized ground units permitted in a hex, regardless of their combat strength. The basic ground unit stacking limits, which may be exceeded only as set out below, are:
+
+ A. Two ground units per hex (EXCEPTION: 12.11B ).
+
+ B. One ground unit per Pacific one-hex island, unless the island contains a port or port counter. Two ground units per Pacific one-hex islands with ports.
+
+ 12.12 
+Up to three specialized units ( 10.4 ) and up to three flak factors ( 10.9 ) may stack in a hex, regardless of the presence of any other units or counters. The ability of specialized units to overstack applies whether or not the specialized unit in question is using any of its special abilities. Stacking limits do not restrict the number of airborne units or marines that may attack a hex.
+
+ 12.13 Up to five ground units, plus up to three specialized units ( 12.12 ), may stack on a bridgehead counter (EXCEPTION: Bridgehead counters do not increase the stacking capacity of Pacific one-hex islands).
+
+ 12.14 
+Armor units may overstack on a breakthrough hex ( 16.23 ). The attacker must remedy the overstacking by the end of its combat phase. If it is unable to do so, excess units of its choice are eliminated.
+
+ 12.15 
+Ground units involved in a failed overrun ( 13.531 ) may become temporarily overstacked in the hex from which they were attempting the overrun. The attacker must remedy the overstacking before the end of its movement phase or exploitation movement, as the case may be. If the attacker is unable to do so, excess units of its choice which were not attempting the overrun are eliminated. Similarly, ground units involved in an aborted or failed sea transport or seaborne invasion may become temporarily overstacked in their port of embarkation ( 22.63D ). The attacker must remedy the overstacking before the end of its movement or redeployment phase, whichever occurs first. If the attacker is unable to do so, excess units of its choice are eliminated.
+
+ 12.16 Each shock army result allows one Russian 3-3 infantry unit to end the movement phase overstacked adjacent to an enemy ground unit, up to a limit of three shock armies (nine factors) per ground attack. Shock armies are eliminated after regular ground combat is resolved, before advancing after combat ( 42.24I ).
+
+ 12.17 
+A defender may temporarily overstack if forced to do so when retreating during an enemy attrition ( 14.74 ). The defender must remedy the overstacking before the end of its next movement phase. If the defender is unable to do so, excess units of its choice are eliminated.
+
+ 12.18 Any number of ground units may stack in a mapboard box ( 5.12A ).
+
+ 12.19 
+Up to five Western Allied ground units may stack in Pearl Harbor, plus up to three specialized units ( 12.12 ). If Pearl Harbor is attacked by a Japanese seaborne invasion or airdrop, only two of the non-specialized units count towards its defense. If those two units are eliminated and a Japanese ground unit occupies Pearl Harbor, all excess ground units in Pearl Harbor are eliminated.
+
+ 12.2 APPLICATION OF STACKING LIMITS: 
+
+ 12.21 Stacking limits may not be voluntarily exceeded other than as specifically permitted by the rules.
+
+ 12.22 Stacking limits ( 12.1 ) apply throughout the turn, except as follows:
+
+ A. MOVEMENT: Stacking limits do not apply to ground units while moving during regular or exploitation movement. This permits ground units to move through hexes without regard to stacking limits, but ground units may not end their regular or exploitation movement in violation of stacking limits.
+
+ B. REDEPLOYMENT: Stacking limits do not apply during redeployment, but the moving player must remedy any overstacking at the end of the redeployment phase by voluntarily eliminating excess units ( 28.91 ).
+
+ 12.23 Stacking limits do not apply to ground units while they are at sea. A ground unit may not end its movement phase, combat phase or turn at sea.
+
+ 12.3 POLITICAL RESTRICTIONS: 
+
+ 12.31 There are some restrictions on units of allied nations stacking together in the same hex ( 53 ). Stacking which is not expressly prohibited is allowed.
+
+ 12.4 AIR AND NAVAL STACKING LIMITS: 
+
+ 12.41 Stacking of air and naval units is unlimited while in the air or at sea. There are limits to the number of air and naval factors which may base at air bases ( 18.1 ) and ports ( 21.1 ).

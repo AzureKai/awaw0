@@ -1,0 +1,270 @@
+Rule 3. DEFINITIONS
+
+ 3. DEFINITIONS 
+ 3.1 DEFINITIONS AND ACRONYMS 
+
+ A 
+ B 
+ C 
+ D 
+ E 
+ F 
+ G 
+H 
+ I 
+ J 
+K 
+ L 
+ M 
+ N 
+ O 
+ P 
+Q 
+ R 
+ S 
+ T 
+ U 
+V 
+ W 
+X 
+ Y 
+ Z 
+
+ 3.1 DEFINITIONS AND ACRONYMS: 
+
+ 3.11 In A World at War , some terms have exact meanings as defined in the rules. In addition, conventions have developed concerning the use of acronyms, both in conversation and in the rules themselves. The following list sets out the definitions and acronyms used in these rules:
+
+ A 
+
+ "A": The attacker loses a number of factors equal to the modified value of the defender's units, taking into account the defender's DM. An offensive operation ground combat result. See 15.61 . 
+
+ "a": The attacker loses a number of factors equal to half the modified value of the defender's units, taking into account the defender's DM. An offensive operation ground combat result. See 15.61 .
+
+ "AAF": Army air factor(s). See 17.2 .
+
+ "AAS": Army air squadron. AAF which engage in air combat with enemy NAS, participate in naval combat, fly air cover or attack enemy naval units at sea operate as squadrons. See 23.13 .
+
+ "adjacent": Units are not adjacent when they are separated by all-water (non-river) hexsides, including those containing crossing arrows, or when one unit is in a neutral country. 
+
+ "air base": Any city, port or airbase counter capable of acting as a base of operations for air units. See 18.1 .
+
+ "air factor": An increment of air costing three BRPs. Air transports, strategic bombers and interceptors always operate as factors. AAF and jets break down into squadrons when engaging naval units or NAS, and recombine into factors after the engagement is concluded.
+
+ "air squadron": An increment of air costing one BRP. Naval air units always operate as squadrons. AAF break down into squadrons when engaging naval units or NAS, and recombine into factors as set out in 23.141 .
+
+ "airbase", "airbase counter" : Airbase counters permit the basing of air units in hexes which otherwise would be unable to act as a base of operations for those units. Airbases also enhance the air defense of the hex they occupy. Each major power is provided with a specific number of airbase counters. See 18.14 .
+
+ "alliance faction": Major powers and their minor countries with close political ties to one another. There are four alliance factions in the game: the European Axis, Japan, the Western Allies and Russia.
+
+ "Allies", "Allied": The Allies consist of Britain, France, Poland and whichever major powers and minor countries join them in war against any of the three Axis major powers. Russia is not considered Allied until it and at least one Western Allied power are jointly at war with at least one of the three Axis major powers. China is not considered Allied until the start of the first Allied player turn following the outbreak of war between Japan and the U.S.
+
+ "allies", "allied": Countries which are fighting a common foe. Only when this term is capitalized does it refer exclusively to Britain and its allies.
+
+ "Asian theater", "in Asia": A general term referring to the entire Pacific theater mapboard.
+
+ "associated minor countries": A minor country political alignment short of full alliance. A European minor country which survives the first turn of an Axis attack associates with Britain; a European minor country which survives the first turn of an Allied attacks associates with Germany. Association may also be triggered by a diplomatic result. In the Pacific, certain minor countries associate with major powers when specified events occur. See 84 .
+
+ "ASW": Anti-submarine warfare. This term is used to refer both to SW units which operate against enemy submarines and naval units assigned to anti-submarine duties. See 20 , 24 , and 25 .
+
+ "Axis": In Global War and European scenarios, "Axis" refers to Germany, Italy and whichever countries join them in their war with the Allies. Italy is considered part of the Axis while neutral. Depending on the context, Japan may be referred to as part of the Axis once it is at war with a major power other than China. (See "European Axis").
+
+ B 
+
+ "Balkans", "Balkan": The Balkans consist of Bulgaria, Hungary, Rumania (including Bessarabia) and Yugoslavia.
+
+ "base": Depending on the context, this may refer to an air base or a naval base. The latter includes ports and mapboard boxes.
+
+ "BB", "BBs": Battleship(s). A BB is represented by a 3-, 4- or 5-factor unit. See 20.25 .
+
+ "BC", "BCs": Battlecruiser(s). A BC is represented by a 2- or 3-factor unit. See 20.25 .
+
+ "box", "mapboard box": Designated areas on the mapboards which represent regions not covered by hexes. See 5 . 
+
+ "BRP", "BRPs": Basic Resource Point(s). BRPs are the fundamental currency of the game, and are used to measure the economic strength of each country. See
+ 35 .
+
+ C 
+
+ "CA": Cruisers. Cruisers are unnamed naval units that are always represented in even-numbered increments. "CA", without any number, refers to a single, two-factor cruiser unit. Where a number appears after "CA" ("CA4", "CA6", etc.), the number indicates the number of cruiser factors. See 20.24 . 
+
+ "CAP": Combat Air Patrol. Carrier-based naval air units may fly CAP over naval combat groups during carrier battles to protect friendly units from enemy air attack. See 23.3 .
+
+ "capital": A city designated by a star instead of a dot. See 4.612 .
+
+ "China": For game purposes, "China" does not include Manchuria, Hong Kong, Taiwan or Hainan . References in the rules to "China" refer to Nationalist China unless the context indicates otherwise.
+
+ "city", "cities": Cities are designated by black or red dots and may base air units. Capitals, ports and capital-ports are also cities. See 4.61 .
+
+ "colonies": Minor countries which are controlled by a major power at the start of the game. Colonies do not have independent military forces. 
+
+ "combat phase": The portion of a player turn in which combat is resolved. See 14 - 16 .
+
+ "CTL": Combat training level. All ground, air and naval units have a CTL. Combat training levels modify attrition combat, determine the number of combat rounds in which units may engage and affect exploitation abilities. See 15.8 .
+
+ "counters": All half-inch square playing pieces used on the mapboard, except those with a purely information function (such as national flags to show hex control). Some, but not all, counters are also "units" (see below). 
+
+ "CRT": Combat Results Table. The CRT is used to resolve ground combat during offensive operations. See 15.6 . 
+
+ "CVE", "CVEs": Escort carrier(s). CVEs are represented by unit counters of various denominations, and are restricted in the types of operations they may conduct. See 20.4 . 
+
+ "CVL", "CVLs": Light carrier(s). A CVL is represented by a 2-factor carrier unit. See 20.3 . 
+
+ "CV", "CVs": Fleet carrier(s). A CV is represented by a 3-factor carrier unit. See 20.3 . 
+
+ "CVB", "CVBs": Super carrier(s). A CVB is represented by a 4-factor carrier unit. See 20.3 . 
+
+ D 
+
+ "D": Defender eliminated. An offensive operation ground combat result. See 15.61 . 
+
+ "d": Half of the defender's forces are eliminated. An offensive operation ground combat result. See 15.61 . 
+
+ "DD": Destroyers. "DD", without any number, refers to a single destroyer factor. Where a number appears after "DD" ("DD2", "DD3", etc.), the number indicates the number of destroyer factors. See 20.23 . 
+
+ "declarations of war": Generally a neutral country may not be attacked without a declaration of war. Declarations of war against minor countries cost 10 BRPs. Declarations of war against major powers normally cost 35 BRPs. See rule 50 . 
+
+ "DP", "DPs": Diplomatic Point(s). DPs are used to represent the diplomatic influence of the various major powers. See 49 .
+
+ "DM", "DMs": Defense Multiplier(s). The defensive strength of a ground unit being attacked during offensive operations is calculated by multiplying its combat factor by the net DM. DMs can be both positive and negative, and are always cumulative. See 15.3 . 
+
+ "DRM", "DRMs": Die (Dice) Roll Modifier(s). This term refers to the modifications to a die or dice roll. The result of the roll is determined by the result after all DRMs are taken into account. 
+
+ "Dutch East Indies": The Dutch East Indies consists of the following areas: Sumatra, the Dutch part of Borneo, Java, Bali, Sumbawa, Flores, Timor, Tanimbar, Aroe, Western (Netherlands) New Guinea, Buru, Ceram, Biak, Halmahera and the Celebes. (Palawan is part of the Philippines.)
+
+ E 
+
+ "eastern Europe": Eastern Poland, the Baltic States, Bessarabia (Rumania east of the eastern front boundary) and the Finnish border hexes. See 63.11 . 
+
+ "economic interest": A major power is considered to have an economic interest in a country if it is obtaining BRPs from that country.
+
+ "European Axis": All European Axis major powers and minor countries.
+
+ "European theater", "in Europe": A general term referring to the entire European theater mapboard, including portions of Africa, Asia, and the Atlantic Ocean.
+
+ "Ex", "Ex-1", "Ex-2": Exchange results - both the attacker and the defender suffer losses. These are offensive operation ground combat results. See 15.61 . 
+
+ F 
+
+ "Far East": The Pacific Theater. 
+
+ "fast carrier(s)": Light-carriers (CVLs), fleet-carriers (CVs) and super-carriers (CVBs). Each fast carrier is represented by an individual counter bearing the carrier's name. Escort carriers (CVEs) are not considered fast carriers. See 20.3 . 
+
+ "force pool": The units, both built and unbuilt, that are available to each major power. A major power may not construct more units of a given type than are contained in its force pool. 
+
+ "fronts": The European mapboard is divided into three fronts - the western, eastern and Mediterranean. The Pacific mapboard is divided into three fronts - the Pacific, Asian and Southeast Asian.
+
+ "fully operational fast carrier": An undamaged fast carrier which is carrying its full complement of NAS.
+
+ G 
+
+ "game turns": Each year consists of four game turns. These are identified by the seasons: spring, summer, fall and winter. 
+
+ I 
+
+ "IC", "ICs": Industrial Center(s). ICs represent areas of Russian industrial production. The BRPs derived from ICs make up a considerable portion of the Russian BRP total. ICs are not destroyed when captured and may be voluntarily eliminated only to avoid bombing losses. See 37 . 
+
+ "interceptors": Interceptor factors represent fighters dedicated to defending against or escorting heavy bombers, and may be used in offensive and defensive SW operations. See 17.8 and 26 . 
+
+ J 
+
+ "Japan": Japan consists of Kyushu, Shikoku, Honshu and Hokkaido for unit construction, kamikaze and resistance purposes. Karafuto, the Kuriles and Okinawa are not considered to be part of Japan.
+
+ L 
+
+ "limited offensive(s)": Offensive operations for which less than 15 BRPs are spent on a front and attrition combat is therefore also permitted. See 9.6 .
+
+ M 
+
+ "major powers": The countries which have independent BRP levels and force pools. In Global War there are eight major powers: Germany, Italy, Japan, Britain, China, France, Russia and the U.S. In European scenarios there are six major powers: Germany, Italy, Britain, France, Russia and the U.S. In Pacific scenarios there are five major powers: Japan, Britain, China, Russia and the U.S.
+
+ "Mediterranean operational area": The Mediterranean operational area consists of Africa (Morocco, Algeria, Tunisia, Libya and Egypt) and the Middle East (Arabia, Iraq, Kuwait, Lebanon-Syria, Palestine, TransJordan and Persia).
+
+ "minor allies": Certain minor countries may become allied with a major power as a result of specific events. See 85 .
+
+ "minor countries": All countries, including colonies, other than the eight major powers. See 82 . 
+
+ "movement phase": The portion of a player turn in which units are moved. See 13 .
+
+ N 
+
+ "NAS": Naval air squadron.
+
+ "naval units": Naval units include fleets, carriers and submarines, unless otherwise specified. Submarines, ASW and transports are also SW units.
+
+ "neutral": A major power is considered to be neutral if it is not at war with an opposing alliance faction.
+
+ "NR", "NRs", "NRed": Naval Redeployment(s), Navally Redeploy(ed). NRs take place during the redeployment phase, and allow the movement of naval units. See 28.5 . 
+
+ O 
+
+ "objectives": Cities whose names and icons are printed in red and one-hex islands whose names are printed in red. Some, but not all, objectives are also key economic areas. There are fourteen objectives on each front on each mapboard. See 4.613 .
+
+ "operational air base": A city or airbase counter which is controlled, fully supplied and not subject to air oil effects. A controlled, fully supplied air base containing an air transport flying BRPs over the Hump to China, air units conducting or opposing strategic bombing or flying bomb attacks, or that is used to determine the range of interceptors opposing strategic bombing, is deemed to be operational, provided the oil requirements of the air units are met ( 33.71D ).
+
+ "operational port": A port which is controlled, fully supplied and not subject to naval oil effects, including a port counter or mapboard box. A controlled, fully supplied port containing fast 4- and 5-factor battleships, CVs or CVBs that are being used without offsetting the naval oil effect is deemed to be operational, provided the oil requirements of the naval units are met ( 33.72D ).
+
+ P 
+
+ "Pacific theater", "in the Pacific": A general term referring to the entire Pacific theater mapboard.
+
+ "PB", "PBs": Pocket battleship(s). A PB is represented by a 2-factor unit. See 20.25 .
+
+ "Philippines": The Philippines consist of Cebu, Leyte, Luzon, Mindanao, Mindoro, Negros, Palawan, Panay and Samar.
+
+ "player turns": Each game turn is divided into an Axis and an Allied player turn. The Axis player turn is always first. See 8 .
+
+ "port": A city designated by a non-solid circle instead of a dot. In all cases, the terms "port" and "ports" includes port counters. See 4.614 .
+
+ R 
+
+ "RGT": Russo-German tensions. RGT are used to measure tensions between Russia and Germany prior to the outbreak of war between the two. See 49.8 .
+
+ "RP", "RPs": Research Points. RPs are used to represent the research capabilities of the various major powers. See 41 .
+
+ S 
+
+ "senior alliance partner": For the European Axis: Germany. For the Western Allies: the U.S. (if at war in that theater), Britain and France, in that order.
+
+ "Siberia": That part of Russia which appears on the Pacific theater mapboard. Siberia does not include Mongolia or Tannu Tuva, although Russia controls both areas. 
+
+ "strategic bombers": Strategic bomber factors represent heavy bombers, and are used in offensive SW operations against enemy countries. See 17.7 and 26 . 
+
+ "SR", "SRs", "SRed": Strategic Redeployment(s), Strategically Redeploy(ed). SRs take place at the end of the redeployment phase, and allow the movement of a limited number of units behind friendly lines. See 28.6 . 
+
+ "submarines": All references to submarines apply to both conventional submarines and advanced submarines except where otherwise noted. 
+
+ "supplied": a unit is considered "supplied" if it has drawn supply from an unlimited supply source. See 30.51 . 
+
+ "SW": Strategic Warfare. SW involves the use of submarines, strategic bombers, ASW and interceptors. SW is resolved during the combat phase of each game turn. Successful SW eliminates enemy transports and BRPs. See 24 - 26 .
+
+ "SW units": Submarines, ASW, transports, strategic bombers and interceptors. 
+
+ T 
+
+ "TF", "TFs": Task force(s). A grouping of between 10 and 25 undamaged naval factors belonging to the same alliance faction, no more than half of which may be fast carriers. Task forces are hidden by task force markers. See 20.16 . 
+
+ "TR", "TRs", "TRed": Tactical Redeployment(s), Tactically Redeploy(ed). TRs take place at the start of the redeployment phase, and allow the limited movement of ground and air units behind friendly lines. See 28.4 .
+
+ "transports": Transports represent merchant shipping. See 20.6 and 25 . 
+
+ U 
+
+ "unit": A ground (infantry, replacement, armor, airborne, Chindit, marine, commando, flak or partisan), air (army air, naval air, kamikaze, jet or air transport), naval (destroyer, cruiser, capital ship, fast carrier or escort carrier) or SW (transport, submarine, ASW, strategic bomber or interceptor) counter is a unit. Other counters are not units.
+
+ "unit construction phase": The portion of a player turn in which units are constructed. See 27 . 
+
+ "USAT": U.S. - Axis tensions. USAT are used to measure tensions between the United States and Germany prior to the outbreak of war between the two. See 49.8 .
+
+ "USJT": U.S. - Japanese tensions. USJT are used to measure tensions between the United States and Japan prior to the outbreak of war between the two. See 49.8 .
+
+ W 
+
+ "Western Allies", "Western Allied": All Allied major powers and minor countries, other than Russia and Russia's associated and allied minor countries. Nationalist China joins the Western Allies at the start of the Allied player turn following the outbreak of war between Japan and the U.S. 
+
+ Y 
+
+ "YSS": Year Start Sequence. The YSS takes place at the start of each year, before the first game turn of the year. During the YSS, the BRP levels of all major powers are determined, and diplomatic and research decisions for the upcoming year are made. See 35 . 
+
+ Z 
+
+ "ZoC", "ZoCs": Zone(s) of Control. A fully supplied armor unit may exert a ZoC into adjacent hexes. ZoCs influence enemy movement, unit construction and supply. See 10.34 .

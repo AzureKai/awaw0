@@ -1,0 +1,141 @@
+Rule 60. RUSSIAN SURRENDER
+
+ 60. RUSSIAN SURRENDER 
+ 60.1 RUSSIAN RESISTANCE LEVEL 
+
+ 60.2 BRP EFFECTS 
+
+ 60.3 FORCE POOL EFFECTS 
+
+ 60.4 VLASOVS 
+
+ 60.1 RUSSIAN RESISTANCE LEVEL: 
+
+ 60.11 RUSSIAN RESISTANCE TABLE: The Russian resistance level is determined at the end of each Allied player turn. If the Russian resistance level is zero or less, Russia incurs BRP ( 60.2 ) and force level ( 60.3 ) effects. The Russian resistance level has no effect on play unless it is zero or less.
+
+ Russian Resistance Table - 60.11 
+
+ +/-# 
+
+ Russian DP level as calculated at the end of the current Allied player turn. The Russian DP level may be negative.
+
+ -# 
+
+ For each atomic attack against Russia (-3 for the first attack; an additional -2 for the second attack; an additional -1 for each subsequent attack).
+
+ -1 
+
+ For each Russian city containing a firestorm marker.
+
+ -1 
+
+ For each oil effect currently applicable to Russia.
+
+ -1 
+
+ If Axis forces control at least one hex in Britain (Scapa Flow is included, Ulster is not).
+
+ -1 
+
+ For every ten unbuilt Russian ground/army air factors.
+
+ -1 
+
+ For each IC controlled by Russia below 7
+
+ (6 ICs: -1; 5 ICs: -2; 4 ICs: -3; and so on).
+
+ +1 
+
+ For each IC controlled by Russia above 7
+
+ (8 ICs: +1; 9 ICs: +2; 10 ICs: +3; and so on). 
+
+ +1 
+
+ For each Western Allied major power at war with Germany.
+
+ +1 
+
+ If the Western Allies control at least two hexes in European France.
+
+ Explanation: Check at the end of each Allied player turn. If the net result is zero or less, Russia incurs adverse BRP effects; if the net result is negative, Russia also incurs adverse unit effects.
+
+ A cursory examination of the Russian Resistance Table surrender rules will confirm that Russia's resistance level will not be zero or less until it has suffered substantial territorial, economic and military losses. This means players only have to calculate the Russian resistance level if Russia is in trouble.
+
+ 60.12 RUSSIA CONTINUES FIGHTING: If the Russian resistance level is zero or less, Russia is considered to be in a state of surrender for victory condition purposes ( 62.91 ), but no matter how low the Russian resistance level drops, Russia never surrenders as such and continues to fight, although its ability to do so may be fatally impaired by BRP and units losses. 
+
+ 60.2 BRP EFFECTS: 
+
+ 60.21 RUSSIAN OPTIONS: 
+If the Russian resistance level is zero or less at the end of an Allied player turn, Russia incurs one of the following two BRP effects, at the Russian player's option:
+
+ A. IC VALUE INCREASES LIMITED: 
+Russia ICs increase in value by 5 BRPs, rather than 10 BRPs in the following turn ( 37.13F ); or
+
+ B. IC SURRENDERED: 
+Russia surrenders an isolated IC to Germany. Russia immediately removes any Russian units in the isolated IC and returns them to the Russian force pool as unbuilt units. The IC itself remains under Russian control until the Axis gain control of the hex containing the IC. ICs which are fully supplied from the eastern edge of the mapboard may not be surrendered.
+
+ C. NO BRP EFFECT IF RUSSIA NOT FULLY MOBILIZED: 
+Until Russia has mobilized its five civilian factories, neither of the above effects apply.
+
+ 60.22 SUBSEQUENT TURNS: 
+The BRP effects described above are implemented for every turn the Russian resistance level is zero or less.
+
+ 60.3 FORCE POOL EFFECTS: 
+
+ 60.31 20 BRPs OF UNITS REMOVED FROM PLAY: 
+ If the Russian resistance level less than zero at the end of an Allied player turn, Russia removes 20 BRPs of units from its force pool for each negative Russian resistance level (Russian resistance -1: 20 BRPs of units; Russian resistance -2: 40 BRPs of units; Russian resistance -3: 60 BRPs of units; and so on), as follows. Russia does not remove units if the Russian resistance level is zero or higher. Removed ground units may later be restored to the Russian force pool by production, but otherwise remain out of play and may not be built.
+
+ A. UNITS REMOVED: 
+For each negative Russian resistance level, Russia must remove the following units:
+
+ Two AAF.
+
+ One armor unit.
+
+ Sufficient infantry units to reach a total of 20 BRPs of removed units.
+
+If a 5-6 armor unit is removed, four infantry factors are removed; if a 4-5 armor unit is removed, six infantry factors are removed; if a 3-5 armor unit is removed, eight infantry factors are removed.
+
+ B. SOURCES OF REMOVED UNITS: 
+The removed units are taken from the following sources, in the indicated order:
+
+ Mobilized units which have not yet entered the Russian force pool.
+
+ Unbuilt units.
+
+ Built units which are on the mapboard or in the Urals box. The Russian player decides which units.
+
+ 60.32 SUBSEQUENT TURNS: 
+
+ A. REMOVAL OF ADDITIONAL UNITS: Once a negative Russian resistance level has triggered the removal of Russian units, Russia does not remove additional units in subsequent turns unless the Russian resistance level decreases.
+
+ EXAMPLE: At the end of the Fall 1942 Allied player turn, the Russian resistance level is -3. Russia removes 60 BRPs of units. At the end of the Winter 1942 Allied player turn, the Russian resistance level is -2. Russia does not remove an additional 40 BRPs of units. Russia would only remove additional units in Winter 1942 if the Russian resistance level dropped to -4 or less. 
+
+ B. REMOVED UNITS NOT COUNTED WHEN CALCULATING THE RUSSIAN RESISTANCE LEVEL: Russian units removed from play are not considered to be unbuilt when calculating the Russian resistance level in subsequent turns.
+
+ 60.4 VLASOVS: 
+
+ 60.41 RUSSIAN OCCUPATION RESULT: 
+If the Russian resistance is zero or less at the end of an Allied turn, the Axis gain a Russian occupation policies production result in the following Axis player turn. This Russian occupation policies production result:
+
+ A. 
+May occur only once per game.
+
+ B. 
+Is achieved at no RP cost and does not prevent normal Russian occupation policies production in the year it occurs.
+
+ C. 
+Does not count against the limit of three Russian occupation policies production results per game.
+
+ D. Increases the Vlasov construction rate by one for the remainder of the game.
+
+ 60.42 ADDITIONAL VLASOV CONSTRUCTION: 
+If the Russian resistance is less than zero at the end of an Allied turn, Germany may build one additional Vlasov factor in the next Axis player turn for each negative Russian resistance level (-1: one additional Vlasov factor; -2: two additional Vlasov factors; and so on). This additional construction:
+
+ A. 
+Does not count against the Vlasov construction limit as determined by the number of Russian occupation policies results.
+
+ B. 
+Applies only in the Axis player turn following a negative Russian resistance level determination.

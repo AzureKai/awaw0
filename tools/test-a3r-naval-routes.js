@@ -1,0 +1,12 @@
+"use strict"
+const assert = require("node:assert/strict"), P = require("../rulesets")
+const neighbors = x => [x - 1, x + 1].filter(n => n >= 0 && n <= 60)
+let r = P.navalSrReachable(0, neighbors, x => x < 30 ? 1 : x < 50 ? 3 : 2, () => true)
+assert.ok(r.has(49), "long journeys require no relay ports")
+assert.ok(!r.has(50), "second front crossing prohibited")
+r = P.navalSrReachable(0, neighbors, x => x < 30 || x >= 50 ? 1 : 3, () => true)
+assert.ok(!r.has(50), "crossing back counts as second boundary")
+r = P.navalSrReachable(0, neighbors, () => 1, (x, y) => y !== 20)
+assert.ok(!r.has(21), "blocked sea edge")
+assert.equal(P.navalSrReachable(0, neighbors, () => undefined, () => true).size, 0)
+console.log("A3R naval routes: unlimited range, one boundary, backtracking and blocked edges passed")

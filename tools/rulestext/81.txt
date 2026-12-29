@@ -1,0 +1,222 @@
+Rule 81. MANCHURIA, SIBERIA AND THE URALS BOX
+
+ 81. MANCHURIA, SIBERIA AND THE URALS BOX 
+ 81.1 MANCHURIA 
+
+ 81.2 CAPITALS 
+
+ 81.3 MANCHURIAN GARRISON 
+
+ 81.4 SIBERIAN GARRISON 
+
+ 81.5 DECLARATIONS OF WAR 
+
+ 81.6 THE URALS BOX 
+
+ 81.7 AXIS FORCES ADJACENT TO THE URALS BOX 
+
+ 81.1 MANCHURIA: 
+
+ 81.11 STATUS OF MANCHURIA (MANCHUKUO): The Japanese conquest of Manchuria began in 1931 and was more or less completed in 1933. The Japanese establishment of the puppet state of Manchukuo was not recognized by many countries. While Manchuria legally may have remained part of China, for game purposes it is considered a Japanese colony worth 20 BRPs and is not considered part of China for any purposes.
+
+ 81.2 CAPITALS: 
+
+ 81.21 HARBIN AND MUKDEN: Harbin and Mukden are both considered capitals of Manchuria. Each is a key economic area worth 10 BRPs.
+
+ 81.3 MANCHURIAN GARRISON: 
+
+ 81.31 MANCHURIAN GARRISON: 
+Japan must begin all scenarios with at least as many units in Manchuria as Russia has in Siberia ( 81.41C ), matching the initial Russian garrison on a factor-by-factor basis for armor, infantry and army air units. Japan must match Russian Siberian garrison increases, and once the Russian Siberian garrison is at maximum strength ( 81.41C ), Japan must garrison Manchuria with 45 BRPs of units (six factors of armor units; three 3-2, three 2-2 and three 1-2 infantry units; and five AAF), if the units are available. The Manchurian garrison may be increased beyond this level without penalty.
+
+ A. MISSING ARMOR: If Japan ends Storm Over Asia with fewer than six active armor factors, it must substitute specialized units, then infantry, for the missing armor units, on a factor-for-factor basis, up to a maximum of six factors. Japan must rectify this situation as soon as possible by building the required armor units at the earliest opportunity and deploying them to Manchuria in the turn in which they are built.
+
+ B. SUBSTITUTING ARMOR UNITS: Once A World at War begins, Japan may substitute armor units in Manchuria, provided its Manchurian garrison contains six armor factors at the end of each Japanese turn.
+
+ C. EFFECTS OF RUSSO-JAPANESE COMBAT: Storm Over Asia Russo-Japanese combat results modify the 30 BRP value of the Manchurian garrison needed to prevent a Russian declaration of war on Japan ( 81.51 ):
+
+ For each +1 favoring Japan in Storm Over Asia Russo-Japanese combat results, the required 30 BRP value of the Manchurian garrison is reduced by one.
+ For each +1 favoring Russia in Storm Over Asia Russo-Japanese combat results, the required 30 BRP value of the Manchurian garrison is increased by one
+
+In classic A World at War , Japan begins all scenarios with 45 BRPs of units (two 2-3 and two 1-3 armor units; three 3-2, three 2-2 and three 1-2 infantry units; and five AAF) in Manchuria. The exact unit types indicated must be present.
+
+ 81.32 USE OF MANCHURIAN UNITS: 
+Manchurian garrison units may be used without penalty, although a reduction in the size of the Manchurian garrison, including the inversion of Japanese army air units in Manchuria after their use and subsequent redeployment, permits Russia to withdraw comparable units from its Siberian garrison ( 81.42C ) and may allow a Russian declaration of war on Japan ( 81.51B ). The ZoC of Japanese armor units in Manchuria extends beyond the borders of Manchuria into Chinese and Korean territory.
+
+ 81.33 PACIFIC SCENARIOS: 
+In Pacific scenarios, Japan may remove 15 BRPs of units from Manchuria for use elsewhere in Summer 1941 or the turn in which war breaks out between Britain and Japan, whichever comes first. Japan may not withdraw units from Manchuria if this would allow Russia to reduce the Siberian garrison ( 81.42B ).
+
+ 81.4 SIBERIAN GARRISON: 
+
+ 81.41 SIBERIAN GARRISON: 
+The Siberian garrison has three levels: the initial garrison level, which is the garrison level at the start of the game; the minimum garrison level, which must be met and maintained by Russia unless it is at war with Japan; and the maximum garrison level, which must be met and maintained by Russia unless it is at war with Germany.
+
+ A. INITIAL GARRISON LEVEL: 
+The following units start in Siberia, based on the number of Russian military counters at the end of Storm Over Asia . These deployments are mandatory and take precedence over the Russian European garrison ( 63.51 ). No additional Russian units may start in Siberia:
+ 
+ No military counters: Two 2-2 infantry units, two 1-2 infantry units, two army air factors.
+ One military counter: An additional two army air factors.
+ Two military counters: An additional 3-2 infantry unit, 2-2 infantry unit and 1-2 infantry unit.
+ Three or more military counters: One 3-3 armor unit.
+ If Russia does not end Storm Over Asia with enough military counters to meet its minimum Siberian garrison level ( 81.41B ), the units corresponding to the missing military counters are placed in the Urals box unless they are required to meet the Russian European garrison requirement ( 63.51 ).
+ 
+ B. MINIMUM SIBERIAN GARRISON LEVEL: 
+The minimum Siberian garrison level is 30 BRPs of units: one 3-3 armor unit; one 3-2, three 2-2 and three 1-2 infantry units; and four AAF. The minimum Siberian garrison level is modified as follows:
+ 
+ For each +1 favoring Russia in Storm Over Asia Russo-Japanese combat results, the BRP value of the minimum Siberian garrison is reduced by one.
+ For each +1 favoring Japan in Storm Over Asia Russo-Japanese combat results, the BRP value of the minimum Siberian garrison is increased by one.
+ 
+ C. MAXIMUM SIBERIAN GARRISON LEVEL: 
+The maximum Siberian garrison consists of 45 BRPs of units: two 3-3 armor units; two 3-2, four 2-2 and four 1-2 infantry units; and five AAF.
+
+ D. BRINGING THE RUSSIAN GARRISONS UP TO STRENGTH: 
+ 
+ If Russia does not have enough at start forces to meet both its European and Siberian garrison requirements, it must bring both garrisons up to their maximum levels ( 61.51 , 81.41C ) as quickly as possible, with Russian construction expenditures taking priority over any other.
+ Russia decides which garrison takes priority: it may bring either the European or Siberian garrison up to its maximum level before increasing the other garrison; and may transfer units from one garrison to the other, provided the recipient garrison is still under strength.
+ If Germany and Russia go to war before the Siberian garrison has reached its maximum level of 45 BRPs, Russia need not increase the Siberian garrison past its minimum level ( 81.41B ), and may transfer excess units from Siberia to Europe ( 81.42 ).
+
+ E. ADDITIONAL UNITS: 
+The Siberian garrison may not be reinforced by additional units beyond its maximum 45 BRPs of units until Russia has mobilized its first civilian factory. Reinforcement is subject to the restrictions set out in 81.44 .
+
+ F. LOCATION: 
+Siberian garrison units may be placed in Siberia, Mongolia and Tannu Tuva.
+
+In classic A World at War , Russia begins all scenarios with 45 BRPs of units (two 3-3 armor units; two 3-2, four 2-2 and four 1-2 infantry units; and five AAF) in Siberia. The Siberian garrison may be placed in Siberia, Mongolia and Tannu Tuva.
+
+ 81.42 REDUCING THE SIBERIAN GARRISON: 
+Russia may not reduce its Siberian garrison by transferring any of its mandatory two 3-3 armor units, two 3-2, four 2-2 and four 1-2 infantry units, or five AAF to Europe until the second Allied redeployment phase after at least one of the following conditions is met. Reinforcements added to the Siberian garrison after Russia has mobilized its first civilian factory may be transferred to Europe.
+
+ A. WAR WITH GERMANY: 
+Russia and Germany are at war.
+
+ B. JAPANESE REDUCTION OF MANCHURIAN GARRISON: 
+Japan reduces the size of its Manchurian garrison, which it may do at any time. The size of the Japanese Manchurian garrison is determined at the start of the Russian player turn.
+
+ If Russia's Siberian garrison is at full strength ( 81.41 ):
+ 
+ Russia may then transfer equivalent forces of the same type from Siberia to Europe, subject to the minimum Siberian garrison requirement of 30 BRPs of units, including one Russian three-factor armor unit ( 81.43 ).
+ Armor fractions are rounded in favor of Russia: if Japan has fewer than six armor factors in Manchuria, a Russian 3-3 armor unit may be transferred to Europe.
+ The substitution of one type of Japanese unit for another is insufficient; Japan must have five uninverted AAF, six factors of armor and 18 factors of infantry in Manchuria at the end of its turn to prevent Russia from transferring forces from Siberia to Europe. Specialized units and uninverted land-based NAS are counted when determining the BRP value of the Manchurian garrison, but do not prevent Russia from transferring forces from Siberia to Europe.
+ Japan's inability to meet the Manchurian garrison requirements at the start of the war does not allow Russia to transfer units to Europe.
+ 
+ If Russia's Siberian garrison is below full strength Japan's Manchurian garrison requirement is reduced by equivalent forces of the same type and any surplus units may be used in China. Japan must restore its Manchurian garrison to its normal level when Russia restores its Siberian garrison to its normal level.
+
+EXAMPLE: In Spring 1941, Japan reduces the size of its Manchurian garrison by three infantry factors. Russia may transfer three infantry factors, of any type, to Europe. If Japan had removed one, two or three armor factors from its Manchurian garrison, Russia could transfer a 3-5 armor unit to Europe.
+
+ 81.43 MINIMUM GARRISON REQUIREMENT: 
+Until Russia and Japan have gone to war, Russia may not reduce the Siberian garrison to less than 30 BRPs of units, as modified by Russo-Japanese combat in Storm Over Asia ( 81.41B ), and must keep one Russian three-factor armor unit in Siberia.
+
+In classic A World at War , until Russia and Japan have gone to war, Russia may not reduce the Siberian garrison to less than 30 BRPs of units and must keep one Russian three-factor armor unit in Siberia.
+
+ 81.44 REINFORCING THE SIBERIAN GARRISON: 
+Once its Siberian garrison has reached the required level, Russia may not transfer units from Europe or the Urals box to the Pacific theater, either by movement or redeployment, unless:
+
+ A. 
+Japan has declared war on Russia; or
+
+ B. 
+Russia has declared war on Japan or Germany, or Germany has declared war on Russia; and:
+ 
+ Germany has surrendered; or
+ If Germany has not surrendered, Russia controls all the hexes in Russia, eastern Poland and the Baltic States, whether or not Russia is at war with Germany. German control of Saare, the one-hex island off the coast of Estonia, does not prevent the Russian reinforcement of Siberia.
+
+ 81.5 DECLARATIONS OF WAR: 
+
+ 81.51 RESTRICTIONS: 
+
+ A. JAPANESE DECLARATION OF WAR ON RUSSIA: 
+
+ Japan may not declare war on Russia unless the Russian resistance level, modified by the cumulative total of Storm Over Asia Russo-Japanese combat, is zero or less:
+ 
+ A Russo-Japanese combat total favoring Japan reduces the Russian resistance level when determining if Japan may declare war on Russia.
+ A Russo-Japanese combat total favoring Russia increases the Russian resistance level when determining if Japan may declare war on Russia.
+ The Russian resistance level at the end of the previous game turn is used for this determination; in the first turn of A World at War , the Russian resistance is calculated at the start of the Japanese player turn, taking into account any negative Russian resistance modifier for allowable builds, which count as unbuilt units.
+ This requirement applies whether Russia is neutral or at war with Germany.
+ 
+ The BRP cost of a Japanese declaration of war on a neutral Russia is reduced by one for each Japanese +1 advantage in Storm Over Asia Russo-Japanese combat results.
+
+In classic A World at War , Japan may not declare war on a neutral Russia.
+
+ B. RUSSIAN DECLARATION OF WAR ON JAPAN: 
+Russia may declare war on Japan if:
+
+ The RGT level is at least 50 and Germany and Russia are not at war, either because neither Germany nor Russia has declared war on the other or Germany has surrendered; or
+ The BRP value of the Manchurian garrison is less than required by 81.31C .
+
+In classic A World at War , Russia may declare war on Japan if the Manchurian garrison is less than 30 BRPs.
+
+ 81.52 DETERMINING GARRISON SIZES: 
+Inverted air units, carrier-based naval air units and naval units are not counted when determining the BRP value of the Siberian and Manchurian garrisons.
+
+ 81.53 BRP COST: 
+The BRP cost of Japanese and Russian declarations of war on the other varies:
+
+ A. JAPAN: 
+The BRP cost of a Japanese declaration of war on Russia is the BRP value of the Siberian garrison or 35 BRPs, whichever is less. If Japan declares war on a neutral Russia, this cost is reduced by one for each Japanese +1 advantage in Russo-Japanese combat results in Storm Over Asia ( Storm Over Asia transition rule 14.32).
+
+ B. RUSSIA: 
+The BRP cost of a Russian declaration of war on Japan is the BRP value of the Manchurian garrison or 35 BRPs, whichever is less.
+
+ 81.54 RUSSO-JAPANESE WAR: 
+For the effects of a Japanese declaration of war on a neutral Russia, see Storm Over Asia - A World at War transition rules 14.4-14.6 and 15.5.
+
+In classic A World at War , a Japanese and Russian declaration of war on the other costs 35 BRPs.
+
+ 81.6 THE URALS BOX: 
+
+ 81.61 THE URALS BOX: The Urals box represents that part of Russia which does not appear on either mapboard. 
+
+ 81.62 BASING: 
+The Urals box has an unlimited basing capacity for Russian air units.
+
+ 81.63 ENTERING THE URALS BOX: Russian units may enter the Urals box only as set out below, through the following hexes:
+
+ A. EUROPE: 
+Any hex in Russia on the eastern edge of the European mapboard (A62-Z53).
+
+ B. PACIFIC: 
+Any hex in Russia (A23 to F18) or Communist China (initially G18 to L15) on the western edge of the Pacific mapboard.
+
+ 81.631 DURING THE MOVEMENT PHASE: 
+
+ A. GROUND UNITS: By moving through one of the hexes listed in 81.63A and B.
+
+ B. AIR UNITS: 
+By staging through one of the hexes listed in 81.63A and B.
+
+ 81.632 DURING THE COMBAT PHASE: 
+
+ A. ARMOR UNITS: By exploitation movement through one of the hexes listed in 81.63A and B .
+
+ 81.633 DURING THE REDEPLOYMENT PHASE: 
+
+ A. 
+By TR or SR through one of the hexes listed in 81.63A and B.
+
+ 81.634 AXIS UNITS PROHIBITED: 
+European Axis and Japanese units may not enter the Urals box (EXCEPTION: Bombing - 26.462 ).
+
+ 81.64 AIR OPERATIONS: The only offensive air operations permitted into the Urals box are Axis and Japanese bombing. Air combat between Axis or Japanese air units which are bombing the Urals box and Russian air units in the Urals box is resolved normally. For offensive operation purposes, the Urals box is considered part of the eastern front (Axis bombing) or the Asian front (Japanese bombing). Air attacks against Russian air units in the Urals box are prohibited.
+
+ 81.641 BOMBING EFFECTS: 
+For every three BRPs lost as a result of Axis or Japanese bombing or flying bomb attacks against the Urals box, the Russian construction limit is reduced by one BRP. For every one BRP lost as a result of Axis or Japanese rocket attacks against the Urals box, the Russian construction limit is reduced by one BRP. The maximum reduction in the Russian construction limit each turn is 15 BRPs.
+
+ 81.65 LEAVING THE URALS BOX: 
+Russian units in the Urals box may move or stage onto the board during the movement phase ( 5.77A ), and may redeploy out of or through the Urals box during the redeployment phase ( 5.77C ). Russian ground units moving out of the Urals box may enter vacant enemy-controlled hexes listed in 81.63A and B on the edge of the mapboard, provided this does not result in there being fewer Russian ground factors in the Urals box than there are European Axis and Japanese ground 
+
+ 81.66 AIR MISSIONS: 
+Axis air units may not fly missions into the Urals box (EXCEPTION: Bombing - 26.462 ). Russian air units in the Urals box may not fly missions onto the mapboard.
+
+ 81.67 GROUND ATTACKS: 
+Ground attacks from the Urals box onto the mapboard, or from the mapboard into the Urals box, are prohibited.
+
+ 81.68 ATTRITION: The Urals box and all adjacent European attrition zones are considered to be a single attrition zone. Similarly, the Urals box and all adjacent Pacific attrition zones are considered to be a single attrition zone. Axis and Japanese ground units adjacent to the Urals box may attrition, and be attritioned by, Russian ground units in the Urals box. Hex results achieved in attrition combat solely against the Urals box have no effect, nor can Russian ground units capture hexes by attrition advance from the Urals box. No offensive operations involving ground units are permitted in the Urals box.
+
+ 81.7 AXIS FORCES ADJACENT TO THE URALS BOX: 
+
+ 81.71 RUSSIAN BRPs: 
+For each European Axis or Japanese ground factor adjacent to the Urals box in excess of the number of Russian ground factors in the Urals box at the end of the Axis combat phase, Russia loses one BRP, up to a maximum of 15 BRPs per turn, provided Russia is at war with the European Axis or Japan, as the case may be.
+
+ 81.72 RUSSIAN CONSTRUCTION: 
+For every three Russian BRPs lost because of European Axis or Japanese ground factors adjacent to the Urals box, the Russian construction limit is reduced by one BRP, up to a maximum of 15 BRPs.
+
+The limits on the effects of bombing and rocketing the Urals box and having Axis units adjacent to it are cumulative. The Russian construction limit may be reduced no more than 15 BRPs per turn from all three causes.

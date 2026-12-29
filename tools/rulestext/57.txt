@@ -1,0 +1,236 @@
+Rule 57. JAPANESE SURRENDER
+
+ 57. JAPANESE SURRENDER 
+ 57.1 DETERMINING JAPANESE SURRENDER 
+
+ 57.2 EFFECTS OF A JAPANESE SURRENDER 
+
+ 57.3 UNITS 
+
+ 57.4 HEXES 
+
+ 57.5 THAILAND 
+
+ 57.6 CONQUESTS AND COLONIES 
+
+ 57.7 BRPs 
+
+ 57.8 EUROPEAN THEATER SCENARIOS 
+
+ 57.9 PACIFIC THEATER SCENARIOS 
+
+ 57.1 DETERMINING JAPANESE SURRENDER: 
+
+ 57.11 JAPANESE SURRENDER CONDITIONS: Japan surrenders at the end of any Allied player turn in which the Japanese resistance level, as determined by the Japanese Resistance Table, is zero or less.
+
+ Japanese Resistance Table - 57.11 
+
+ Situation Modifiers 
+
+ +1 
+
+ For every Pacific front objective under Japanese control.
+
+ +1 
+
+ Japanese control of Singapore, Manila, Vladivostok or Irkutsk (one for each).
+
+ +1 
+
+ For each island group (round down) controlled by Japan at its maximum expansion.
+
+ -3 
+
+ Allied control of Tokyo.
+
+ -2 
+
+ Allied control of Kagoshima or Osaka (-2 for each).
+
+ -# 
+
+ For each Japanese hex controlled and fully supplied by the Allies (-3 for the first hex; an additional -2 for the second hex; an additional -1 for each subsequent hex).
+
+ -1 
+
+ Allied control of Peking, Shanghai, Nanking, Canton, Chungking, Harbin, Mukden, Seoul, Taipei or Okinawa (-1 for each).
+
+ -# 
+
+ For each atomic attack against Japan (-3 for the first attack; an additional -2 for the second attack; an additional -1 for each subsequent attack).
+
+ -1 
+
+ For each Japanese city containing a firestorm marker.
+
+ Cumulative Modifiers 
+
+ +1 
+
+ If Japan controls all four Siberian cities within three hexes of Manchuria.
+
+ +1 
+
+ If Japan controls both Vladivostok and Irkutsk.
+
+ +1 
+
+ If Japan controls at least three of Calcutta, Colombo, Dacca and Rangoon.
+
+ +1 
+
+ If Japan controls at least three of Cairns, Darwin, Port Moresby and Townsville.
+
+ +1 
+
+ If Japan controls at least 2, but less than 6, more island groups than the Western Allies control.
+
+ +2 
+
+ If Japan controls 6 or more island groups than the Western Allies control.
+
+ +1 
+
+ For every 50 BRPs of enemy, including Chinese, Russian and minor country, air, naval and non-partisan ground units eliminated each game turn in the Pacific theater, up to a maximum of two Japanese resistance modifiers per turn (50-99 BRPs: +1; 100+ BRPs: +2). Remnants are carried over into the next turn.
+
+ -1 
+
+ If the situation modifiers for controlling mainland Asia front objectives favor the Allies by at least -4, but less than -6.
+
+ -2 
+
+ If the situation modifiers for controlling mainland Asia front objectives favor the Allies by at least -6, but less than -8.
+
+ -3 
+
+ If the situation modifiers for controlling mainland Asia front objectives favor the Allies by at least -8.
+
+ -1 
+
+ If the Western Allies control at least 2, but less than 6, more island groups than Japan controls.
+
+ -2 
+
+ If the Western Allies control 6 or more island groups than Japan controls.
+
+ Explanation: Check at the end of each Allied player turn. If the net result is zero or less, Japan surrenders and the war in the Pacific ends.
+
+ Situation Modifiers are recalculated at the end of each turn, in the same manner as modifiers for other resistance tables.
+
+ Cumulative Modifiers are tracked as set out in 57.14 .
+
+ 57.12 JAPANESE COLLAPSE: Japan also surrenders if every objective in Japan and Manchuria (Tokyo, Osaka, Kagoshima, Mukden, Harbin) is occupied by the Allies. Control from an atomic attack marker is not enough to trigger a Japanese collapse.
+
+ 57.13 SITUATION MODIFIERS: Situation modifiers are recalculated at the end of each game turn, in the same manner as modifiers for other resistance tables.
+
+ 57.131 JAPANESE ATOMIC ATTACKS: If Japan successfully completes an atomic program, Japanese resistance is increased by +3 for Japan's first strategic atomic attack; is increased by an additional +2 for the second strategic atomic attack; and so on, in the same manner as for German strategic atomic attacks.
+
+ Since this has never happened, it was decided not to add another modifier to the already lengthy Japanese Resistance Table, but in the rare instances where Gathering Storm general random events 72 or 144 allow Japanese atomic research, Japan continues atomic research into A World at War , and Japan manages to carry out one or more strategic atomic attacks, Japanese resistance benefits.
+
+ 57.14 CUMULATIVE MODIFIERS: 
+
+ A. TIMING: 
+
+ Cumulative modifiers for control of cities and objectives are determined at the end of each game turn, starting at the end of the second turn following the outbreak of war between Japan and the U.S., Britain or Russia (for example, the end of Spring 1942 if Japan attacks the U.S. in Winter 1941).
+
+ Cumulative modifiers for control of island groups are also determined at the end of each game turn, starting at the end of the second turn following the outbreak of war between Japan and the U.S., Britain or Russia (EXCEPTION: If Japan declares war on a neutral Russia, the cumulative modifier for control of island groups is counted starting at the end of the game turn in which Japan and the U.S. or Britain are at war).
+ 
+ B. ENEMY LOSSES: 
+
+ Enemy losses are tracked every turn.
+ When calculating the BRP value of eliminated enemy ground, air and naval units, damaged named ships count as 3 BRPs and named ships sunk in port count as 6 BRPs.
+ Enemy BRP losses from Japanese bombing, flying bomb and rocket attacks, Indian partisans and Japanese units adjacent to the Australia, India and
+Ural boxes are counted.
+ Partisans and damaged cruisers are not counted.
+ The maximum Japanese resistance increase from eliminated Allied units is +2 per turn. Any remnants which do not increase the Japanese resistance level are carried over into the next turn.
+
+ EXAMPLES: In Summer 1943, Allied losses are 67 BRPs. The Japanese resistance level increases by +1, and 17 BRPs of Allied losses are carried over into Fall 1943.
+
+In Summer 1945, Allied losses are 178 BRPs. The Japanese resistance level increases by +2 (the maximum), and 78 BRPs of Allied losses are carried over into Fall 1945.
+
+ C. OBJECTIVES: Australian, Indian and Russian objectives must be fully supplied to count as controlled.
+
+ D. ISLAND GROUPS: Japanese resistance is modified by control of Pacific island groups ( 4.74 ).
+
+ Pacific islands must be fully supplied to count as controlled.
+
+ Control of one or more fully supplied islands in an island group which also contains at least one isolated or enemy-controlled island counts as partial control of that island group.
+
+ Partial control of two island groups is the equivalent of full control of one island group. Otherwise totals are rounded down for both sides each turn.
+
+ An island group that was the target of an enemy raid is not counted as controlled for the purpose of determining Japanese resistance ( 21.5398A ).
+
+ Midway is considered to be part of the Hawaiian Islands solely for the purpose of determining cumulative Japanese resistance modifiers.
+
+ Each cumulative Japanese resistance modifier from island group control costs the side that benefits one oil counter per modifier ( 33.74 ).
+ 
+ E. ISLAND GROUPS - JAPAN: 
+
+ Japan receives a +1 resistance modifier for each island group (round down) it controls at its point of maximum expansion. This modifier is tracked from turn to turn, but is applied only once, at the end of the game turn when Japan has reached its peak. Japan starts the game with +4 resistance for control of the Carolines (East and West), the Kuriles and the Marshalls. As the game progresses, this total will increase.
+
+ The Japanese resistance level is increased by +1 each turn Japan controls at least 2, but less than 6, more island groups than the Western Allies control.
+
+ The Japanese resistance level is increased by +2 each turn Japan controls 6 or more island groups than the Western Allies control.
+
+ F. ISLAND GROUPS - WESTERN ALLIED: 
+
+ The Japanese resistance level is reduced by -1 each turn the Western Allies control at least 2, but less than 6, more island groups than Japan controls.
+
+ The Japanese resistance level is reduced by -2 each turn the Western Allies control 6 or more island groups than Japan controls.
+
+ G. MAINLAND ASIAN SITUATION MODIFIERS: A negative
+cumulative modifier may be triggered if the net situation modifier for
+control of mainland Asian objectives favors the Allies:
+ 
+ Allied control of Peking, Shanghai, Nanking, Canton, Chungking,
+Harbin, Mukden, Seoul: -1 situation modifier for each.
+ Japanese control of Vladivostok, Irkutsk: +1 situation modifier for
+each.
+ Control of Hong Kong has no effect, because it is not a situation
+modifier.
+ Control of objectives in Japan have no effect, because they are not
+on the Asian mainland.
+
+ 57.2 EFFECTS OF A JAPANESE SURRENDER: 
+
+ 57.21 GLOBAL WAR: If Japan surrenders in a Global War game, the European Axis fight on.
+
+ 57.23 EFFECTS: Japan's surrender is implemented as set out below. 
+
+ 57.3 UNITS: 
+
+ 57.31 UNITS: All Japanese units, including Wang and Indian National Army units, are removed from play.
+
+ 57.4 HEXES: 
+
+ 57.41 HEXES: Japanese-controlled hexes are controlled by no one and come under control of the first major power to occupy them (EXCEPTION: Siberian hexes under Japanese control revert to Russian control - 57.61 ).
+
+ 57.5 THAILAND: 
+
+ 57.51 THAILAND SURRENDERS: Thailand surrenders and its units are removed from play.
+
+ 57.6 CONQUESTS AND COLONIES: 
+
+ 57.61 CONQUESTS AND COLONIES: Japanese conquests and colonies, including Manchuria, are controlled by no one and come under the control of the first major power to occupy them (EXCEPTION: Siberian hexes under Japanese control revert to Russian control without the need for Russian units to occupy such hexes).
+
+ 57.7 BRPs: 
+
+ 57.71 BRPs: Japan proper has no BRP value to the conquering major powers.
+
+ 57.8 EUROPEAN THEATER SCENARIOS: 
+
+ 57.81 EUROPEAN THEATER SCENARIOS: In European theater scenarios, Japan is considered to surrender in Spring 1946. Japan's surrender is accelerated by one turn for each atomic bomb used against Japan by the indicated date, as follows: one atomic bomb: Winter 1945; two atomic bombs; Fall 1945; three atomic bombs; Summer 1945; and so on.
+
+ 57.82 FORCES: In each of the three Allied player turns following Japan's surrender, the following units (if present in the Pacific) may be redeployed from the Pacific U.S. box to the Atlantic U.S. box, for use in Europe:
+
+ A. Ten AAF (for a total of 30 AAF);
+
+ B. Two 1-3 marine units (for a total of six 1-2 marine units);
+
+ C. Three 3-4 infantry units (for a total of nine 3-4 infantry units); 
+
+ D. Three CVs, including their naval air component, two 4-factor battleships and three destroyer factors (for a total of nine CVs, with their naval air component, six 4-factor battleships and nine destroyer factors).
+
+ 57.9 PACIFIC THEATER SCENARIOS: 
+
+ 57.91 PACIFIC THEATER SCENARIOS: If a Pacific scenario is being played, a Japanese surrender ends the game.

@@ -1,0 +1,75 @@
+Rule 55. GERMAN SURRENDER
+
+ 55. GERMAN SURRENDER 
+ 55.1 DETERMINING GERMAN SURRENDER 
+
+ 55.2 EFFECTS OF A GERMAN SURRENDER 
+
+ 55.1 DETERMINING GERMAN SURRENDER: 
+
+ 55.11 GERMAN RESISTANCE LEVEL: 
+At the end of each Allied player turn, the German Resistance Table is consulted to determine whether Germany surrenders. Germany surrenders at the end of any Allied player turn in which the German resistance level is zero or less, whether or not Berlin is under Allied control or has an atomic attack marker in it.
+
+ German Resistance Table - 55.11 
+
+ `
+
+ +/-# 
+
+ German DP level as calculated at the end of the current Allied player turn. The German DP level may be negative.
+
+ +2 
+
+ German control of Berlin.
+
+ +1 
+
+ German control Breslau, Essen, Cologne or Leipzig (+1 for each).
+
+ +1 
+
+ German control of Berchtesgaden.
+
+ +# 
+
+ For each strategic atomic attack made by Germany (+3 for the first attack; an additional +2 for the second attack; an additional +1 for each subsequent attack).
+
+ -# 
+
+ For each strategic atomic attack against Germany (-3 for the first attack; an additional -2 for the second attack; an additional -1 for each subsequent attack).
+
+ -1 
+
+ For each German city containing a firestorm marker.
+
+ +# 
+
+ The Italian resistance level. The Italian resistance level may not be less than zero, whether or not Italy has surrendered
+
+ Explanation: Check at the end of each Allied player turn. If the net result is zero or less, Germany surrenders.
+
+ 55.2 EFFECTS OF A GERMAN SURRENDER: 
+
+ 55.21 PEACE: Germany's surrender ends the war in Europe, whether or not Italy has surrendered or ever went to war with the Allies.
+
+ 55.22 EFFECTS: 
+Germany's surrender has the following effects:
+
+ A. UNITS: 
+All European Axis units are removed from play.
+
+ B. HEXES: 
+All European Axis-controlled hexes are controlled by no one and come under control of the first Allied major power to occupy them.
+
+ C. MINOR COUNTRIES: 
+ 
+ All European Axis associated and allied minor countries, conquests and colonies are controlled by no one and come under control of the first Allied major power to occupy them.
+ Diplomacy and declarations of war are not allowed.
+ 
+ D. BRPs: 
+ 
+ Germany has no BRP value to the conquering major powers.
+ Minor country BRPs go to the Allied major power which gains control of them.
+ 
+ 55.23 GLOBAL WAR: 
+If Germany surrenders in a Global War game, Japan fights on.

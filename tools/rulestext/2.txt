@@ -1,0 +1,51 @@
+Rule 2. OVERVIEW
+
+ 2. OVERVIEW 
+ 2.1 A WORLD AT WAR 
+
+ 2.2 TWO- OR MULTI-PLAYER GAMES 
+
+ 2.3 DURATION OF PLAY 
+
+ 2.4 TURNS 
+
+ 2.5 ECONOMICS 
+
+ 2.1 A WORLD AT WAR: 
+
+ 2.11 EITHER OR BOTH THEATERS MAY BE PLAYED: A World at War is a multi-player game which seeks to represent all strategic aspects of the Second World War, including land, naval, air, economic, diplomatic and technological warfare. Each player controls one or more of the eight represented major powers. Players may refight the entire war or restrict their play to the European or Pacific theaters.
+
+ 2.12 "CLASSIC A WORLD AT WAR ": In the rules, the term "classic A World at War " is used to refer to A World at War played without modification from GMT's prewar games Gathering Storm and Storm Over Asia . The historical starting position in classic A World at War is one of a myriad of possible starting positions.
+
+ 2.13 BOXED COMMENTS: The A World at War rules contain boxed comments:
+
+ A. Boxed comments shaded in yellow indicate rules that apply in a classic A World at War game.
+ 
+In classic A World at War , Italy and France do not have any economic interests in minor countries at the start of the game, so 49.51D does not apply.
+
+ B. Boxed comments shaded in green indicate how the prewar games may affect A World at War game in a general way, with the details being found in the Gathering Storm and Storm Over Asia transition rules.
+ 
+ Gathering Storm and Storm Over Asia outcomes may affect minor country force levels in A World at War .
+
+ C. Boxed comments shaded in blue indicate the rare situations where the A World at War rules have been modified for both A World at War using the prewar games and for classic A World at War .
+ 
+This rule change arose out of Storm Over Asia and applies to classic A World at War .
+
+ 2.2 TWO- OR MULTI-PLAYER GAMES: 
+
+ 2.21 A World at War may be played as a two-sided game, with teams of two or three players playing each side, or as a multi-player game, in which each major power has distinct victory conditions and in which players may negotiate directly with both enemy and allied major powers.
+ A World at War works best as a two-sided game. Bragging rights may be apportioned after victory has been achieved.
+
+ 2.3 DURATION OF PLAY: 
+
+ 2.31 SCENARIOS: Global War and the European and Pacific theater scenarios may all be played as campaign games which begin in Fall 1939 and conclude with the surrender or victory of the Axis major powers. Several scenarios are also provided which limit the duration and areas of play. A World at War rules apply to the campaign scenarios; where exceptions apply to shorter scenarios, these are noted.
+
+ 2.4 TURNS: 
+
+ 2.41 GAME TURNS: A World at War is played in game turns of three months each (spring, summer, fall and winter).
+
+ 2.42 PLAYER TURNS: Each A World at War game turn consists of an Axis/Japanese and an Allied player turn, during which players move their forces, attack enemy forces, construct units and redeploy forces behind friendly lines.
+
+ 2.5 ECONOMICS: 
+
+ 2.51 BRPs: Many activities in A World at War involve the expenditure of economic resources. These resources are measured in terms of Basic Resource Points (BRPs). The acquisition of BRPs through diplomacy and conquest, and the destruction of enemy BRPs, are two of the key elements of the game.

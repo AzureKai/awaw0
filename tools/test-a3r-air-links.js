@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict'),P=require('../rulesets');
+const neighbors=x=>[x-1,x+1].filter(n=>n>=0&&n<=16);
+const land=x=>[0,8,16].includes(x);
+const base=x=>land(x);
+let reached=P.airSrReachable(0,neighbors,land,base,base,()=>true);
+assert.ok(reached.has(16),'two eight-hex legs');
+reached=P.airSrReachable(0,neighbors,land,base,x=>x===16,()=>true);
+assert.ok(!reached.has(16),'unsupplied relay');
+reached=P.airSrReachable(0,neighbors,x=>x===0||x===9,x=>x===0||x===9,x=>x===9,()=>true);
+assert.ok(!reached.has(9),'nine hexes rejected');
+reached=P.airSrReachable(0,neighbors,x=>x===4?null:land(x),base,base,()=>true);
+assert.ok(!reached.has(8),'hostile land blocks crossing');
+console.log('A3R air links: eight-hex boundary, chained bases, supply and hostile coast passed');

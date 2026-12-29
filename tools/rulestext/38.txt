@@ -1,0 +1,78 @@
+Rule 38. KEY ECONOMIC AREAS
+
+ 38. KEY ECONOMIC AREAS 
+ 38.1 OVERVIEW 
+
+ 38.2 CAPTURE OF KEY ECONOMIC AREAS 
+
+ 38.3 KEY ECONOMIC AREAS BY COUNTRY 
+
+ 38.1 OVERVIEW: 
+
+ 38.11 KEY ECONOMIC AREAS INTEGRAL TO BRP BASE: Certain areas were essential to the economy or administration of the major power which originally controlled them ( 38.3 ).
+
+ 38.12 BRP VALUE OF KEY ECONOMIC AREAS FIXED: The BRP values of key economic areas are unaffected by their capture, recapture or by changes to the BRP base of the a major power which controls them.
+
+ 38.13 KEY ECONOMIC AREAS DURING YSS CALCULATIONS: During each YSS, a major power subtracts the BRP value of any originally controlled key economic areas controlled by another alliance faction and adds the BRP value of any captured key economic areas ( 35.51 ) (EXCEPTION: Key economic areas in Germany and Japan have no BRP value as conquests - 38.231 ). A major power receives no additional BRPs for controlling a key economic area that it originally controlled.
+
+ 38.2 CAPTURE OF KEY ECONOMIC AREAS: 
+
+ 38.21 CAPTURE: A key economic area is captured when its hex comes under enemy control, including control by enemy partisans.
+
+ 38.22 EFFECTS OF CAPTURE: If a key economic area controlled by its originally controlling major power is captured, the originally controlling major power immediately loses the prorated value of the key economic area from its current BRP level. The originally controlling major power's construction limit ( 27.335 ) and deficit spending limit ( 39.22A ) are also reduced, but its BRP base is unaffected ( 35.43 ).
+
+ 38.23 KEY ECONOMIC AREAS AS NORMAL CONQUESTS: If a major power captures a key economic area which originally belonged to another major power, the captured key economic area is treated as a conquest (EXCEPTION: Key economic areas in Germany and Japan - 38.231 ). If the capturing major power retains control of the key economic area during the opposing player turn, it receives the prorated BRPs for the key economic area in its next turn and the full BRP value of the key economic area as a conquest during the YSS (EXCEPTION: Key economic areas captured and retained by the Axis in a winter turn are simply added to the capturing Axis major powers YSS total). If control of a captured key economic area for which the BRPs have been received is lost for any reason, the major power does not immediately lose the prorated value of the key economic area. Instead, the major power has one turn to try and recapture the key economic area to avoid any BRP loss ( 35.63 , 35.73C ).
+
+ 38.231 NO ECONOMIC VALUE FOR CONQUERED GERMAN AND JAPANESE HOME ISLAND KEY ECONOMIC AREAS: Berlin, Essen, Cologne, Leipzig, Breslau, Tokyo, Osaka and Kagoshima have no economic value as conquests.
+
+ 38.24 RECAPTURE: If an enemy controlled, originally controlled key economic area is recaptured by the alliance faction of the major power which originally controlled the key economic area, the construction limit ( 27.335 ) and deficit spending limit ( 39.22A ) of the original controlling major power is immediately increased. If the key economic area is retained, the originally controlling major power regains the prorated BRP value of the area at the beginning of its next player turn (EXCEPTION: Axis winter turn conquests are included in the YSS total - 35.64 ; French key economic areas after France surrenders and Italian key economic areas after Italy surrenders are always treated as normal conquests).
+
+ 38.25 NO DOUBLE JEOPARDY: If an originally controlled key economic area is bombed in the same player turn that it is captured, any BRP losses from bombing are deducted from the value of the key economic area before determining the prorated losses ( 38.22 ) or the construction limit reduction ( 27.335 ) incurred by the defending major power because of the capture of the key economic area.
+
+ 38.3 KEY ECONOMIC AREAS BY COUNTRY: 
+
+ 38.31 GERMANY: 
+
+ A. Berlin: 50 BRPs.
+
+ B. Essen, Cologne, Leipzig, Breslau: 25 BRPs (each).
+
+ 38.32 BRITAIN: 
+
+ A. London: 30 BRPs.
+
+ B. Manchester, Birmingham: 15 BRPs (each).
+
+ 38.33: ITALY: 
+
+ A. Rome: 20 BRPs.
+
+ B. Milan, Genoa: 10 BRPs (each).
+
+ 38.34 FRANCE: 
+
+ A. Paris: 20 BRPs.
+
+ B. Marseilles, Lyon: 10 BRPs (each).
+
+ 38.35 RUSSIA: 
+
+ A. Vladivostok, Irkutsk: 10 BRPs (each). 
+
+ 38.36 JAPAN: 
+
+ A. Tokyo: 30 BRPs.
+
+ B. Osaka, Kagoshima: 15 BRPs (each).
+
+ C. Mukden, Harbin (Manchuria): 10 BRPs (each).
+
+ D. Seoul (Korea): 10 BRPs.
+
+ E. Taipei (Formosa): 5 BRPs.
+
+ 38.37 CHINA: 
+
+ A. Chungking, Peking, Nanking, Shanghai, Canton: 5 BRPs (each).
+
+ 38.371 In the Campaign and Pacific scenarios, Japan begins the scenario controlling Peking, Nanking, Shanghai and Canton.

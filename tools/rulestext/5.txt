@@ -1,0 +1,528 @@
+Rule 5. MAPBOARD BOXES
+
+ 5. MAPBOARD BOXES 
+ 5.1 INTRODUCTION 
+
+ 5.2 U.S. BOXES 
+
+ 5.3 SOUTH AFRICA BOX 
+
+ 5.4 INDIA BOX 
+
+ 5.5 AUSTRALIA BOX 
+
+ 5.6 ETHIOPIA BOX 
+
+ 5.7 URALS BOX 
+
+ 5.8 MURMANSK BOX 
+
+ 5.9 SW BOXES 
+
+ 5.1 INTRODUCTION: 
+
+ 5.11 PURPOSE OF THIS RULE: The purpose of this rule is to gather together the rules applicable to the various mapboard boxes in one location for ease of reference. Specific references to the various mapboard boxes are found throughout the rules dealing with specific topics, as well as in the rules dealing with the areas in question, such as rule 71 (Australia), rule 72 (India), rule 88.4 (Ethiopia), and rule 81 (Manchuria, Siberia and the Urals box).
+
+ 5.12 GENERAL CHARACTERISTICS: All mapboard boxes share certain general characteristics:
+
+ A. UNLIMITED CAPACITY: All mapboard boxes have an unlimited stacking capacity for ground units (EXCEPTIONS: The Murmansk and SW boxes) and an unlimited basing capacity for air and naval units, provided the units are otherwise permitted to enter the box in question.
+
+ B. NAVAL RANGE RESTRICTIONS APPLY NORMALLY: Except where specifically stated, range restrictions on naval activities ( 21.361 ) apply to all naval activities to and from mapboard boxes, based on the distance in off-board hexes from the mapboard box in question to the mapboard, as set out below for each mapboard box.
+
+ C. AIR MISSIONS PROHIBITED: Offensive or defensive air missions into or out of mapboard boxes are prohibited (EXCEPTION: Strategic bombing).
+
+ --> 
+
+ 5.2 U.S. BOXES: 
+
+ 5.21 CONCEPT: 
+
+ A. ATLANTIC U.S. BOX: The Atlantic U.S. box represents the Atlantic coast of the U.S. and Canada.
+
+ B. PACIFIC U.S. BOX: The Pacific U.S. box represents the Pacific coast of the U.S. and Canada.
+
+ 5.22 DISTANCE FROM THE MAPBOARDS: The distance of the U.S. boxes from the European and Pacific mapboards does not affect play.
+
+ A. NAVAL: Naval activities from U.S. boxes are permitted as set out in 5.28 .
+
+ B. STRATEGIC BOMBING: 
+
+ Western Allied strategic bombers may bomb any Axis targets on the European and Pacific mapboards if the Western Allies have three air range results. Interceptors based in a U.S. box may not escort strategic bombers.
+ German strategic bombers may only bomb the Atlantic U.S. box if the European Axis have three air range results.
+ Japanese strategic bombers may only bomb the Pacific U.S. box if Japan has three air range results.
+ 
+ 5.23 CONTROL: The U.S. boxes are permanently controlled by the Western Allies. Axis and Japanese units may never enter either U.S. box.
+
+ 5.24 BRP VALUE: The U.S. boxes have a BRP value equivalent to the U.S. BRP base, as well as 10 Canadian BRPs.
+
+ 5.25 SUPPLY AND OIL: 
+
+ A. SUPPLY: The U.S. boxes are unlimited Western Allied supply sources.
+
+ B. OIL: Both U.S. boxes produce an unlimited number of oil counters each turn. For the oil status of units supplied from the U.S. boxes, see 33.533 .
+
+ 5.26 UNIT CONSTRUCTION: Newly constructed American and Canadian ground and air units are placed in either U.S. box ( 27.42G , 70.15 ). American and Canadian naval units are launched in whichever U.S. box is associated with the shipbuilding used to build them.
+
+ 5.27 GROUND AND AIR UNITS: 
+
+ A. MOVEMENT: Ground and air units may not move or stage into or out of the U.S. boxes during the movement phase.
+
+ B. COMBAT: 
+
+ Ground combat cannot occur in the U.S. boxes.
+
+ Air combat may occur in the U.S. boxes only as a result of Axis or Japanese strategic bombing of the U.S.
+
+ C. REDEPLOYMENT: Ground and air units may only enter or leave the U.S. boxes during the redeployment phase by NR (EXCEPTION: Unlimited SRs between the U.S. boxes are permitted). Units that redeploy into a U.S. box must end the redeployment phase in that box ( 28.72A ). 
+
+ 5.28 NAVAL ACTIVITIES: 
+
+ A. MECHANICS: The path of naval activities from the Atlantic U.S. box is traced onto the European mapboard through any of hexes A23 to EE1 along the western edge of the European mapboard. The path of naval activities from the Pacific U.S. box is traced onto the Pacific mapboard through any of hexes A59 to KK48 along the eastern edge of the Pacific mapboard. 
+
+ B. BASE CHANGES: Western Allied naval units may change base between:
+
+ the Atlantic U.S. box and any western front port, the South Africa box or the Pacific U.S. box.
+
+ the Pacific U.S. box and the Australia box, the Atlantic U.S. box, Dutch Harbor, Pearl Harbor, Papeete or any port constructed in the Hawaiian or Society Islands.
+
+ Western Allied naval units that change base between theaters are inverted ( 21.224 ).
+ 
+ C. SEA TRANSPORT: 
+ 
+ Sea transport from the Atlantic U.S. box must terminate in a western front port ( 21.433A ).
+ Sea transport from the Pacific U.S. box must terminate in Dutch Harbor, the Hawaiian Islands, or the Society Islands ( 21.433B ).
+ Two destroyer factors are required for each ground or air factor sea transported from the U.S. boxes through the Atlantic and Pacific Oceans onto the mapboard. In addition, one transport from the SW box through which the sea transport passes is required for every five ground or air factors sea transported through the Atlantic or Pacific SW boxes.
+ Sea transport between the U.S. boxes and other destinations is prohibited.
+ 
+ D. SEABORNE INVASIONS: 
+ 
+ Ground units in the Atlantic U.S. box may conduct seaborne invasions against any eligible western front hex or Gibraltar. No other invasions are permitted.
+ Ground units in the Pacific U.S. box may conduct seaborne invasions against Dutch Harbor, the Hawaiian Islands (Hawaii, Kauai, Maui, Necker, Oahu) or the Society Islands (Bora Bora, Tahiti). No other invasions are permitted.
+ Two destroyer factors are required for each ground factor conducting a seaborne invasion from a U.S. box through the Atlantic and Pacific Oceans, plus an additional destroyer for each ground factor if the invasion hex is occupied by an enemy ground unit. In addition, one transport from the SW box through which the seaborne invasion passes is required for every five invading ground factors.
+ 
+ E. NR OF NAVAL UNITS: Naval units that NR between either U.S. box and the mapboard must start in, end in, or pass through one of the following destinations:
+
+ a western front port or the South Africa box ( 28.751D , 28.752D ).
+
+ Dutch Harbor, the Hawaiian Islands, the Society Islands or the Australia box ( 28.751D , 28.752D ).
+
+ Naval units that NR from a U.S. box onto the mapboard may continue their NR to any eligible destination, subject to the requirement to touch a port at least once every 20 (Europe) or 10 (Pacific) hexes ( 21.3612 ).
+ 
+ F. SEA ESCORT: 
+
+ One transport is required for every five ground or air factors, or for every five BRPs, NRed between a U.S. box and the mapboard. No destroyers are required for sea escort.
+
+ NRs to and from U.S. boxes may be protected by naval units in the originating location and by naval units in the SW box through which the NR passes.
+
+ Sea escort is allowed between either U.S. box and:
+
+ a western front port or the South Africa box ( 28.751 ).
+
+ Dutch Harbor, the Hawaiian Islands, the Society Islands or the Australia box ( 28.752 ).
+
+ G. INTERCEPTION: Naval interception from the U.S. boxes is prohibited.
+
+ H. SEA SUPPLY: Each sea supply line traced from a U.S. box requires one transport from the SW box through which the sea supply line is traced ( 30.331C ).
+
+ 5.3 SOUTH AFRICA BOX: 
+
+ 5.31 CONCEPT: The South Africa box represents South Africa and the adjacent British colonies. 
+
+ 5.32 DISTANCE FROM THE MAPBOARD: The distance of the South Africa box from the European and Pacific mapboard does not affect play. Naval units may not be displaced to the South Africa box.
+
+ 5.33 CONTROL: The South Africa box is permanently controlled by the Western Allies. Axis and Japanese units may never enter the South Africa box.
+
+ 5.34 BRP VALUE: The South Africa box has a value of 10 BRPs. 
+
+ 5.35 SUPPLY AND OIL: 
+
+ A. SUPPLY: The South Africa box is an unlimited Western Allied supply source.
+
+ B. OIL: The South Africa box does not produce oil. The South African oil reserve has a capacity of three oil counters. For the oil status of units supplied from the South Africa box, see 33.533 .
+
+ 5.36 UNIT CONSTRUCTION: The South African 3-4 and 1-3 infantry units may only be built in the South Africa box ( 27.472 ).
+
+ 5.37 GROUND AND AIR UNITS: 
+
+ A. MOVEMENT: Ground and air units may not move or stage into or out of the South Africa box during the movement phase (EXCEPTION: Sea transport through the Indian Ocean).
+
+ B. COMBAT: Ground and air combat cannot occur in the South Africa box. 
+
+ C. REDEPLOYMENT: Ground and air units may only enter or leave the South Africa box during the redeployment phase by NR (EXCEPTION: SR to and from Ethiopia - 88.422C ).
+
+ 5.38 NAVAL ACTIVITIES: 
+
+ A. MECHANICS: The path of naval activities from the South Africa box is traced onto the European mapboard to the western front through any of hexes A23 to EE1 along the western edge of the European mapboard, or to Suez through hexes NN30 or NN31 or to Basra or Abadan through hexes NN41, NN42 or NN43, on the southern edge of the European mapboard.
+
+ B. BASE CHANGES: 
+ 
+ Western Allied naval units may change base between the South Africa box and any western front port, Suez, Basra and Abadan, and the Atlantic U.S., India and Australia boxes.
+
+ Western Allied naval units that change base between theaters are inverted ( 21.224 ).
+ 
+ C. SEA TRANSPORT: 
+ 
+ Sea transport is permitted through the Indian Ocean between the South Africa box and Suez, Basra or Abadan.
+ Two destroyer factors are required for each ground or air factor sea transported through the Indian Ocean to or from the South Africa box. In addition, one Indian Ocean transport is required for every five ground or air factors sea transported through the Indian Ocean.
+ Sea transport to or from the South Africa box to or from other ports, through the Atlantic Ocean, or to and from Ethiopia, the Australia box or the India box through the Indian Ocean is prohibited.
+ 
+ D. SEABORNE INVASIONS: Seaborne invasions to or from the South Africa box are prohibited.
+
+ E. NRs AND SEA ESCORT: 
+
+ One Indian Ocean transport is required for every five ground or air factors, or for every five BRPs, NRed between the South Africa box and the India, Australia or Ethiopia boxes or Suez, Basra or Abadan. No destroyers are required to sea escort such NRs. NRs to and from the South Africa box through the Indian Ocean may be protected by naval units in the originating location and by naval units in the Indian Ocean SW box.
+
+ One Atlantic transport is required for every five ground or air factors, every five BRPs, and each oil counter NRed between the European mapboard or the Atlantic U.S. box and the South Africa box. No destroyers are required to sea escort such NRs. NRs to and from the South Africa box through the Atlantic may be protected by naval units in the originating location and by naval units in the Atlantic SW box.
+
+ Naval units in the South Africa box may NR to any western front port, Suez, Basra and Abadan, and the U.S., India and Australia boxes.
+
+ Naval units that NR from the South Africa box to another mapboard box must end the redeployment phase in that mapboard box ( 28.74A ).
+ 
+ F. INTERCEPTION: Naval interception from the South Africa box is prohibited. Naval units in the South Africa box may engage raiders in the Indian Ocean, but not in the Atlantic Ocean.
+
+ G. SEA SUPPLY: Each sea supply line traced from the South Africa box to Suez, Basra or Abadan requires one Indian Ocean transport ( 30.331C ).
+
+ 5.4 INDIA BOX: 
+
+ 5.41 CONCEPT: The India box represents that part of India which does not appear on the board. 
+
+ 5.42 DISTANCE FROM THE MAPBOARD: 
+
+ A. The India box is adjacent to the India hexes along the western edge of the Pacific mapboard.
+
+ B. The ports in the India box are eight hexes from hex CC2 on the western edge of the Pacific mapboard.
+
+ 5.43 CONTROL: The India box is controlled by the Western Allies unless India surrenders ( 72.5 ). Japanese units may never enter the India box (EXCEPTION: Strategic bombing).
+
+ 5.44 BRP VALUE: 
+
+ A. The India box has a value of 10 BRPs. The Indian BRPs are included in the British base and contribute to the British construction limit.
+
+ B. For each Japanese and Indian National Army ground factor adjacent to the India box in excess of the number of Western Allied ground factors in the India box at the end of the Japanese combat phase, Britain loses one BRP, up to a maximum of the BRP value of the India box per turn, unless India has surrendered. Indian partisans are not counted.
+
+ 5.45 SUPPLY AND OIL: 
+
+ A. SUPPLY: The India box is an unlimited Western Allied supply source unless India has surrendered.
+
+ B. OIL: The Indian oil reserve has a capacity of three oil counters. For the oil status of units supplied from the India box, see 33.4715C .
+
+ 5.46 UNIT CONSTRUCTION: Indian units may be built in the India box ( 27.474 , 72.16 ). For limits on and costs of Indian production, see 72.12 . For the effect of Japanese bombing of the India box, see 72.321 . For the effect of Japanese units adjacent to the India box, see 72.42 .
+
+ 5.47 GROUND AND AIR UNITS: 
+
+ A. MOVEMENT: 
+ 
+ Western Allied ground units may move into the India box from an Indian hex south of the Himalayas adjacent to the western edge of the Pacific mapboard.
+ Western Allied ground units may move out of the India box into an Indian hex south of the Himalayas adjacent to the western edge of the Pacific mapboard, provided this does not result in there being fewer ground factors in the India box than there are Japanese ground factors adjacent to the India box along the western edge of the Pacific mapboard at the end of the movement phase.
+ Air units may stage up to six hexes from an Indian hex into the India box, or stage up to six hexes from the India box into an eligible Indian hex. Staging between the India box and hexes outside India, including China and the Andaman Islands (Z9), is not permitted.
+ 
+ B. COMBAT: 
+
+ Ground attacks from the India box onto the Pacific mapboard, or from the Pacific mapboard into the India box, are prohibited.
+ For attrition combat purposes, the India box is considered to be part of each Indian attrition zone that touches the Indian map edge. Japanese and Indian National Army ground units adjacent to the India box may attrition, and be attritioned by, Western Allied ground units in the India box. Hex results achieved in attrition combat solely against the India box have no effect, nor can Western Allied ground units capture hexes by attrition advance from the India box.
+ Western Allied armor units may enter the India box by exploitation movement from an Indian hex off the western edge of the Pacific mapboard.
+ Air combat may occur in the India box only as a result of Japanese strategic bombing of the India box.
+ 
+ C. REDEPLOYMENT: 
+
+ Western Allied ground and air units may enter the India box by TR or SR off the western edge of the Pacific mapboard, or by NR from the South Africa, Australia or Ethiopia boxes, Suez, Basra or Abadan, or through hex CC2.
+ Western Allied ground and air units which begin their turn in the India box, enter the India box during the movement or combat phases, or are constructed in the India box, may TR, SR or NR onto the Pacific mapboard, provided this does not result in there being fewer ground factors in the India box than there are Japanese ground factors adjacent to the India box along the western edge of the Pacific mapboard at the end of the redeployment phase.
+ Western Allied ground and air units which redeploy into the India box must end the redeployment phase in the India box.
+ 
+ 5.48 NAVAL ACTIVITIES: 
+
+ A. MECHANICS: The path of naval activities between the India box and the Pacific mapboard is traced through hex CC2, on the western edge of the Pacific mapboard. CC2 is considered to be eight off-board hexes from the ports in which naval units base while in the India box.
+
+ B. BASE CHANGES: 
+ 
+ Western Allied naval units may change base between the India box and the South Africa and Australia boxes, Suez, Basra, Abadan and Pacific ports accessible through CC2.
+
+ Western Allied naval units that change base between theaters are inverted ( 21.224 ).
+ 
+ C. SEA TRANSPORT: 
+ 
+ Sea transport is permitted through the Indian Ocean between the India box and Suez, Basra or Abadan or the Pacific mapboard.
+ Two destroyer factors are required for each ground or air factor sea transported through the Indian Ocean to or from the India box. In addition, one Indian Ocean transport is required for every five ground or air factors sea transported through the Indian Ocean.
+ Sea transport between the India box and the Australia and South Africa boxes is prohibited.
+ 
+ D. SEABORNE INVASIONS: Two destroyer factors are required for each ground factor conducting a seaborne invasion from the India box onto the Pacific mapboard, plus an additional destroyer for each ground factor if the invasion hex is occupied by an enemy ground unit. In addition, one transport from the Indian Ocean SW box is required for every five invading ground factors. Seaborne invasions from the Indian box onto the European mapboard or into the South Africa or Australia boxes are prohibited.
+
+ E. NRs AND SEA ESCORT: 
+
+ One Indian Ocean transport is required for every five ground or air factors, every five BRPs, and each oil counter NRed between the India box and the South Africa box, the Australia box, Ethiopia, or Suez, Basra, Abadan, Colombo, Trincomalee, Madras, Calcutta, Rangoon or Singapore. No destroyers are required to sea escort such NRs. NRs to and from the India box may be protected by naval units in the originating location and by naval units in the Indian Ocean SW box.
+
+ Naval units in the India box may NR to the South Africa box, the Australia box, Suez, Basra or Abadan, or onto the Pacific mapboard.
+
+ Naval units that NR from the India box to another mapboard box must end the redeployment phase in that mapboard box ( 28.74A ).
+ 
+ F. INTERCEPTION: Naval interception from the India box onto the Pacific mapboard is conducted normally. Naval units in the India box may engage raiders in the Indian Ocean.
+
+ G. SEA SUPPLY: Each sea supply line traced from the India box through hex CC2 onto the Pacific mapboard requires one Indian Ocean transport ( 30.331C ).
+
+ H. DISPLACED NAVAL UNITS: Naval units displaced from Suez, Basra or Abadan may go to the India box.
+
+ 5.5 AUSTRALIA BOX: 
+
+ 5.51 CONCEPT: The Australia box represents that part of Australia which does not appear on the board. 
+
+ 5.52 DISTANCE FROM THE MAPBOARD: 
+
+ A. The Australia box is adjacent to the Australia hexes along the southern edge of the Pacific mapboard.
+
+ B. The ports in the Australia box are eight hexes from hexes NN15 and NN24 on the southern edge of the Pacific mapboard.
+
+ C. Noumea (in New Caledonia) is considered to be ten hexes from the Australia box. 
+
+ 5.53 CONTROL: The Australia box is controlled by the Western Allies unless Australia surrenders ( 71.5 ). Japanese units may never enter the Australia box (EXCEPTION: Strategic bombing).
+
+ 5.54 BRP VALUE: The Australia box has a value of 10 BRPs. For each Japanese ground factor adjacent to the Australia box in excess of the number of Western Allied ground factors in the Australia box at the end of the Japanese combat phase, Britain loses one BRP, up to a maximum of 10 BRPs per turn, unless Australia has surrendered.
+
+ 5.55 SUPPLY AND OIL: 
+
+ A. SUPPLY: The Australia box is an unlimited Western Allied supply source unless Australia has surrendered.
+
+ B. OIL: The Australian oil reserve has a capacity of three oil counters. For the oil status of units supplied from the Australia box, see 33.4715D .
+
+ 5.56 UNIT CONSTRUCTION: Australian units may be built in the Australia box ( 27.473 , 71.15 ). For limits on and costs of Australian production, see 71.12 . For the effect of Japanese bombing of the Australia box, see 71.321 . For the effect of Japanese units adjacent to the Australia box, see 71.42 .
+
+ 5.57 GROUND AND AIR UNITS: 
+
+ A. MOVEMENT: 
+
+ Western Allied ground units may move into the Australia box from a non-outback Australian hex adjacent to the southern edge of the Pacific mapboard.
+
+ Western Allied ground units may move out of the Australia box into a non-outback Australian hex adjacent to the southern edge of the Pacific mapboard, provided this does not result in there being fewer ground factors in the Australia box than there are Japanese ground factors adjacent to the Australia box along the southern edge of the Pacific mapboard at the end of the movement phase.
+
+ Air units may stage from an Australian hex off the southern edge of the Pacific mapboard into the Australia box, or stage from the Australia box into an eligible Australian hex. Staging between the Australia box and hexes outside Australia, including Port Moresby, is not permitted.
+
+ B. COMBAT: 
+
+ Ground attacks from the Australia box onto the Pacific mapboard, or from the Pacific mapboard into the Australia box, are prohibited.
+
+ For attrition combat purposes, the Australia box is considered to be part of each Australian attrition zone that touches the Australian map edge across a non-outback hexside. Japanese ground units adjacent to the Australia box may attrition, and be attritioned by, Western Allied ground units in the Australia box. Hex results achieved in attrition combat solely against the Australia box have no effect, nor can Western Allied ground units capture hexes by attrition advance from the Australia box.
+
+ Western Allied armor units may enter the Australia box by exploitation movement from an Australian hex off the southern edge of the Pacific mapboard.
+
+ Air combat may occur in the Australia box only as a result of Japanese strategic bombing of the Australia box.
+
+ C. REDEPLOYMENT: 
+
+ Western Allied ground and air units may enter the Australia box by TR or SR off the southern edge of the Pacific mapboard, or by NR from the Pacific U.S. box, the South Africa box, the India box, off the southern edge of the Pacific mapboard through hexes NN24 (Townsville) or NN31 (Noumea), or from Suez, Basra or Abadan.
+
+ Western Allied ground and air units which begin their turn in the Australia box, enter the Australia box during the movement or combat phases, or are constructed in the Australia box, may TR, SR or NR onto the Pacific mapboard, provided this does not result in there being fewer ground factors in the Australia box than there are Japanese ground factors adjacent to the Australia box along the southern edge of the Pacific mapboard at the end of the redeployment phase.
+
+ Western Allied ground and air units which redeploy into the Australia box must end the redeployment phase in the Australia box.
+
+ 5.58 NAVAL ACTIVITIES: 
+
+ A. MECHANICS: The path of naval activities between the Australia box and the Pacific mapboard is traced through one of hexes NN15, NN24 (Townsville) or NN31 (Noumea), on the southern edge of the Pacific mapboard. NN15, NN24 (Townsville) are considered to be eight off-board hexes, and NN31 (Noumea) ten off-board hexes, from the ports in which naval units base while in the Australia box. 
+
+ B. BASE CHANGES: 
+ 
+ Western Allied naval units may change base between the Australia box and any Pacific mapboard hexes accessible through hexes NN15, NN24 and NN31, Suez, Basra and Abadan, and the Pacific U.S., India and South Africa boxes.
+
+ Western Allied naval units that change base between theaters are inverted ( 21.224 ).
+ 
+ C. SEA TRANSPORT: 
+ 
+ Sea transport is permitted through the Indian Ocean between the Australia box and Suez, Basra or Abadan or the Pacific mapboard.
+ Two destroyer factors are required for each ground or air factor sea transported to or from the Australia box. In addition, one Indian Ocean transport is required for every five ground or air factors sea transported to or from Suez, Basra, Abadan, and one transport from the Pacific SW box is required for every five ground or air factors sea transported to or from the Pacific mapboard.
+ Sea transport between the Australia box and the Pacific U.S., India and South Africa boxes is prohibited.
+ 
+ D. SEABORNE INVASIONS: Two destroyer factors are required for each ground factor conducting a seaborne invasion from the Australia box onto the Pacific mapboard, plus an additional destroyer for each ground factor if the invasion hex is occupied by an enemy ground unit. In addition, one transport from the Pacific SW box is required for every five invading ground factors. Seaborne invasions from the Australia box into the Pacific U.S., South Africa and India boxes are prohibited.
+
+ E. NRs AND SEA ESCORT: 
+
+ One Indian Ocean transport is required for every five ground or air factors, every five BRPs, and each oil counter NRed between the Australia box and the South Africa box, the India box, Ethiopia, or Suez, Basra or Abadan. No destroyers are required to sea escort such NRs. Such NRs may be protected by naval units in the originating location and by naval units in the Indian Ocean SW box.
+
+ One Pacific transport is required for every five ground or air factors, every five BRPs, and each oil counter NRed between the Australia box and the Pacific U.S. box, Townsville, Port Moresby, Lae, Rabaul, Noumea, Suva, Pago Pago, or any port constructed in the Solomon, New Hebrides, Fiji or Ellice Islands. No destroyers are required to sea escort such NRs. Such NRs may be protected by naval units in the originating location and by naval units in the Pacific SW box.
+
+ Naval units in the Australia box may NR to Suez, Basra or Abadan, and the U.S., India and South Africa boxes, or onto the Pacific mapboard.
+ Naval units that NR from the Australia box to another mapboard box must end the redeployment phase in that mapboard box ( 28.74A ).
+ 
+ F. INTERCEPTION: Naval interception from the Australia box is conducted normally.
+
+ G. SEA SUPPLY: Each sea supply line traced from the Australia box onto the mapboard through one of hexes NN24 (Townsville) or NN31 (Noumea) requires one Pacific transport ( 30.331C ).
+
+ 5.6 ETHIOPIA BOX: 
+
+ 5.61 CONCEPT: The Ethiopia box represents the Italian colony of Ethiopia. 
+
+ 5.62 DISTANCE FROM THE MAPBOARD: The Ethiopia box is adjacent to Egyptian hexes NN27-NN30 on the southern edge of the European mapboard.
+
+ 5.63 CONTROL: The Ethiopia box is controlled by Italy at the start of the game, but may be conquered by the Western Allies ( 88.43 ).
+
+ 5.64 BRP VALUE: The Ethiopia box has no BRP value.
+
+ 5.65 SUPPLY AND OIL: 
+
+ A. SUPPLY: All units in Ethiopia are automatically in unlimited supply.
+
+ B. OIL: Units in Ethiopia are immune from oil effects.
+
+ 5.66 UNIT CONSTRUCTION: Unit construction in the Ethiopia box is prohibited.
+
+ 5.67 GROUND UNITS: 
+
+ A. MOVEMENT: Ground units may not move into or out of the Ethiopia box during the movement phase.
+
+ B. COMBAT: Ground combat cannot occur in the Ethiopia box. 
+
+ C. REDEPLOYMENT: Ground units may only enter and leave the Ethiopia box during the redeployment phase, as set out in 88.42 .
+
+ 5.68 NAVAL ACTIVITIES: Naval activities from the Ethiopia box are prohibited, although control of Ethiopia is required for the Axis to conduct naval operations from Suez, should the Axis capture it ( 88.37B , C ). 
+
+ 5.7 URALS BOX: 
+
+ 5.71 CONCEPT: The Urals box represents that part of Russia which does not appear on either mapboard. 
+
+ 5.72 DISTANCE FROM THE MAPBOARD: 
+
+ A. EUROPE: The Urals box is adjacent to hexes A62-Z53 in Russia on the eastern edge of the European mapboard.
+
+ B. PACIFIC: The Urals box is adjacent to hexes A23-L15 on the western edge of the Pacific mapboard.
+
+ 5.73 CONTROL: The Urals box is permanently controlled by Russia. Axis and Japanese units may never enter the Urals box.
+
+ 5.74 BRP VALUE: The Urals box has a BRP value equivalent to the Russian BRP base, minus 20 BRPs for Vladivostok and Irkutsk. For each Axis and Japanese ground factor adjacent to the Urals box in excess of the number of Russian ground factors in the Urals box at the end of the Axis combat phase, Russia loses one BRP, provided Russia is at war with the European Axis or Japan, as the case may be.
+
+ 5.75 SUPPLY AND OIL: 
+
+ A. SUPPLY: The Urals box is an unlimited Russian supply source.
+
+ B. OIL: The Urals box has an oil production of one counter per turn and a reserve capacity of one oil counter.
+
+ 5.76 UNIT CONSTRUCTION: Russian units may be constructed in the Urals box.
+
+ 5.77 GROUND AND AIR UNITS: 
+
+ A. MOVEMENT: 
+
+ Russian ground units may move into the Urals box from adjacent European or Pacific mapboard hexes.
+
+ Russian ground units may move out of the Urals box into an adjacent European or Pacific mapboard hex, provided this does not result in there being fewer ground factors in the Urals box than there are Axis or Japanese ground factors adjacent to the Urals box at the end of the movement phase.
+
+ Russian air units may stage from the mapboard into the Urals box, or stage from the Urals box into an eligible hex.
+
+ Russia may not move ground or air units from the Urals box onto the Pacific mapboard unless:
+ 
+ Japan has declared war on Russia; or
+ Russia has declared war on Japan or Germany, or Germany has declared war on Russia; and:
+ 
+ Germany has surrendered; or
+ If Germany has not surrendered, Russia controls all the hexes in Russia, eastern Poland and the Baltic States, whether or not Russia is at war with Germany. German control of Saare, the one-hex island off the coast of Estonia, does not prevent the movement of Russian ground or air units from the Urals box onto the Pacific mapboard.
+
+ B. COMBAT: 
+
+ Ground attacks from the Urals box onto the European and Pacific mapboards, or from the European and Pacific mapboards into the Urals box, are prohibited.
+
+ For attrition combat purposes, the Urals box is considered to be part of each European and Pacific attrition zone that touches the Urals box. Axis and Japanese ground units adjacent to the Urals box may attrition, and be attritioned by, Russian ground units in the Urals box. Hex results achieved in attrition combat solely against the Urals box have no effect, nor can Russian ground units capture hexes by attrition advance from the Urals box.
+
+ Russian armor units may enter the Urals box by exploitation movement from adjacent European or Pacific mapboard hexes.
+
+ Air combat may occur in the Urals box only as a result of Axis or Japanese strategic bombing of the Urals box.
+
+ C. REDEPLOYMENT: 
+
+ Russian ground and air units may enter the Urals box by TR or SR from adjacent European or Pacific mapboard hexes.
+
+ Russian ground and air units which begin their turn in the Urals box, enter the Urals box during the movement or combat phases, or are constructed in the Urals box, may TR or SR onto the European or Pacific mapboards, provided this does not result in there being fewer ground factors in the Urals box than there are Axis or Japanese ground factors adjacent to the Urals box at the end of the redeployment phase.
+ Russian ground and air units may SR between the European and Pacific mapboards without stopping in the Urals box.
+
+ Russia may not TR or SR ground or air units onto the Pacific mapboard unless:
+ 
+ Japan has declared war on Russia; or
+ Russia has declared war on Japan or Germany, or Germany has declared war on Russia; and:
+ 
+ Germany has surrendered; or
+ If Germany has not surrendered, Russia controls all the hexes in Russia, eastern Poland and the Baltic States, whether or not Russia is at war with Germany. German control of Saare, the one-hex island off the coast of Estonia, does not prevent the redeployment of Russian ground or air units from the Urals box onto the Pacific mapboard.
+
+ 5.78 NAVAL ACTIVITIES: Naval activities from the Urals box are prohibited.
+
+ 5.8 MURMANSK BOX: 
+
+ 5.81 CONCEPT: The Murmansk box is used only to resolve Murmansk convoy battles. After resolving a Murmansk convoy battle, all air and naval units must leave the Murmansk box.
+
+ 5.82 GERMAN AIR AND NAVAL UNITS: German air and naval units based in Bergen and Scapa Flow may enter the Murmansk box to oppose Murmansk convoys without risk of Allied air attack or naval counter-interception.
+
+ 5.83 WESTERN ALLIED NAVAL UNITS: Western Allied naval units may enter the Murmansk box only as part of a Murmansk convoy.
+
+ 5.9 SW BOXES: 
+
+ 5.91 CONCEPT: The three SW boxes represent both the shipping lanes in the Atlantic, Pacific and Indian Oceans and the strategic bombing campaigns in Europe and Asia. Each SW box abstractly represents both on-map and off-map regions. Naval units generally enter and exit an SW box by sailing across the edge of one of mapboards (5.932, 25.33). However, when naval units from an SW box participate in a naval activity which begins in an on-board port (25.35), those naval units are presumed to already be stationed in the portion of their SW box which overlaps that on-board port. Upon reaching the destination hex of the naval activity, naval units from the SW box have the option of immediately returning to the SW box without further risk of air attack or naval interception, or of accompanying other naval units back to port, where they automatically re-enter the SW box.
+
+ A. THE ATLANTIC SW BOX: Located in the upper left corner of the European mapboard.
+
+ B. THE PACIFIC SW BOX: Located in the upper right corner of the Pacific mapboard.
+
+ C. THE INDIAN OCEAN SW BOX: Located in the lower right corner of the European mapboard.
+
+ 5.92 SUBDIVISION OF SW BOXES: 
+
+ A. ATLANTIC AND PACIFIC SW BOXES: The Atlantic and Pacific SW boxes are each divided into three sections :
+
+ The "Western" section of the Atlantic SW box and the "Pacific" section of the Pacific SW box represent the Western Allied shipping lanes in the Atlantic Ocean and the Western Allied and Japanese shipping lanes in the Pacific Ocean, respectively; as well as the airspace over those fronts. 
+
+ The other sections of the Atlantic and Pacific SW boxes represent the airspace over those fronts. 
+
+ B. INDIAN OCEAN SW BOX: The Indian Ocean SW box contains one section for naval activities, representing the Western Allied shipping lanes in the Indian Ocean.
+
+ 5.93 NAVAL ACTIVITIES IN SW BOXES: 
+
+ 5.931 UNITS: Transports, ASW, submarines and naval units may be placed in the naval activity section of the SW box:
+
+ A. TRANSPORTS: Transports ( 20.6 ) may be used to carry oil, sea supply, ground and air units, and BRP grants between mapboard areas and mapboard boxes ( 20.64 ).
+
+ B. ASW: ASW ( 20.8 ) protect transports from SW attacks by enemy submarines ( 25 ).
+
+ C. SUBMARINES: Submarines ( 20.7 ) may conduct SW against enemy transports in an SW box ( 25 ).
+
+ D. NAVAL UNITS: Naval units in an SW box ( 25.3 ) protect transports and other naval activities from attacks by enemy air and naval units, defend against enemy raiders ( 21.53 ) and may provide shore bombardment or conduct fast carrier missions in conjunction with seaborne invasions originating solely from the U.S., Australia or India boxes (Western Allied naval units only) ( 21.523 , 21.553 ).
+
+ E. RAIDERS: Raiders may enter an SW box during the owning player's combat phase and attempt to attack the defender's transports ( 21.53 ).
+
+ 5.932 DISTANCE FROM THE MAPBOARDS: 
+
+ A. THE ATLANTIC SW BOX: The Atlantic SW box is adjacent to the western edge of the European mapboard, through hexes A23 to EE1.
+
+ B. THE PACIFIC SW BOX: The Pacific SW box is adjacent to the eastern edge of the Pacific mapboard, through hexes I62 to KK48, and is eight hexes from the southern edge of the Pacific mapboard, through hexes NN24 to NN45.
+
+ The portion of the Pacific SW box representing Western Allied shipping lanes is considered to be adjacent to the eastern edge of the Pacific mapboard, through hexes I62 to KK48, and is eight hexes from the southern edge of the Pacific mapboard, through hexes NN24 to NN45. British and American naval units deployed to the Pacific SW box must be based in Pearl Harbor, Tahiti or the Pacific U.S. or Australia boxes ( 25.31B ), and must return to one of these locations when leaving the Pacific SW box. 
+
+ The portion of the Pacific SW box representing Japanese shipping lanes is considered to be adjacent to ports in Japan and Truk. Japanese naval units deployed to the Pacific SW box must be based in a port in Japan or in Truk, must return to one of these locations when leaving the Pacific SW box ( 25.31B ), and may be intercepted in their destination port hex as they do so. 
+
+ C. THE INDIAN OCEAN SW BOX: The Indian Ocean SW box is eight hexes from the western edge of the Pacific mapboard, through hex CC2. 
+
+ 5.933 WHEN UNITS IN SW BOXES VISIBLE: All SW and naval units are fully visible to both sides while in an SW box (EXCEPTION: Naval forces concealed by TF markers).
+
+ 5.934 ENTERING AND LEAVING SW BOXES: 
+
+ A. TRANSPORTS, ASW AND SUBMARINES: Transports, ASW and submarines may be transferred into or out of an SW box by changing base or NRing in the owning player's turn ( 25.31 ), including the player turn in which they are constructed ( 28.82 ) (EXCEPTION: Submarines may not enter or leave an SW box during the movement phase - 25.12 ). Transports, ASW and submarines may be transferred from one SW box to another during the redeployment phase ( 5.935 , 24.52 ).
+
+ B. NAVAL UNITS: Naval units may enter or leave an SW box during the movement and redeployment phases.
+ 
+ Naval units which withdraw from an SW box in the movement phase are inverted for the remainder of their player turn and may be subsequently uninverted in accordance with 21.7 ; naval units which withdraw from an SW box in the redeployment phase are inverted for the remainder of their player turn and for the next opposing player turn ( 25.372 ) and may be subsequently uninverted in accordance with 21.7 .
+
+ Naval units which enter the Indian Ocean SW box in the movement phase may only be used in the theater in which they started their turn.
+ 
+ 5.935 TRANSFERS OF UNITS BETWEEN SW BOXES: Both SW units (submarines, ASW, transports, strategic bombers and interceptors) and naval units may be transferred between SW boxes during the redeployment phase, subject only to the normal restrictions applying to the operation of the units in question in the SW boxes. Units transferred between SW boxes are not inverted and may be used in their new SW box in the next player turn, regardless of their use in the SW box from which they were redeployed. All three SW boxes are connected and transfers between them are not subject to any delay and may not be intercepted (EXCEPTION: German submarines may enter the Indian Ocean SW box only from a Mediterranean port through the Suez canal - 25.13A ).
+
+ 5.94 AIR ACTIVITIES IN SW BOXES: 
+
+ 5.941 UNITS: Only strategic bombers and interceptors may be deployed to the air activity sections of an SW box ( 26 ).
+
+ 5.942 ELIGIBLE SW BOXES: Strategic bombers and interceptors may be deployed only to the Atlantic and Pacific SW boxes.
+
+ 5.943 ENTERING AND LEAVING SW BOXES: 
+
+ A. Upon construction, strategic bombers and interceptors may be placed on any front in the relevant SW box, provided the owning alliance faction controls an operational air base on that front ( 26.22 ).
+
+ B. After initial placement, strategic bombers and interceptors may deploy from one front to another ( 26.21 ) within an SW box.
+
+ C. Strategic bombers and interceptors may be transferred from one eligible SW box to the other, and may be used in the owning player's turn following their transfer.
+
+ 5.944 EMPLOYMENT: 
+
+ A. STRATEGIC BOMBERS: Strategic bombers may bomb any eligible target within range of an operational air base on their front ( 17.72 ).
+
+ B. INTERCEPTORS: Interceptors may defend any eligible target on their front ( 26.443 ) (EXCEPTION: Russian and Western Allied interceptors may not defend each other's hexes).

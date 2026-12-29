@@ -1,0 +1,17 @@
+# Local diagnostics and browser test output
+/tmp/
+/_diag*.js
+/_probe_*.js
+*.log
+
+# Local runtime files and credentials
+node_modules/
+__pycache__/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key

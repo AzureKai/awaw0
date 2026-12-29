@@ -1,0 +1,133 @@
+Combat Results Table 
+
+ Combat Results Table - 15.6 
+
+ 1:4 
+
+ 1:3 
+
+ 1:2 
+
+ 1:1 
+
+ 2:1 
+
+ 3:1 
+
+ 4:1 
+
+ 5:1 
+
+ 1 
+
+ A
+
+ A
+
+ A
+
+ A
+
+ a
+
+ Ex
+
+ Ex-1
+
+ Ex-2
+
+ 2 
+
+ A
+
+ A
+
+ A
+
+ a
+
+ Ex
+
+ Ex-1
+
+ Ex-2
+
+ d
+
+ 3 
+
+ A
+
+ A
+
+ a
+
+ Ex
+
+ Ex-1
+
+ Ex-2
+
+ d
+
+ D
+
+ 4 
+
+ A
+
+ A
+
+ Ex
+
+ Ex-1
+
+ Ex-2
+
+ d
+
+ D
+
+ D
+
+ 5 
+
+ A
+
+ Ex
+
+ Ex
+
+ Ex-2
+
+ d
+
+ D
+
+ D
+
+ D
+
+ 6 
+
+ Ex
+
+ Ex
+
+ Ex
+
+ d
+
+ D
+
+ D
+
+ D
+
+ D
+
+ Modifier 
+
+ +1 
+
+ For each previous round of combat

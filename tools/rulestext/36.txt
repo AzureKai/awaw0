@@ -1,0 +1,211 @@
+Rule 36. MOBILIZATION
+
+ 36. MOBILIZATION 
+ 36.1 TIMING 
+
+ 36.2 ECONOMIC EFFECTS 
+
+ 36.3 FORCE POOLS 
+
+ 36.1 TIMING: 
+
+ 36.11 TIMING: 
+Mobilizations, which represent the conversion of civilian or idle factories to military production, occur at the start of the mobilizing major power's player turn and have the economic and military effects set out below. The number of mobilizations permitted depends on Gathering Storm and Storm Over Asia factory conversions and other developments. Each major power may mobilize no more than once each turn (EXCEPTION: The United States - 36.11D ).
+
+ A. GERMANY, ITALY, BRITAIN, FRANCE: 
+Each civilian or idle factory, at the rate of one per turn.
+
+In classic A World at War , Germany and France start the game fully mobilized, Italy and Britain each mobilize once in Fall 1939.
+
+ B. RUSSIA: 
+
+ Russia mobilizes any remaining idle factories starting in the first turn of A World at War , at the rate of one idle factory per turn ( Gathering Storm transition rule 9.41A).
+ Russia mobilizes its first civilian factory when the RGT level reaches 10, independent of its idle factory mobilization ( Gathering Storm transition rule 9.41A). If the RGT level reaches 10 due to events that occur during the Allied player turn, such as a French surrender, the Russian mobilization is considered to have occurred at the start of the Russian player turn.
+ 
+In classic A World at War , Russia mobilizes the first of its five mobilizations when the RGT level reaches 10.
+
+ The second Russian mobilization occurs two turns after the first Russian mobilization.
+ The third Russian mobilization occurs two turns after the second Russian mobilization.
+ The fourth Russian mobilization occurs in the turn immediately after the third Russian mobilization.
+ The fifth Russian mobilization occurs in the turn immediately after the fourth Russian mobilization.
+ If war breaks out between Russia and Germany or Japan, Russia mobilizes every turn.
+ 
+ C. JAPAN: 
+
+ Starting in the first turn of A World at War , Japan may mobilize one of its original four civilian factories, and any other idle or civilian factories not mobilized in Storm Over Asia , at the rate of one mobilization per turn. These mobilizations have no effect on USJT.
+ 
+In classic A World at War , Japan mobilizes the first of its four mobilizations in Fall 1939.
+
+ Japan's three additional mobilizations may occur no later than when the USJT level reaches 10, 20 and 30 or the corresponding American Pacific theater mobilizations occur in Winter 1940, Summer 1941 and Winter 1941, whichever is earlier ( 36.11D ).
+ If USJT increases from status modifiers trigger a Japanese mobilization in the turn Japan attacks the U.S., the USJT level increases by one prior to the Japanese declaration of war, with a possible additional increase if Japan uses the mobilization to increase its shipbuilding rate.
+ If a Japanese mobilization is triggered by a USJT increase or American mobilization during an Allied player turn, the Japanese mobilization is considered to have occurred during the preceding Japanese player turn.
+
+EXAMPLE: USJT reach 10 during the Allied Fall 1940 player turn. If Japan has not already triggered its second mobilization, it must do so during the Fall 1940 game turn. Japanese air units mobilized in Fall 1940 may be constructed in the Japanese Fall 1941 unit construction phase.
+
+ D. U.S.: The U.S. mobilizes independently in each theater, as set out below. The effective tension level for each theater is determined at the end of the Allied diplomatic phase, immediately after a die roll is made to determine the effective tension level for that turn ( 49.851A , 49.852A ):
+
+ In Europe:
+
+ The first American mobilization occurs when the effective USAT tension level reaches 10, or Summer 1940, whichever is earlier.
+
+ The second American mobilization occurs when the effective USAT tension level reaches 20, or Winter 1940, whichever is earlier.
+
+ The third American mobilization occurs when the effective USAT tension level reaches 30, or Summer 1941, whichever is earlier.
+
+ All subsequent American mobilizations occur every turn, until all 12 of American mobilizations are completed.
+
+ The U.S. mobilizes every turn, regardless of the USAT level, if war breaks out between the U.S. and Germany.
+
+ In the Pacific:
+
+ The first American mobilization occurs when the effective USJT tension level reaches 10, or Winter 1940, whichever is earlier.
+
+ The second American mobilization occurs when the effective USJT tension level reaches 20, or Summer 1941, whichever is earlier.
+
+ The third American mobilization occurs when the effective USJT tension level reaches 30, or Winter 1941, whichever is earlier.
+
+ All subsequent American mobilizations occur every turn, until all 12 of American mobilizations are completed.
+
+ The U.S. mobilizes every turn, regardless of the USJT level, if war breaks out between the U.S. and Japan.
+
+ American mobilization in one theater does not affect American mobilization in the other theater.
+
+ E. CHINA: 
+None.
+
+ 36.2 ECONOMIC EFFECTS: 
+
+ 36.21 BRP ADDITIONS: 
+Each mobilization results in BRP increases to the mobilizing major power's BRP base, construction limit and BRP level, as set out below. BRP additions from mobilization are not prorated. 
+
+ A. GERMANY, ITALY, JAPAN, BRITAIN, FRANCE: 
+10 BRPs per mobilization.
+
+ B. U.S.: 
+25 BRPs per mobilization.
+
+ C. RUSSIA: 
+Russia constructs an IC and adds the BRP value of the IC to its BRP level ( 37.62 ).
+
+ 36.3 FORCE POOLS: 
+
+ 36.31 FORCE POOL INCREASES: 
+Mobilization increases the force pool of the mobilizing major power. In the turn of mobilization, the mobilizing major power announces and records the types of units being mobilized and when they enter its force pool, then places the units in the appropriate location on the turn record track (EXCEPTIONS: Shipbuilding increases - 36.34 ; deferred force pool additions - 36.351 ). The size of force pool increases from mobilization is proportional to the mobilizing major power's growth rate:
+
+ A. GERMANY, JAPAN, RUSSIA, U.S.: 
+20 BRPs of units for each mobilization.
+
+ B. BRITAIN: 
+16 BRPs of units for each turn of mobilization.
+
+ C. FRANCE: 
+12 BRPs of units for each turn of mobilization.
+
+ D. ITALY: 
+8 BRPs of units for each turn of mobilization.
+
+ 36.32 ELIGIBLE UNITS: 
+Force pool increases from mobilization, even if deferred and combined with production, may only be used to generate the following types of units:
+
+ A. 
+Army air.
+
+ A major power may mobilize no more than five AAF in one turn (EXCEPTION: If the U.S. mobilizes in both theaters in the same turn, the U.S. may mobilize up to ten AAF in that turn).
+
+ Russia must mobilize at least one AAF each mobilization. 
+
+ B. 
+Naval air.
+
+ C. 
+Armor:
+
+ Italy, Britain and France may mobilize only one armor unit each mobilization. A Gathering Storm armor research result is not required to mobilize armor.
+
+In classic A World at War , Britain may mobilize both a 4-5 armor unit and a 2-5 armor unit in Fall 1939.
+
+ The U.S. may mobilize only one 5-6 armor unit each European theater mobilization. Pacific theater mobilizations may not be used to mobilize 5-6 armor units.
+
+ Russia must mobilize one 3-5 armor unit, 4-5 armor unit or 5-6 armor unit each mobilization. Russia must mobilize its eight 3-5 armor units before mobilizing 4-5 armor units or 5-6 armor units. The remaining units for each Russian mobilization must consist of infantry, additional armor or army air units, in whatever combination the Russian player wishes. Russia may not mobilize 5-6 armor units until it has completed its armor research ( Gathering Storm transition rules 4.72C, 6.51B).
+
+In classic A World at War , Russia has mobilized all its 3-5 armor units.
+
+ D. 
+Infantry.
+
+ E. 
+Mechanized infantry. Britain may mobilize only one 3-4 infantry unit.
+
+ F. 
+Transports. Transports may only be mobilized by the U.S, subject to the following restrictions:
+
+ Transports may only be mobilized once the U.S. is at war in a theater, including the turns in which war breaks out between the U.S. and Germany and the U.S. and Japan.
+
+ Each mobilized transport is equivalent to five BRPs of units.
+
+ No more than one transport may be mobilized for each American mobilization.
+
+ A transport may not be mobilized in the same mobilization as two shipbuilding increases ( 36.341 ).
+
+ 36.33 PROHIBITED UNITS: 
+The force pools of units other than those listed in 36.32 , including submarines, ASW, strategic bombers, interceptors, air transports, specialized units, flak and partisans, may only be increased by the investment of RPs in production.
+
+ 36.34 SHIPBUILDING: 
+Subject to the restrictions in 36.341 , a mobilizing major power may increase its shipbuilding rate rather than its ground or air force pools. Each shipbuilding rate increase is equivalent to five BRPs of units.
+
+ 36.341 RESTRICTIONS: 
+Shipyard mobilization is subject to the following restrictions:
+
+ A. 
+Shipbuilding rates may not be increased more than once per turn, whether by mobilization or production ( 42.23E ) (EXCEPTIONS: The U.S. may increase its shipbuilding rate in each theater in the same turn; once the U.S. is at war in a theater, including the turns in which war breaks out between the U.S. and Germany and the U.S. and Japan, the U.S. may increase its shipbuilding twice per turn in that theater, whether by mobilization or production. The same mobilization may not generate a second shipbuilding increase if a transport is generated as part of that mobilization).
+
+ B. 
+American shipbuilding increases from mobilization must be assigned to the theater in which the mobilization occurs.
+
+ C. 
+American shipbuilding increases from production in a theater are prohibited until the U.S. is at war in that theater or U.S. tensions in that theater have reached 50.
+
+ D. 
+German, Italian and French mobilizations may not be used to increase shipbuilding. Britain may increase its shipbuilding rate once from mobilizations, provided it has not already done so in Gathering Storm .
+
+In classic A World at War , this prohibition applies only to the Italian and British Fall 1939 mobilizations.
+
+ E. 
+Counting the Japanese mobilizations that have occurred prior to the start of Storm Over Asia as its first three mobilizations:
+ 
+ Japan may increase its shipbuilding rate by mobilizing only once from its first eight mobilizations. There is no USJT effect associated with this shipbuilding increase.
+ Japan may increase its shipbuilding rate from its ninth, tenth and eleventh mobilizations, at the rate of one shipbuilding increase per mobilization. The first such increase triggers a +1 USJT event modifier, the second such increase triggers a +2 USJT event modifier, and the third such increase triggers a +3 USJT event modifier.
+ Japan is therefore limited to a total of four shipbuilding increases from mobilizations.
+
+In classic A World at War , this prohibition applies only to the Japanese Fall 1939 mobilization.
+
+ F. 
+Deferred mobilizations may not be used to increase shipbuilding rates ( 36.351 ).
+
+ 36.35 TIMING OF FORCE POOL INCREASES: 
+Force pool increases from mobilization are subject to the following delays:
+
+ A. SHIPBUILDING: None.
+
+ B. AIR: Four turns.
+
+ C. INFANTRY: Two turns.
+
+ D. MECHANIZED INFANTRY: Four turns.
+
+ E. ARMOR: Six turns.
+
+ F. TRANSPORTS: None.
+
+ 36.351 DEFERRING FORCE POOL ADDITIONS: 
+Mobilizations may not be postponed or declined, but Japan, Russia and the U.S. may defer up to five BRPs of force pool additions from mobilization. Deferred force pool additions from mobilization may be triggered on any of the four turns following the deferment. Force pool additions which are not triggered within this time are lost. The delay for deferred force pool additions is determined from the turn in which the force pool addition is announced. Force pool additions generated partly from mobilization and partly from production are subject to the delay associated with mobilization.
+ 
+This allows a major power to combine a portion of a mobilization with a subsequent mobilization or production so as to add units to its force pool which would otherwise be too costly to mobilize or produce. It also allows a neutral major power to avoid having its BRP base growth diminished in a YSS due to unbuilt units.
+
+EXAMPLE: In Fall 1939, Japan mobilizes 3 AAF, 6 NAS and defers 5 BRPs of force pool additions from its mobilization. In Spring 1940, Japan uses the deferred mobilization to generate 5 more NAS. In Fall 1940, the 3 AAF and 6 NAS mobilized in Fall 1939 are added to the Japanese force pool. With Japan's naval air training rate of 3, all of the 6 NAS added to the Japanese force pool may be built before the 1941 YSS and there is no decrease in the number of unspent BRPs used to determine Japan's BRP base growth ( 35.32 ).
+
+ 36.352 RESTRICTIONS: 
+Britain and Italy may not defer force pool additions.
+
+ 36.353 DELAYING FORCE POOL ADDITIONS: 
+A major power may not voluntarily delay force pool additions from mobilization.

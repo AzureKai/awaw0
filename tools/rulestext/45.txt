@@ -1,0 +1,62 @@
+Rule 45. COUNTER-INTELLIGENCE
+
+ 45. COUNTER-INTELLIGENCE 
+ 45.1 ELIGIBLE COUNTRIES 
+
+ 45.2 EFFECTS 
+
+ 45.3 TIMING 
+
+ 45.4 ACCUMULATION OF RESULTS PROHIBITED 
+
+ 45.5 RESTRICTIONS 
+
+ 45.1 ELIGIBLE COUNTRIES: 
+
+ 45.11 COUNTER-INTELLIGENCE: Counter-intelligence is an intelligence project which may be researched by Germany, Britain, Russia and Japan.
+
+ 45.2 EFFECTS: 
+
+ 45.21 EFFECTS: A counter-intelligence result may be used:
+
+ A. To eliminate an enemy major power or minor country spy ring (subject to 45.51A , B).
+
+ B. To negate an enemy covert operation (subject to 45.52 ).
+
+ C. To reduce the effect of an enemy harbor attack.
+
+ 45.3 TIMING: 
+
+ 45.31 TIMING: A counter-intelligence result may be used at any of the following times:
+
+ A. At the end of any research phase, after both sides have announced the placement of any new spy rings and the initial effects of those spy rings (number of DPs in a minor country target, elimination of an enemy spy ring, code names of projects in a major power research category) have been resolved. A counter-intelligence result may be held and used to eliminate an enemy spy ring at the end of a subsequent research phase.
+
+ EXAMPLE: If Germany placed a spy ring in British naval research in Spring 1941, Britain reveals the code names of all its current naval projects, whether or not Britain uses counter-intelligence to eliminate the spy ring.
+
+If Britain placed a spy ring in German naval research in Spring 1941, after Germany had completed its research phase, Germany would reveal the code names of its naval projects, even if it used a counter-intelligence result to eliminate the British spy ring in Spring 1941.
+
+In both cases the counter-intelligence result used could have been achieved in the Spring 1941 or any earlier research phase. 
+
+ B. During either player's diplomatic phase, or when resolving a French or Italian surrender, immediately after the attempted play of a covert operation.
+
+ C. During the opposing player turn, immediately before resolving an enemy harbor attack.
+
+ 45.4 ACCUMULATION OF RESULTS PROHIBITED: 
+
+ 45.41 ONE RESULT MAY BE HELD IN RESERVE: A counter-intelligence result need not be used when it is first attained, but a major power may not make another research die roll for counter-intelligence until the counter-intelligence result being held has been used. A research roll for counter-intelligence is not allowed if the major power concerned holds a counter-intelligence result at the start of its research phase. RPs may be allocated to counter-intelligence in a YSS even if a counter-intelligence result is being held.
+
+ 45.5 RESTRICTIONS: 
+
+ 45.51 SPY RINGS: 
+
+ A. MAJOR POWER SPY RINGS: A current or future alliance partner may use counter-intelligence to eliminate a spy ring which has been placed in a major power in a different alliance faction. Thus Russia may use counter-intelligence to eliminate Axis or Japanese major power spy rings placed in the Western Allies, and Japan may use counter-intelligence to eliminate major power spy rings placed in the Axis.
+
+ B. MINOR POWER SPY RINGS: Japanese counter-intelligence may not be used to eliminate minor country spy rings.
+
+ 45.52 COVERT OPERATIONS: 
+
+ A. Russian counter-intelligence may only be used to counter German covert operations in minor countries in which Russia may place DPs. This restriction is lifted once Russia and Germany have gone to war or the RGT level is 50 or more ( 47.51 ). 
+
+ B. Japanese counter-intelligence may not be used against covert operations.
+
+ 45.53 HARBOR ATTACKS: Counter-intelligence results may not be used to oppose harbor attacks against another alliance faction.

@@ -1,0 +1,55 @@
+Rule 76. FRENCH ASIAN COLONIES
+
+ 76. FRENCH ASIAN COLONIES 
+ 76.1 FRENCH INDOCHINA 
+
+ 76.2 STATUS OF FRENCH INDOCHINA 
+
+ 76.3 BRP GRANTS THROUGH FRENCH INDOCHINA 
+
+ 76.4 JAPANESE OCCUPATION OF FRENCH INDOCHINA 
+
+ 76.5 OTHER FRENCH POSSESSIONS 
+
+ 76.1 FRENCH INDOCHINA: 
+
+ 76.11 FRENCH COLONY: French Indochina is a French colony worth 10 BRPs, with its capital at Saigon.
+
+ 76.12 BRPs ADDED NORMALLY: Beginning in the 1940 YSS, France includes the BRP value of French Indochina in its BRP total in the same manner as for its European colonies. 
+
+ 76.2 STATUS OF FRENCH INDOCHINA: 
+
+ 76.21 BEFORE A FRENCH SURRENDER: Until France is conquered by the Axis, Japan may not enter French Indochina without a declaration of war against Britain. If Japan declares war on Britain or the U.S. declares war on Japan before France is conquered by the Axis, the provisions of 76.4 do not apply and hex control of French Indochina is determined normally.
+
+ 76.22 AFTER FRENCH SURRENDER: If France is conquered by the Axis, French Indochina becomes an independent minor country. 
+ Subsequent European events, including diplomatic results for Vichy France, have no effect on French Indochina. 
+Once France is conquered by the Axis, Japan may occupy French Indochina without 
+the need for a declaration of war ( 76.4 ) . Britain may not attack French Indochina until Britain and Japan are at war.
+
+ 76.23 CONTROL IN CERTAIN SCENARIOS: Historically Japan occupied French Indochina prior to the outbreak of war in the Pacific. Thus, at the start of all scenarios beginning after Summer 1941, French Indochina is controlled by Japan.
+
+ 76.3 BRP GRANTS THROUGH FRENCH INDOCHINA: 
+
+ 76.31 BRP GRANTS THROUGH FRENCH INDOCHINA: The U.S. may grant BRPs to Nationalist China through French Indochina, before or after an Axis conquest of France, if Japan is not at war with the Western Allies and the Western Allies control Haiphong and can trace a supply line from Haiphong to Kunming without passing through Burma ( 40.83 ).
+
+ 76.4 JAPANESE OCCUPATION OF FRENCH INDOCHINA: 
+
+ 76.41 NO DECLARATION OF WAR REQUIRED: Once France is conquered by the Axis, Japan may occupy some or all of French Indochina without a declaration of war simply by announcing its intention to do so and then by moving, sea transporting, air transporting, airdropping or NRing ground units into Hanoi or Saigon. Unless Chinese units may move outside China, Japanese units may redeploy next to Chinese units in China. Q&A 
+
+ 76.42 OCCUPATION OF NORTHERN FRENCH INDOCHINA: The Japanese occupation of the northern portion of French Indochina occurs when a Japanese ground unit enters Hanoi and gives Japan control only of the French Indochinese hexes adjacent to the Chinese border. Japanese units may operate against China from these hexes, BRP grants to China through French Indochina are prohibited, and the USJT level is not affected. However, Japan does not receive the BRPs for French Indochina and does not gain control of any other hexes in French Indochina.
+
+ 76.43 OCCUPATION OF ALL OF FRENCH INDOCHINA: The Japanese occupation of all of French Indochina is a two-stage process:
+
+ A. In the first turn of the occupation, one Japanese ground unit may enter Saigon. Japan then receives the prorated BRPs for French Indochina at the start of its next player turn. The USJT level increases by one in the turn in which Japanese ground units enter Saigon and by one in each subsequent turn. Japanese units may not enter any of the remaining hexes of French Indochina in the turn Japan enters Saigon (EXCEPTION: Northern French Indochina - 76.42 ).
+
+ B. At the start of the Japanese player turn following its occupation of Saigon, all the remaining hexes in French Indochina not already under Japanese control come under Japanese control.
+
+ 76.44 Japan may not use airbases in southern French Indochina in the player turn it attacks the Western Allies unless it has occupied Saigon in a previous player turn.
+
+ 76.45 EFFECT ON THAILAND: For the effects of the Japanese occupation of French Indochina on Thailand, see 89.51A .
+
+ 76.46 EUROPEAN EFFECTS: The Japanese occupation of French Indochina has no effect on the USAT level or any diplomatic die rolls. If France is unconquered when Japan occupies French Indochina, the French BRP level is reduced accordingly.
+
+ 76.5 OTHER FRENCH POSSESSIONS: 
+
+ 76.51 FRENCH PACIFIC ISLANDS: Other French possessions in the Pacific (New Caledonia, Wallis Island and the Society Islands) are treated as being under British control at the start of the game and automatically become Free French if France is conquered by the Axis.

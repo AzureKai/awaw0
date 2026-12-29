@@ -1,0 +1,476 @@
+Rule 28. REDEPLOYMENT
+
+ 28. REDEPLOYMENT 
+ 28.1 REDEPLOYMENT PHASE 
+
+ 28.2 RESTRICTIONS ON REDEPLOYMENTS 
+
+ 28.3 REDEPLOYMENT MECHANICS 
+
+ 28.4 TACTICAL REDEPLOYMENTS 
+
+ 28.5 NAVAL REDEPLOYMENTS 
+
+ 28.6 STRATEGIC REDEPLOYMENTS 
+
+ 28.7 OFF-BOARD REDEPLOYMENTS 
+
+ 28.8 EFFECT OF REDEPLOYMENT ON AIR, NAVAL AND SW UNITS 
+
+ 28.9 VOLUNTARY ELIMINATION OF UNITS 
+
+ 28.1 REDEPLOYMENT PHASE: 
+
+ 28.11 REDEPLOYMENT PHASE: After unit construction, during the redeployment phase, each alliance may redeploy its ground, air, naval and SW units, as set out below.
+
+ 28.12 TYPES OF REDEPLOYMENTS: There are three types of redeployments:
+
+ A. TACTICAL REDEPLOYMENTS (TRs): Ground units may move to the extent allowed by their movement capability and air units may stage.
+
+ B. NAVAL REDEPLOYMENTS (NRs): Naval units, ASW and transports may redeploy and ground and air units may be sea escorted.
+
+ C. STRATEGIC REDEPLOYMENTS (SRs): Ground and air units may move distances exceeding their normal movement and staging capabilities, up to the capacity of the objective to which they redeploy.
+
+ 28.13 REDEPLOYMENT PHASE SEGMENTS: The redeployment phase consists of the following segments:
+
+ A. TRs. 
+
+ B. SRs (only units which are attempting to NR). 
+
+ C. NRs. 
+
+ D. SRs. 
+
+ E. TRs (only units which NRed or SRed).
+
+ 28.2 RESTRICTIONS ON REDEPLOYMENTS: 
+
+ 28.21 ELIGIBLE UNITS: Each alliance may redeploy ground, air, naval and SW units belonging to major powers and minor allies in that alliance, subject to 28.22 .
+
+ 28.22 INELIGIBLE UNITS: 
+
+ A. Isolated units may not be redeployed.
+
+ B. Partisans may not be redeployed.
+
+ C. Neutral minor country units may not be redeployed (EXCEPTIONS: Lent Spanish and Vichy French volunteers may be redeployed - 52.5 ; Vichy French units may redeploy to and in Vichy colonies if a diplomatic result of "5-6" or greater for Vichy France is in effect - 77.42 ).
+
+ 28.23 REDEPLOYMENTS RESTRICTED TO CONTROLLED, SUPPLIED HEXES: Units being redeployed may only enter or pass through controlled, fully or partially supplied hexes, including those subject to oil effects (EXCEPTION: Air units may fly over unsupplied hexes - 28.342 ). In a multi-player game, units may be redeployed over hexes controlled by an alliance or coalition partner if the partner consents.
+
+ 28.24 REDEPLOYMENTS TO NEWLY ACQUIRED HEXES PERMITTED: Subject to the restrictions of 28.25 , units may redeploy into and through hexes acquired during the preceding movement or combat phase if the hexes are fully or partially supplied during post-combat supply determination. 
+
+ 28.25 REDEPLOYMENTS NEXT TO ENEMY COUNTERS PROHIBITED: The redeployment of a ground, air, naval or SW unit may not begin, end or pass adjacent to an enemy ground, air, naval or SW unit, partisan, airbase counter, rocket base, bridgehead, port counter, railhead, fortress, fortification, beach defense or IC, except as allowed by 28.26 . This prohibition applies to the flight path of air units between air bases. Units in a mapboard box do not prohibit redeployment through, to or from the on-board hexes adjacent to the mapboard box.
+
+ 28.26 WHEN REDEPLOYMENTS NEXT TO ENEMY COUNTERS PERMITTED: 
+A unit may redeploy from, through or into a hex adjacent to an enemy counter if:
+
+ A. 
+The "enemy" major power is neutral, and therefore not at war, with the alliance redeploying the unit.
+
+ B. 
+An enemy unit in the adjacent hex could not enter the redeployment hex because of movement restrictions, including when the redeployment hex:
+ 
+ is neutral, with redeployment being permitted by a diplomatic result.
+ is adjacent to an enemy minor country unit which may not move into it.
+ is adjacent to an enemy partisan which may not move into it.
+ is adjacent to a Nationalist Chinese unit which may not operate outside China.
+ 
+ C. 
+Redeployment is prohibited if an adjacent enemy unit may not enter the redeployment hex solely because of:
+ 
+ weather effects.
+ restrictions on French movement because of the Axis occupation of Paris.
+ 
+ D. 
+The enemy counter is separated from the adjacent hex by water, including a hex connected by a crossing arrow. Lakes are sufficient to separate hexes; rivers are not.
+
+ E. 
+Into or out of Gibraltar, regardless of the presence of enemy units in hex Z8 ( 73.41 ).
+
+ 28.27 NRs: 
+Units being redeployed by sea may pass by or through hexes containing enemy units (EXCEPTIONS: straits - 21.211 ; canals - 21.212 ), but may not begin or end the sea portion of their redeployment in, or touch on ( 21.3612 ), a port adjacent to an enemy counter (EXCEPTIONS: 28.26A - D ).
+
+ 28.28 AIR UNITS OVER PARTIAL SEA HEXES AND ONE-HEX ISLANDS: Air units which TR or SR over partial sea hexes or one-hex islands may pass by or through hexes containing enemy units, but they may not begin or end their redeployment in a hex adjacent to an enemy counter by land (EXCEPTIONS: 28.26A - D ).
+
+ 28.29 STACKING LIMITS: Stacking limits apply at the end of the redeployment phase, but do not apply at the end of the various segments within the redeployment phase.
+
+ 28.3 REDEPLOYMENT MECHANICS: 
+
+ 28.31 SEQUENCE: 
+
+ 28.311 TRs: All eligible units may TR prior to NRs and SRs.
+
+ 28.312 SRs PRIOR TO NRs: Once all initial TRs are completed, eligible units may SR to objective ports in order to NR. Units which are not being NRed may not be SRed until after NRs are completed.
+
+ 28.313 NRs: Eligible units may NR. All NRs, including sea escort, are announced to the opponent at the same time, then are conducted in the order desired by the moving player. Air and naval units which have been NRed, or which are committed to being NRed, may not be used to defend the NR of other units in the same redeployment phase.
+ Naval units which are NRed together fight together if intercepted. The TR of an air unit does not impair its ability to defend the NR of naval units later in the same redeployment phase, nor does this restriction prevent air units from being SRed after participating in naval combat arising out of the interception of an NR during the same redeployment phase. Air units which are SRed prior to being NRed may not defend NRs.
+
+ 28.314 SRs: Once all NRs are completed, eligible units may SR, including units in objective ports which SRed prior to being NRed.
+
+ 28.315 ADDITIONAL TRs: Once all NRs and SRs are completed, units which NRed or SRed may TR again.
+
+ 28.32 COMBINING NRs: 
+
+ A. NRs OF GROUND AND AIR UNITS: NRs of ground and air units to the same destination, whether from the same or different ports, may sail separately or sail together and be protected as a single redeployment, at the moving players option. The NR of ground and air units to more than one base must be protected separately, with the redeploying player indicating which naval units in an SW box will protect which redeployments before enemy air and naval interceptions are announced.
+
+ B. NRs OF NAVAL UNITS: Naval units which are not providing or protecting sea escort may not combine with the NR of ground and air units by NRing to the same destination, and are intercepted and attacked separately from naval units involved in the NR of ground and air units. Otherwise NRs to the same destination, even if they originated in different locations, may sail separately or sail together and be protected as a single redeployment, at the moving players option. NRs to different destinations must be made separately and may not benefit from mutual protection even if they traverse the same sea hexes.
+
+ 28.321 GROUND UNITS: Ground units may not cross any all-water hexside during redeployment without sea escort or air transport (EXCEPTIONS: Rivers and crossing arrows).
+
+ 28.33 ICs: ICs may not be redeployed.
+
+ 28.34 AIR UNITS: 
+
+ 28.341 CHAIN OF BASES REQUIRED UNLESS SEA ESCORTED: 
+Air units may redeploy from an unsupplied air base, but only to or through a fully or partially supplied air base, including those subject to air oil effects. The basing capacity of intermediate bases is irrelevant. Air units may redeploy over water by tracing a path of no more than eight (Europe) or six (Pacific) hexes from a controlled air base to a fully or partially supplied, controlled air base on the far shore or by the use of sea escort for naval redeployment. TRs are limited to eight (Europe) or six (Pacific) hexes; air units may SR more than eight (Europe) or six (Pacific) hexes in total by using a chain of fully or partially supplied air bases. For naval air units, this required chain of air bases may include fully or partially supplied, controlled one-hex islands, and the air bases involved may be no more than six hexes apart in either theater. Air bases controlled by an alliance or coalition partner may be used unless prohibited by a cooperation restriction or lack of consent in a multi-player game.
+
+ 28.342 STATUS OF HEXES OVER WHICH AIR UNITS REDEPLOY: 
+Air units may redeploy over unsupplied friendly hexes, but not over hexes which are completely under enemy or neutral control. Air units may redeploy over partial land-sea hexes if the land portion is under neutral or enemy control and the air units do not cross any all-land hexsides ( 28.28 ).
+
+ 28.343 REDEPLOYMENT TO OR FROM CARRIERS AT SEA PROHIBITED: 
+NAS may not redeploy to or from a fast carrier which is at sea being NRed.
+
+ 28.35 AIRBASES AND ROCKET BASES: Airbases and rocket bases may not be redeployed.
+
+ 28.36 AIR TRANSPORT: 
+
+ A. Ground units which are eligible for air transport ( 18.543 ) may be TRed or SRed up to eight (Europe) or six (Pacific) hexes by using an uninverted air transport factor in an operational air base ( 18.54 ).
+
+ B. If a ground unit is TRed by an air transport factor, both the ground unit and the air transport factor must begin the TR segment of the redeployment phase in the same air base. Similarly, if a ground unit is SRed by an air transport factor, both the ground unit and the air transport factor must begin the SR segment of the redeployment phase in the same air base.
+
+ C. An air transport factor used to redeploy a ground unit may remain in its base or redeploy to the destination base.
+
+ D. An air transport factor used for an air transport mission is inverted at the end of the redeployment segment in which the air transport mission is carried out. An air transport factor used to air transport a ground unit may redeploy further in a subsequent redeployment segment if otherwise eligible to do so.
+
+ E. The limit on the number of ground units and air factors which may be SRed to and from an objective ( 28.62 ) applies both to ground units SRed by air transport and the air transport factors used to SR them.
+
+ 28.4 TACTICAL REDEPLOYMENTS: 
+
+ 28.41 NORMAL MOVEMENT RESTRICTIONS APPLY: Normal movement restrictions apply to TRs. The number of movement factors moved by ground units may be reduced by terrain, weather and other factors ( 13.4 ).
+
+ 28.42 OFFENSIVE OPERATIONS PROHIBITED: Ground units which are TRing may not conduct offensive operations associated with movement (overruns, sea transport) during the redeployment phase.
+
+ 28.43 ALL ELIGIBLE UNITS MAY TR: All, some or none of an alliance's ground and air units may TR, provided they are otherwise eligible to do so ( 28.2 ).
+
+ 28.44 TRs NOT RESTRICTED BY FRONT BOUNDARIES: Ground and air units may TR across front boundaries.
+
+ 28.45 TRs OFF THE BOARD: TRs onto or off the board are permitted only into or out of the Australia, India, and Urals boxes.
+
+ 28.46 AIR REMAINS INVERTED: Air units which were used during their player turn and then TR remain inverted during the next opposing player turn.
+
+ 28.5 NAVAL REDEPLOYMENTS: 
+
+ 28.51 RESTRICTIONS ON NRs: 
+
+ 28.511 LOCATION: A unit may only NR if it begins the NR segment of the redeployment phase in a port, eligible island hex ( 21.37 ), or mapboard box.
+
+ 28.512 SUPPLY: Naval units, transports and ASW may redeploy from an unsupplied port but only to and through fully or partially supplied ports or a mapboard box.
+
+ 28.513 RANGE RESTRICTIONS: NRs and sea escort missions are subject to the range restrictions set out in 21.3612 .
+
+ 28.514 GEOGRAPHICAL RESTRICTIONS: NRs are subject to the geographical restrictions on naval movement, including those for straits ( 21.211 ) and canals ( 21.212 ).
+
+ 28.52 INTERCEPTION OF NRs: 
+
+ 28.521 INTERCEPTION PERMITTED: Units which NR are subject to attack and interception as set out below.
+
+ 28.522 INTERCEPTION RESOLVED NORMALLY: NRs may be attacked by uninverted enemy air units and intercepted by uninverted enemy naval units. NRs to and from mapboard boxes may only be attacked and intercepted in on-board sea hexes. The redeploying player may attempt counter-interceptions of intercepting enemy naval units. Naval combat is resolved normally.
+
+ 28.523 EFFECT OF INTERCEPTION: If naval units which are NRing or conducting sea escort win their engagement with intercepting enemy naval forces, the NR or sea escort succeeds or returns to port, at the moving player's option. If they lose the engagement, or if the redeploying player aborts the NR, the redeployment fails and the naval units involved return to their base of origin, as do any surviving ground or air units which were being sea escorted. Ground and air units may then be SRed or TRed elsewhere, but such units may not be sea escorted further in that redeployment phase. Naval units involved in a failed redeployment end their turn in their base of origin. If a failed redeployment results in the overstacking of any type of unit in the base of origin and that overstacking is not remedied by the end of the redeployment phase, the excess units are eliminated.
+
+ 28.524 EFFECT OF ENEMY AIR AND NAVAL ATTACKS: For the effect of enemy attacks on destroyers and transports carrying cargo, see 20.58 and 20.59 .
+
+ 28.53 INTERCEPTION OF NRs TO AND FROM MAPBOARD BOXES: Air attacks on and naval interception of NRs to and from mapboard boxes are carried out as follows:
+
+ 28.531 For NRs onto the mapboard, the redeploying player traces a path from the edge of the mapboard to the destination hex. Any enemy air attacks and naval interception must take place between the selected map-edge hex(es) and the destination, inclusive. For NRs to a mapboard box, the redeploying player traces a path from the port of origin to the edge of the mapboard. Any enemy air attacks and naval interception must take place between the port of origin and the edge of the mapboard, inclusive.
+
+ 28.532 Naval units in an SW box may be counted toward the defense of any redeployment using transports in that SW box. Naval units in an SW box may protect a redeployment through that SW box even if they engaged enemy forces earlier that turn while protecting sea supply through that SW box.
+
+ 28.533 After naval combat is resolved, surviving undamaged naval units that were in the SW box remain in the SW box. Damaged naval units immediately return to any eligible base or mapboard box ( 25.371 ).
+
+ 28.54 ADDITIONAL REDEPLOYMENTS: Units which NR, including failed NRs, may also SR and/or TR if eligible to do so ( 28.315 ).
+
+ 28.6 STRATEGIC REDEPLOYMENTS: 
+
+ 28.61 TIMING: SRs are conducted during the SR segment of the redeployment phase, following the completion of NRs (EXCEPTION: Units which attempt to NR may SR prior to NRs).
+
+ 28.62 RESTRICTIONS: SRs are subject to the following restrictions:
+
+ A. ORIGIN AND DESTINATION: Units which SR must begin and end that SR segment of the redeployment phase in an objective or mapboard box controlled by their alliance faction. The origin and destination of an SR must be different; a unit may not notionally SR in order to then TR ( 28.13E ).
+
+ B. PATH AND DISTANCE: Units which SR trace a path, subject to the normal restrictions on redeployments ( 28.2 ), from one objective or mapboard box to another, regardless of the distance involved. Air units which SR must have a chain of air bases between objectives ( 28.341 ).
+
+ C. NUMBER OF UNITS: Each turn up to two ground units and five air factors may be SRed into each objective. Similarly, each turn up to two ground units and five air factors may be SRed from each objective. These limits apply independently: an objective may send and receive SRing units in the same turn. Each flak unit of up to three factors is considered to be one ground unit when determining SR limits. There is no limit on the number of units which may SR into or out of a mapboard box, other than the number of objectives at the other end of the SR (EXCEPTION: SR to and from Ethiopia - 88.422 ).
+
+ 28.63 There are no limits on the total number of units an alliance faction may SR each turn.
+
+ 28.64 ADDITIONAL REDEPLOYMENTS: Units which SR may TR from their destination objective ( 28.315 ).
+
+ 28.65 RAILHEADS: 
+
+ 28.651 CONSTRUCTION: Railheads may be constructed by Germany, Italy, Japan, Russia, Britain and the U.S. during the unit construction phase. France, China and minor countries may not construct railheads. 
+
+ 28.652 COST: A major power must make the following expenditures to construct a railhead:
+
+ A. Five BRPs.
+
+ B. Two RPs, reduced to one RP by a military breakthrough.
+
+ 28.653 ELIGIBLE HEXES: Railheads may be built only in fully supplied non-objective cities controlled by the constructing alliance faction at the start of its player turn.
+
+ 28.654 RESTRICTIONS: Railhead construction is subject to the following restrictions:
+
+ A. Only one railhead may be built in each hex.
+
+ B. Railheads may not be built in an enemy ZoC.
+
+ C. Railheads may not be built in areas currently subject to a "5" or worse winter result. Winter preparation may offset this effect.
+
+ D. Each alliance faction may construct only one railhead per turn.
+
+ E. European Axis railheads must be constructed by Germany (EXCEPTION: Italy may construct railheads in Italy and in any Mediterranean front islands and colonies that contain an Italian unit at the moment of construction).
+
+ F. Western Allied railheads must be constructed by Britain (EXCEPTION: The U.S. may construct railheads in a theater in which it is at war).
+
+ 28.655 EFFECTS: 
+
+ A. SRs: A city containing a railhead counter is treated as an objective for SR purposes.
+
+ B. ATTRITION OCCUPATION: Hexes containing railhead counters may not be selected for attrition occupation ( 14.62C ).
+
+ C. GROUND COMBAT: Infantry and replacement units defending in railheads are not subject to a negative DM when attacked by exploiting armor ( 15.33A ) or when subject to a "7" or higher winter effect ( 15.33G ).
+
+ 28.656 PERMANENCY: Railheads may not be moved or destroyed once built. Captured railheads may be used by the side which controls them. Railheads which are isolated remain in play.
+
+ 28.7 OFF-BOARD REDEPLOYMENTS: 
+
+ 28.71 MECHANICS: 
+Off-board redeployments occur in three situations:
+
+ A. 
+Redeployments from the board to a mapboard box.
+
+ B. 
+Redeployments from a mapboard box onto the board.
+
+ C. 
+Redeployments between mapboard boxes.
+
+ 28.72 REDEPLOYMENTS OFF THE BOARD: 
+Redeployments from the board to a mapboard box are subject to the following rules:
+
+ A. 
+A unit redeployed into a mapboard box must end the redeployment phase in that box.
+
+ B. 
+Sea escort for the redeployment must be provided by transports in the SW box through which the redeployment passes. NRs off the board are subject to interception in the on-board portion of their NR. The NR may be protected by naval units based in the base from which the NR is made and naval units in the SW box through which the NR passes.
+
+ C. 
+Units may TR off the board only into the Australia, India and Urals boxes.
+
+ 28.73 REDEPLOYMENTS ONTO THE BOARD: 
+Redeployments from a mapboard box onto the board are subject to the following rules:
+
+ A. Units may TR onto the board only from the Australia, India and Urals boxes.
+
+ B. Units which SR onto the board from a mapboard box may NR from their destination objective, using destroyers based in that objective for sea escort. They may also TR if otherwise eligible to do so.
+
+ C. Units which NR onto the board from a mapboard box may continue to NR from their initial destination port, using destroyers based in that port for sea escort. Naval units which protected the NR from the mapboard box may not protect such NRs beyond the initial destination port. They may also SR or TR if otherwise eligible to do so.
+
+ D. Sea escort for the NRs from mapboard boxes must be provided by transports in the SW box through which the redeployment passes. NRs onto the board are subject to interception in the on-board portion of their NR. The NR may be protected by naval units in the mapboard box from which the NR originates and by naval units in the SW box through which the NR passes. American naval units may not protect Atlantic NRs until the U.S. is at war with Germany.
+
+ E. Russia may not redeploy units from Europe or the Urals box to the Pacific theater while neutral. Russia may only redeploy units from Europe or the Urals box to the Pacific theater if:
+ 
+ Japan has declared war on Russia; or
+ Russia has declared war on Japan or Germany, or Germany has declared war on Russia; and:
+ 
+ Germany has surrendered; or
+ If Germany has not surrendered, Russia controls all the hexes in Russia, eastern Poland and the Baltic States, whether or not Russia is at war with Germany. German control of Saare, the one-hex island off the coast of Estonia, does not prevent the redeployment of Russian ground or air units from the Urals box onto the Pacific mapboard.
+
+ 28.74 REDEPLOYMENTS BETWEEN MAPBOARD BOXES: 
+Redeployment between mapboard boxes are subject to the following rules:
+
+ A. 
+A unit redeployed into a mapboard box must end the redeployment phase in that box.
+
+ B. 
+Sea escort for the NR must be provided by transports in the SW box(es) through which the NR passes. NRs which also pass through onboard hexes (such as NRs from the U.S. Atlantic box through the Mediterranean to the India box) also require sea escort from destroyers ( 28.73C ).
+
+ C. 
+NRs between mapboard boxes which only pass through an SW box may not be intercepted by enemy air or naval units. NRs which also pass through onboard hexes may be intercepted during that portion of their NR.
+
+ 28.75 REDEPLOYMENTS TO AND FROM MAPBOARD BOXES: 
+The following areas are connected to the specified mapboard boxes for redeployment purposes. Units must begin in or pass through one of the listed areas when redeploying to the mapboard box and must arrive in or pass through one of the listed areas when redeploying from the mapboard box. Units redeployed to a mapboard box may remain in that mapboard box indefinitely. The SW box through which such redeployments pass, if any, and the location of transports used for the redeployment ( 21.64 ) is set out in brackets ("[ ]"):
+
+ 28.751 ATLANTIC U.S. BOX: 
+Only American, British and Canadian units may redeploy to and from the Atlantic U.S. box.
+
+ A. 
+The Pacific U.S. box [no transports are used].
+
+ B. 
+The South Africa box [Atlantic SW box transports].
+
+ C. 
+A western front port, via any hex along the western edge of the European mapboard (A23 to EE1) [Atlantic SW box transports].
+
+ D. 
+The Australia box [Pacific SW box transports].
+
+ E. 
+Dutch Harbor, the Hawaiian Islands (Hawaii, Kauai, Maui, Necker, Oahu) or the Society Islands (Bora Bora, Tahiti), via any hex along the eastern edge of the Pacific mapboard (A59 to KK48) [Pacific SW box transports].
+
+ F. 
+Naval units [no transports are used]:
+
+ A western front port, via any hex along the western edge of the European mapboard (A23 to EE1), or the South Africa box.
+
+ Dutch Harbor, the Hawaiian Islands (Hawaii, Kauai, Maui, Necker, Oahu) or the Society Islands (Bora Bora, Tahiti), via any hex along the eastern edge of the Pacific mapboard (A59 to KK48), or the Australia box.
+
+ 28.752 PACIFIC U.S. BOX: 
+Only American, British and Canadian units may redeploy to and from the Pacific U.S. box.
+
+ A. 
+The Atlantic U.S. box [no transports are used].
+
+ B. 
+The Australia box [Pacific SW box transports].
+
+ C. 
+Dutch Harbor, the Hawaiian Islands (Hawaii, Kauai, Maui, Necker, Oahu) or the Society Islands (Bora Bora, Tahiti), via any hex along the eastern edge of the Pacific mapboard (A59 to KK48) [Pacific SW box transports].
+
+ D. 
+The South Africa box [Atlantic SW box transports].
+
+ E. 
+A western front port, via any hex along the western edge of the European mapboard (A23 to EE1) [Atlantic SW box transports].
+
+ F. 
+Naval units [no transports are used]:
+
+ Dutch Harbor, the Hawaiian Islands (Hawaii, Kauai, Maui, Necker, Oahu) or the Society Islands (Bora Bora, Tahiti), via any hex along the eastern edge of the Pacific mapboard (A59 to KK48), or the Australia box.
+
+ A western front port, via any hex along the western edge of the European mapboard (A23 to EE1), or the South Africa box.
+
+ 28.753 SOUTH AFRICA BOX: 
+Only Western Allied units may redeploy to and from the South Africa box. 
+
+ A. 
+The Atlantic and Pacific U.S. boxes [Atlantic SW box transports].
+
+ B. 
+A western front port [Atlantic SW box transports].
+
+ C. 
+Suez, Basra or Abadan [Indian Ocean SW box transports].
+
+ D. 
+The India box [Indian Ocean SW box transports].
+
+ E. 
+Ethiopia [one unit per turn by SR ( 88.422C ), no transports are used; by NR using Indian Ocean SW box transports ( 88.422A )].
+
+ F. 
+The Australia box [Indian Ocean SW box transports].
+
+ 28.754 INDIA BOX: 
+Only Western Allied units may redeploy to and from the India box.
+
+ A. 
+The South Africa box [Indian Ocean SW box transports].
+
+ B. 
+Suez, Basra or Abadan [Indian Ocean SW box transports].
+
+ C. 
+Ethiopia [Indian Ocean SW box transports].
+
+ D. 
+Colombo, Trincomalee, Madras, Calcutta, Rangoon or Singapore, via hex CC2 [Indian Ocean SW box transports].
+
+ E. 
+The Australia box [Indian Ocean SW box transports].
+
+ F. 
+A land hex along the western edge of the Pacific mapboard (O9 to CC2) [no transports are used].
+
+ 28.755 AUSTRALIA BOX: 
+Only Western Allied units may redeploy to and from the Australia box. 
+
+ A. 
+The Atlantic and Pacific U.S. boxes [Pacific SW box transports].
+
+ B. 
+Townsville, Port Moresby, Lae or Rabaul, via hex NN24; Noumea, Suva, Pago Pago and any port constructed in the Solomon, New Hebrides, Fiji or Ellice Islands, via hex NN31 [Pacific SW box transports].
+
+ C. 
+The India box [Indian Ocean SW box transports].
+
+ D. 
+The South Africa box [Indian Ocean SW box transports].
+
+ E. 
+Suez, Basra or Abadan [Indian Ocean SW box transports]. 
+
+ F. 
+Ethiopia [Indian Ocean SW box transports].
+
+ G. 
+Non-outback land hexes along the southern edge of the Pacific mapboard [no transports are used].
+
+ 28.756 URALS BOX: 
+Only Russian units may redeploy to and from the Urals box. 
+
+ A. 
+Any hex in Russia on the eastern edge of the European mapboard (A62-Z53) [no transports are used].
+
+ B. 
+Any hex in Russia (A23-F18) or Communist China (initially G18-L15) on the western edge of the Pacific mapboard [no transports are used].
+
+ 28.757 ETHIOPIA BOX: Redeployments to and from the Ethiopia box are permitted as set out in 88.42 .
+
+ 28.76 GENERAL RULES APPLY TO INITIAL DEPLOYMENTS: The term "initial deployments" is used to refer to the transfer of units and BRPs from the U.S. boxes to the European and Pacific theaters. While this is one of the most common and most important applications of the rules governing redeployments from mapboard boxes, all the general rules set out in 28.7 apply to initial deployments.
+ The general rules provide that every five Western Allied ground or air factors which sea transport, invade (ground units only) or redeploy from a U.S. box to the European or Pacific mapboard and every five BRPs (round up) granted require an Atlantic or Pacific transport ( 20.64C , D ). Transports are not required for the transfer of naval units from the U.S. boxes to Europe or the Pacific, but naval units alone will not defeat Germany (or Japan, for that matter). The number of Atlantic transports which survive the German submarine menace therefore determines the Western Allied initial deployment rate, giving the Battle of the Atlantic its historic importance.
+
+ 28.77 REDEPLOYMENTS TO AND FROM SW BOXES: Naval units, ASW and transports transfer to and from SW boxes as stated in 25.31 . Naval units which NR out of an SW box are inverted and remain so for at least the remainder of their player turn and for the next opposing player turn ( 25.372B ). Strategic bombers and interceptors are placed in SW boxes via 26.22 . Transfers between SW boxes are governed by 24.52 .
+
+ 28.8 EFFECT OF REDEPLOYMENT ON AIR, NAVAL AND SW UNITS: 
+
+ 28.81 AIR UNITS: 
+
+ A. 
+Uninverted air units are inverted if they:
+ 
+ SR to a different front; or
+ TR or NR to a different front, then subsequently SR.
+ 
+ B. 
+Uninverted air units are not inverted if they:
+ 
+ remain on their front for their entire player turn;
+ TR or NR to a different front, but do not subsequently SR; or
+ stage to a different front, even if they subsequently SR.
+ 
+ C. 
+SR to or from a mapboard box does not, by itself, invert air units.
+ The effect of this rule is to lessen the impact of SRing air units: an air unit that changes fronts during the redeployment phase is inverted if it also SRs. Staging an air unit to the destination front earlier in the turn or only TRing or NRing an air unit avoids this inversion.
+
+ D. 
+Inverted air units which are redeployed remain inverted during the next opposing player turn.
+
+ EXAMPLES: An American air unit which initially deploys to Britain in Fall 1942 could provide defensive air support or intercept Axis naval units during the Axis Winter 1942 player turn, unless the American air unit were constructed during the Allied Fall 1942 unit construction phase. Even if constructed earlier, it could not attack Axis naval units which intercepted the sea escort of an Allied unit from Britain to Norway in the Fall 1942 Allied redeployment phase. 
+
+ 28.82 NAVAL UNITS: 
+
+ A. 
+Uninverted naval units which are redeployed are not inverted as a result and may therefore perform defensive missions during the next opposing player turn.
+
+ B. 
+Inverted naval units which are redeployed remain inverted during the next opposing player turn (EXCEPTION: American naval units may be uninverted if redeployed to a theater in which the U.S. is not yet at war - 21.72D ).
+
+ 28.83 SW UNITS: 
+Newly constructed SW units are uninverted at the end of the player turn in which they are redeployed to an SW box. Newly constructed ASW and interceptors may therefore be used to defend against enemy SW operations in the enemy player turn following their construction and redeployment to an SW box. This does not apply to newly constructed CVEs, which are naval units and therefore remain inverted if redeployed to an SW box in the turn in which they are launched. Inverted CVEs do not defend against submarine warfare ( 25.362 ).
+
+ 28.9 VOLUNTARY ELIMINATION OF UNITS: 
+
+ 28.91 VOLUNTARY ELIMINATION AT THE END OF THE REDEPLOYMENT PHASE: At the end of the redeployment phase, a player may voluntarily eliminate units ( 13.2 ).

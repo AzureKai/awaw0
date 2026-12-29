@@ -1,0 +1,34 @@
+Rule 69. GERMAN ECONOMIC INTERESTS
+
+ 69. GERMAN ECONOMIC INTERESTS 
+ 69.1 GERMAN ECONOMIC INTERESTS 
+
+ 69.2 RUSSIAN DECLARATIONS OF WAR 
+
+ 69.3 GERMAN DECLARATIONS OF WAR 
+
+ 69.1 GERMAN ECONOMIC INTERESTS: 
+
+ 69.11 
+A German economic interest in Russia has no effect on the Russian BRP level and is terminated in the turn after Germany and Russia go to war or the RGT level reaches 45, with Germany losing the prorated value of the economic interest.
+
+In classic A World at War , Germany starts with an economic interest of 10 BRPs in Russia.
+
+ 69.2 RUSSIAN DECLARATIONS OF WAR: 
+
+ 69.21 RUSSIAN DECLARATIONS OF WAR: 
+Once Germany has an economic interest in a minor country, Russia may only declare war on that minor country, without declaring war on Germany itself, if the RGT level is 35 or greater. Germany may then announce its support for the minor country, whereupon Russia must either declare war on Germany at a cost of an additional 35 BRPs or back down and lose the 10 BRPs it spent for the declaration of war against the minor country. A German economic interest does not prohibit Russian aggression against Bessarabia or the Finnish border hexes.
+
+ 69.22 GERMAN LOSS OF ITS ECONOMIC INTEREST: 
+If Germany has an economic interest in a minor country and fails to support it against a Russian attack, other than Rumania and Finland in a border war, it immediately loses the prorated BRPs it received from that minor country.
+
+ 69.23 ECONOMIC INTEREST WITH HEX CONTROL: 
+If Germany obtains both an economic interest in a minor country and control of that minor country's hexes, Russia may not attack that minor country without a declaration of war against Germany. German hex control of Rumania or Finland thus prevents Russian aggression against Bessarabia or the Finnish border hexes.
+
+ 69.3 GERMAN DECLARATIONS OF WAR: 
+
+ 69.31 ECONOMIC INTEREST ONLY: 
+If Germany obtains an economic interest without hex control in a minor country which is at war with Russia, other than a Russo-Rumanian or Russo-Finnish border war, Germany must declare war on Russia or choose a lower diplomatic result.
+
+ 69.32 ECONOMIC INTEREST AND HEX CONTROL: 
+If Germany gains control of the hexes in a minor country which is at war with Russia, including a Russo-Finnish, Russo-Polish or Russo-Rumanian border war, it must declare war on Russia or choose a lower diplomatic result.

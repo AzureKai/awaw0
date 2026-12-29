@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>六角格格边标注工具</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: system-ui, "Microsoft YaHei", sans-serif;
+    background: #1e1e1e; color: #ddd;
+    display: flex; height: 100vh;
+  }
+  /* 左侧：地图画布 */
+  #canvas-wrap {
+    flex: 1; position: relative; overflow: hidden;
+    background: #333;
+  }
+  #canvas-wrap canvas {
+    position: absolute; top: 0; left: 0;
+    cursor: crosshair;
+  }
+  /* 右侧：控制面板 */
+  #panel {
+    width: 320px; padding: 12px; overflow-y: auto;
+    background: #252526; border-left: 1px solid #444;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  h3 { margin: 0 0 4px; font-size: 14px; color: #4ec9b0; }
+  label { font-size: 12px; display: block; margin-bottom: 2px; }
+  button {
+    padding: 6px 10px; font-size: 13px; cursor: pointer;
+    background: #0e639c; color: #fff; border: none; border-radius: 3px;
+  }
+  button:hover { background: #1177bb; }
+  button.danger { background: #a1260d; }
+  button.danger:hover { background: #c42b0f; }
+  button.small { padding: 3px 7px; font-size: 12px; }
+  select, input {
+    width: 100%; padding: 4px 6px; font-size: 13px;
+    background: #3c3c3c; color: #ddd; border: 1px solid #555;
+    border-radius: 3px;
+  }
+  #edge-list {
+    flex: 1; overflow-y: auto;
+    background: #1e1e1e; border: 1px solid #444; border-radius: 3px;
+    padding: 6px; font-size: 12px;
+  }
+  #edge-list .edge-item {
+    padding: 4px 6px; margin-bottom: 4px;
+    background: #2d2d2d; border-left: 3px solid #4ec9b0;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  #edge-list .edge-item .key { color: #9cdcfe; font-family: monospace; font-size: 11px; }
+  #edge-list .edge-item .type { color: #ce9178; }
+  #status {
+    font-size: 12px; color: #888; padding: 4px 0;
+    border-top: 1px solid #444;
+  }
+  .hint { font-size: 11px; color: #888; line-height: 1.5; }
+  .hint kbd {
+    background: #3c3c3c; padding: 1px 4px; border-radius: 2px;
+    font-family: monospace;
+  }
+</style>
+</head>
+<body>
+
+<div id="canvas-wrap">
+  <canvas id="cv"></canvas>
+</div>
+
+<div id="panel">
+  <h3>格边标注工具</h3>
+
+  <div>
+    <label>地图背景图片（可选）</label>
+    <input type="file" id="bg-file" accept="image/*">
+  </div>
+
+  <div>
+    <label>当前标注类型</label>
+    <select id="type-sel">
+      <option value="river">river 河流</option>
+      <option value="strait">strait 海峡</option>
+      <option value="impassable">impassable 不可通行</option>
+      <option value="bridge">bridge 桥梁</option>
+    </select>
+  </div>
+
+  <div class="hint">
+    操作说明：<br>
+    1. <kbd>鼠标移动</kbd> 高亮最近的格边<br>
+    2. <kbd>单击</kbd> 标注该格边<br>
+    3. 再次单击已标注的格边会切换类型<br>
+    4. <kbd>右键</kbd> 删除该格边标注<br>
+    5. <kbd>滚轮</kbd> 缩放，<kbd>中键拖动</kbd> 平移
+  </div>
+
+  <div>
+    <button id="btn-export">导出 JSON</button>
+    <button id="btn-clear" class="danger small">清空全部</button>
+  </div>
+
+  <h3>已标注格边 (<span id="count">0</span>)</h3>
+  <div id="edge-list"></div>
+
+  <div id="status">就绪。请先加载地图背景。</div>
+</div>
+
+<script>
+"use strict";
+
+/* ============================================================
+ * 六角格布局参数（必须与 map.js 保持一致）
+ * ============================================================ */
+const HEX_W = 114.84;
+const HEX_H = 130.49;
+const ROW_STEP = HEX_H * 3 / 4;      // 97.8675
+const ORIGIN_X = 91.5;
+const ORIGIN_Y = 120;
+const ROWS = 40;
+const COLS_EVEN = 51;   /* 2026-10-14 与 hex.csv/map.js 统一：偶数行 51 列 */
+const COLS_ODD = 50;    /* 奇数行 50 列、右移半格 */
+
+/* 每个六角格（尖顶朝上）的 6 个顶点相对格心的偏移量
+ * 顶点顺序（顺时针）：
+ *   v0 = 顶部      (  0, -H/2)
+ *   v1 = 右上      ( W/2, -H/4)
+ *   v2 = 右下      ( W/2,  H/4)
+ *   v3 = 底部      (  0,  H/2)
+ *   v4 = 左下      (-W/2,  H/4)
+ *   v5 = 左上      (-W/2, -H/4)
+ * 边 e_i 由 v_i → v_{i+1} 构成（共 6 条）：
+ *   e0: 右上边 (v0-v1)  —— 邻居方向 0
+ *   e1: 右下边 (v1-v2)  —— 邻居方向 1
+ *   e2: 底边   (v2-v3)  —— 邻居方向 2
+ *   e3: 左下边 (v3-v4)  —— 邻居方向 3
+ *   e4: 左上边 (v4-v5)  —— 邻居方向 4
+ *   e5: 顶边   (v5-v0)  —— 邻居方向 5
+ * ============================================================ */
+const VX = [ 0, HEX_W/2, HEX_W/2, 0, -HEX_W/2, -HEX_W/2 ];
+const VY = [ -HEX_H/2, -HEX_H/4, HEX_H/4, HEX_H/2, HEX_H/4, -HEX_H/4 ];
+
+/* ============================================================
+ * 构建所有格子的格心坐标（与 map.js 的 build_cells 完全一致）
+ * ============================================================ */
+function build_cells() {
+  const cells = {};
+  let hid = 0;
+  for (let r = 0; r < ROWS; r++) {
+    const is_odd = (r & 1) === 1;
+    const cols = is_odd ? COLS_ODD : COLS_EVEN;
+    const off_x = is_odd ? HEX_W / 2 : 0;
+    for (let c = 0; c < cols; c++) {
+      cells[hid] = {
+        x: ORIGIN_X + off_x + c * HEX_W,
+        y: ORIGIN_Y + r * ROW_STEP,
+      };
+      hid++;
+    }
+  }
+  return cells;
+}
+const CELLS = build_cells();
+
+/* 取邻居格 id（与 rules.js 的 getNeighbor 逻辑等价）
+ * 方向定义（尖顶朝上、奇数行右移半格）：
+ *   0 = 右       (+1, 同行)
+ *   1 = 右下     (奇数行：+0；偶数行：+1, 下一行)
+ *   2 = 左下     (奇数行：-1, 下一行；偶数行：+0, 下一行)
+ *   3 = 左       (-1, 同行)
+ *   4 = 左上     (奇数行：-1, 上一行；偶数行：+0, 上一行)
+ *   5 = 右上     (奇数行：+0, 上一行；偶数行：+1, 上一行)
+ * 注意：这里的方向编号与 map.js 的边编号 e_i 对应关系需要重新推演。
+ * 下面采用与 cell_of 匹配的最简方案：直接通过格心坐标反推邻居。
+ */
+function neighbor_of(hid, dir) {
+  const cell = CELLS[hid];
+  if (!cell) return -1;
+  /* 通过格心偏移反查：六个邻居方向对应六个格心偏移 */
+  const DX = [ HEX_W,       HEX_W/2,  -HEX_W/2,
+              -HEX_W,     -HEX_W/2,   HEX_W/2 ];
+  const DY = [ 0,           ROW_STEP,  ROW_STEP,
+               0,          -ROW_STEP, -ROW_STEP ];
+  const tx = cell.x + DX[dir];
+  const ty = cell.y + DY[dir];
+  /* 遍历所有格子找到格心匹配的 */
+  for (const id in CELLS) {
+    const c = CELLS[id];
+    if (Math.abs(c.x - tx) < 0.5 && Math.abs(c.y - ty) < 0.5)
+      return parseInt(id, 10);
+  }
+  return -1;
+}
+
+/* ============================================================
+ * 格边唯一键：取两端顶点坐标，排序后拼接
+ * 保证同一条边无论从哪个格子访问，键都相同
+ * ============================================================ */
+function edge_key(x1, y1, x2, y2) {
+  const a = Math.round(x1 * 100) / 100;
+  const b = Math.round(y1 * 100) / 100;
+  const c = Math.round(x2 * 100) / 100;
+  const d = Math.round(y2 * 100) / 100;
+  /* 按坐标字典序排序，保证方向无关 */
+  const p1 = [a, b], p2 = [c, d];
+  const first  = (p1[0] < p2[0] || (p1[0] === p2[0] && p1[1] < p2[1])) ? p1 : p2;
+  const second = (first === p1) ? p2 : p1;
+  return first[0] + "," + first[1] + "," + second[0] + "," + second[1];
+}
+
+/* 获取某格子的第 i 条边的两个端点（世界坐标） */
+function edge_vertices(hid, i) {
+  const cell = CELLS[hid];
+  if (!cell) return null;
+  const j = (i + 1) % 6;
+  return {
+    x1: cell.x + VX[i], y1: cell.y + VY[i],
+    x2: cell.x + VX[j], y2: cell.y + VY[j],
+  };
+}
+
+/* 预先建立：所有格边的键 → {hid, i} 的映射，并建立邻接关系 */
+const ALL_EDGES = {};   // key → { hid, i }
+function build_all_edges() {
+  for (const hid_str in CELLS) {
+    const hid = parseInt(hid_str, 10);
+    for (let i = 0; i < 6; i++) {
+      const v = edge_vertices(hid, i);
+      if (!v) continue;
+      const key = edge_key(v.x1, v.y1, v.x2, v.y2);
+      if (!ALL_EDGES[key])
+        ALL_EDGES[key] = { hid: hid, i: i };
+    }
+  }
+}
+build_all_edges();
+
+/* ============================================================
+ * 标注数据
+ * ============================================================ */
+const annotations = {};   // key → { type, x1,y1,x2,y2 }
+
+/* ============================================================
+ * 画布 / 视图状态
+ * ============================================================ */
+const canvas = document.getElementById("cv");
+const ctx = canvas.getContext("2d");
+let bg_img = null;
+
+/* 视图变换：世界坐标 → 屏幕坐标 */
+let view = { scale: 1, offset_x: 0, offset_y: 0 };
+
+function world_to_screen(x, y) {
+  return {
+    x: (x - view.offset_x) * view.scale,
+    y: (y - view.offset_y) * view.scale,
+  };
+}
+function screen_to_world(x, y) {
+  return {
+    x: x / view.scale + view.offset_x,
+    y: y / view.scale + view.offset_y,
+  };
+}
+
+/* 高亮边 */
+let hover_edge_key = null;
+
+/* ============================================================
+ * 尺寸 / 重绘
+ * ============================================================ */
+function resize() {
+  const wrap = document.getElementById("canvas-wrap");
+  canvas.width = wrap.clientWidth;
+  canvas.height = wrap.clientHeight;
+  redraw();
+}
+
+function redraw() {
+  const W = canvas.width, H = canvas.height;
+  ctx.clearRect(0, 0, W, H);
+
+  /* 背景图 */
+  if (bg_img) {
+    const p0 = world_to_screen(0, 0);
+    const p1 = world_to_screen(bg_img.width, bg_img.height);
+    ctx.drawImage(bg_img, p0.x, p0.y, p1.x - p0.x, p1.y - p0.y);
+  } else {
+    ctx.fillStyle = "#2a2a2a";
+    ctx.fillRect(0, 0, W, H);
+  }
+
+  /* 六角格网格 */
+  ctx.strokeStyle = "rgba(255,255,255,0.12)";
+  ctx.lineWidth = 1;
+  for (const hid in CELLS) {
+    const c = CELLS[hid];
+    ctx.beginPath();
+    for (let i = 0; i < 6; i++) {
+      const p = world_to_screen(c.x + VX[i], c.y + VY[i]);
+      if (i === 0) ctx.moveTo(p.x, p.y);
+      else ctx.lineTo(p.x, p.y);
+    }
+    ctx.closePath();
+    ctx.stroke();
+  }
+
+  /* 已标注的格边 */
+  for (const key in annotations) {
+    const a = annotations[key];
+    const p1 = world_to_screen(a.x1, a.y1);
+    const p2 = world_to_screen(a.x2, a.y2);
+    ctx.strokeStyle = color_of(a.type);
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.moveTo(p1.x, p1.y);
+    ctx.lineTo(p2.x, p2.y);
+    ctx.stroke();
+  }
+
+  /* 高亮边 */
+  if (hover_edge_key && ALL_EDGES[hover_edge_key]) {
+    const e = ALL_EDGES[hover_edge_key];
+    const v = edge_vertices(e.hid, e.i);
+    const p1 = world_to_screen(v.x1, v.y1);
+    const p2 = world_to_screen(v.x2, v.y2);
+    ctx.strokeStyle = "#ffd700";
+    ctx.lineWidth = 5;
+    ctx.beginPath();
+    ctx.moveTo(p1.x, p1.y);
+    ctx.lineTo(p2.x, p2.y);
+    ctx.stroke();
+  }
+}
+
+function color_of(type) {
+  switch (type) {
+    case "river":      return "#4fc3f7";   // 蓝
+    case "strait":     return "#ba68c8";   // 紫
+    case "impassable": return "#e53935";   // 红
+    case "bridge":     return "#ffb300";   // 黄
+    default:           return "#ffffff";
+  }
+}
+
+/* ============================================================
+ * 鼠标交互
+ * ============================================================ */
+canvas.addEventListener("mousemove", evt => {
+  const rect = canvas.getBoundingClientRect();
+  const sx = evt.clientX - rect.left;
+  const sy = evt.clientY - rect.top;
+  const w = screen_to_world(sx, sy);
+
+  /* 找到最近的格边 */
+  let best_key = null, best_dist = Infinity;
+  for (const key in ALL_EDGES) {
+    const e = ALL_EDGES[key];
+    const v = edge_vertices(e.hid, e.i);
+    const d = point_seg_dist(w.x, w.y, v.x1, v.y1, v.x2, v.y2);
+    if (d < best_dist) { best_dist = d; best_key = key; }
+  }
+  /* 屏幕像素距离阈值：15px */
+  const threshold = 15 / view.scale;
+  if (best_dist > threshold) best_key = null;
+
+  if (best_key !== hover_edge_key) {
+    hover_edge_key = best_key;
+    redraw();
+  }
+});
+
+/* 点到线段距离 */
+function point_seg_dist(px, py, x1, y1, x2, y2) {
+  const dx = x2 - x1, dy = y2 - y1;
+  const len2 = dx * dx + dy * dy;
+  if (len2 === 0) return Math.hypot(px - x1, py - y1);
+  let t = ((px - x1) * dx + (py - y1) * dy) / len2;
+  t = Math.max(0, Math.min(1, t));
+  const cx = x1 + t * dx, cy = y1 + t * dy;
+  return Math.hypot(px - cx, py - cy);
+}
+
+/* 左键：标注 / 切换类型 */
+canvas.addEventListener("mousedown", evt => {
+  if (evt.button === 1) {
+    /* 中键：开始平移 */
+    evt.preventDefault();
+    start_pan(evt);
+    return;
+  }
+  if (evt.button === 2) {
+    /* 右键：删除 */
+    evt.preventDefault();
+    if (hover_edge_key && annotations[hover_edge_key]) {
+      delete annotations[hover_edge_key];
+      refresh_list();
+      redraw();
+    }
+    return;
+  }
+  if (evt.button !== 0) return;
+  if (!hover_edge_key) return;
+
+  const e = ALL_EDGES[hover_edge_key];
+  const v = edge_vertices(e.hid, e.i);
+  const type = document.getElementById("type-sel").value;
+
+  if (annotations[hover_edge_key]) {
+    /* 已存在：若类型不同则切换，否则删除 */
+    if (annotations[hover_edge_key].type === type)
+      delete annotations[hover_edge_key];
+    else
+      annotations[hover_edge_key].type = type;
+  } else {
+    annotations[hover_edge_key] = {
+      type: type,
+      x1: v.x1, y1: v.y1, x2: v.x2, y2: v.y2,
+    };
+  }
+  refresh_list();
+  redraw();
+});
+
+canvas.addEventListener("contextmenu", evt => evt.preventDefault());
+
+/* 滚轮缩放 */
+canvas.addEventListener("wheel", evt => {
+  evt.preventDefault();
+  const rect = canvas.getBoundingClientRect();
+  const sx = evt.clientX - rect.left;
+  const sy = evt.clientY - rect.top;
+  const before = screen_to_world(sx, sy);
+  const factor = evt.deltaY < 0 ? 1.15 : 1 / 1.15;
+  view.scale *= factor;
+  view.scale = Math.max(0.1, Math.min(8, view.scale));
+  const after = screen_to_world(sx, sy);
+  view.offset_x += before.x - after.x;
+  view.offset_y += before.y - after.y;
+  redraw();
+}, { passive: false });
+
+/* 中键平移 */
+let panning = false, pan_start = null;
+function start_pan(evt) {
+  panning = true;
+  pan_start = { x: evt.clientX, y: evt.clientY,
+                ox: view.offset_x, oy: view.offset_y };
+}
+window.addEventListener("mousemove", evt => {
+  if (!panning) return;
+  const dx = (evt.clientX - pan_start.x) / view.scale;
+  const dy = (evt.clientY - pan_start.y) / view.scale;
+  view.offset_x = pan_start.ox - dx;
+  view.offset_y = pan_start.oy - dy;
+  redraw();
+});
+window.addEventListener("mouseup", () => { panning = false; });
+
+/* ============================================================
+ * 背景图加载
+ * ============================================================ */
+document.getElementById("bg-file").addEventListener("change", evt => {
+  const f = evt.target.files[0];
+  if (!f) return;
+  const img = new Image();
+  img.onload = () => {
+    bg_img = img;
+    /* 自适应缩放：让地图充满画布 */
+    const wrap = document.getElementById("canvas-wrap");
+    const sx = wrap.clientWidth / img.width;
+    const sy = wrap.clientHeight / img.height;
+    view.scale = Math.min(sx, sy) * 0.95;
+    view.offset_x = (img.width - wrap.clientWidth / view.scale) / 2;
+    view.offset_y = (img.height - wrap.clientHeight / view.scale) / 2;
+    redraw();
+    set_status("已加载背景图：" + img.width + " × " + img.height);
+  };
+  img.src = URL.createObjectURL(f);
+});
+
+/* ============================================================
+ * 列表 / 状态
+ * ============================================================ */
+function refresh_list() {
+  const host = document.getElementById("edge-list");
+  host.textContent = "";
+  const keys = Object.keys(annotations).sort();
+  document.getElementById("count").textContent = keys.length;
+  for (const key of keys) {
+    const a = annotations[key];
+    const item = document.createElement("div");
+    item.className = "edge-item";
+    const left = document.createElement("span");
+    left.className = "key";
+    left.textContent = key;
+    const right = document.createElement("span");
+    right.className = "type";
+    right.textContent = a.type;
+    item.appendChild(left);
+    item.appendChild(right);
+    host.appendChild(item);
+  }
+}
+
+function set_status(s) {
+  document.getElementById("status").textContent = s;
+}
+
+/* ============================================================
+ * 导出 / 清空
+ * ============================================================ */
+document.getElementById("btn-export").addEventListener("click", () => {
+  const out = {};
+  for (const key in annotations) {
+    out[key] = { type: annotations[key].type };
+  }
+  const json = JSON.stringify(out, null, 2);
+  const blob = new Blob([json], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "hexside_data.json";
+  a.click();
+  URL.revokeObjectURL(url);
+  set_status("已导出 " + Object.keys(out).length + " 条格边数据。");
+});
+
+document.getElementById("btn-clear").addEventListener("click", () => {
+  if (!confirm("确定清空所有标注？")) return;
+  for (const k in annotations) delete annotations[k];
+  refresh_list();
+  redraw();
+  set_status("已清空。");
+});
+
+/* ============================================================
+ * 启动
+ * ============================================================ */
+resize();
+window.addEventListener("resize", resize);
+refresh_list();
+set_status("就绪。请先加载地图背景（map.png）。");
+</script>
+
+</body>
+</html>

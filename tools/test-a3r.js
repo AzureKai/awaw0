@@ -1,0 +1,61 @@
+"use strict"
+const assert = require("node:assert/strict")
+const R = require("../rules")
+const D = require("../data")
+const P = require("../rulesets")
+assert.deepEqual([1, 2, 3, 4].map(n => P.a3rCost("strb", n, 3)), [2, 3, 5, 6])
+assert.equal(P.a3rSrCapacity("us", { us: 220 }), 11)
+assert.equal(P.a3rSrCapacity("us"), 0)
+const berlin = D.all_hexes.find(x => D.hex_city_name[x] === "Berlin")
+const u = D.unit_name.findIndex((_, i) => D.unit_nation[i] === "de" && D.unit_type[i] === "inf")
+const id = "U" + String(u + 1).padStart(4, "0")
+for (const solo of [false, true]) {
+  let g = R.setup(4, "A3R Europe (Prototype)", { solo })
+  assert.equal(g.ruleset, "a3r")
+  assert.equal(g.strategic, true)
+  Object.assign(g, { state: "move", segment: "construction", phasing: "AX",
+    active: solo ? "Solo" : "AX" })
+  const view = () => R.view(g, g.active)
+  const act = (verb, arg) => { g = R.action(g, g.active, verb, arg) }
+  assert.match(view().prompt, /A3R/)
+  assert.equal(view().build.find(t => t.code === "sub").cost_per_cf, 1)
+  assert.equal(view().build.find(t => t.code === "asw").cost_per_cf, 2)
+  g.national_brp.de = 2
+  assert.ok(view().actions.build_naval.includes("de:sub:2"))
+  act("build_naval", "de:sub:3")
+  assert.equal(g.national_brp.de, 2)
+  act("build_naval", "de:sub:2")
+  assert.equal(g.national_brp.de, 0)
+  assert.equal(g.build_pending.cost, 2)
+  act("cancel_build")
+  assert.equal(g.national_brp.de, 2)
+  Object.assign(g, { state: "naval_redeployment", naval: [], air: [], airbases: [], nr_done: [] })
+  g.units.fill(16)
+  g.units[u] = berlin << 8 | 2
+  act("finish_nr")
+  assert.equal(view().sr_remaining.de, 9)
+  g.sr_sent[berlin] = 2 // AWAW's city quota must not constrain A3R.
+  g.sr_used.de = 9
+  assert.ok(!view().actions.select_redeploy?.includes(id))
+  act("select_redeploy", id)
+  assert.equal(g.selected, -1)
+  g.sr_used.de = 8
+  act("select_redeploy", id)
+  const target = view().actions.redeploy.find(x => !D.hex_red_city[+x] && !D.hex_brp[+x])
+  assert.match(view().prompt, /国家 SR 剩余 1/)
+  assert.ok(target, "A3R permits non-objective supplied destinations")
+  act("redeploy", target)
+  assert.equal(g.sr_used.de, 9)
+  assert.equal(g.sr_used.it, 0)
+  g = JSON.parse(JSON.stringify(g))
+  act("undo")
+  assert.equal(g.sr_used.de, 8)
+  act("redeploy", target)
+  act("finish_sr")
+  assert.notEqual(g.state, "final_tr")
+  assert.equal(view().turn_side, "AW")
+}
+const old = R.setup(4, "Europe", {})
+delete old.ruleset
+assert.equal(R.view(old, old.active).ruleset, "awaw")
+console.log("A3R：模式隔离、Solo、费用、国家 SR、非目标城、额度拒绝、撤回及旧存档兼容通过")

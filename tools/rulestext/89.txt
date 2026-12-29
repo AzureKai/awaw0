@@ -1,0 +1,70 @@
+Rule 89. THE FAR EAST
+
+ 89. THE FAR EAST 
+ 89.1 COMMUNIST CHINA 
+
+ 89.2 DUTCH EAST INDIES 
+
+ 89.3 FRENCH INDOCHINA 
+
+ 89.4 PHILIPPINES 
+
+ 89.5 THAILAND 
+
+ 89.1 COMMUNIST CHINA: 
+
+ 89.11 COMMUNIST CHINA: Communist China is a potential Russian minor ally which is independently at war with Japan. See 79 . 
+
+ 89.2 DUTCH EAST INDIES: 
+
+ 89.21 DUTCH EAST INDIES: The Dutch East Indies are a Dutch colony consisting of the islands of Aroe, Bali, Biak, Buru, the Celebes, Ceram, Flores, Halmahera, Java, Netherlands New Guinea, South Borneo, Sumatra, Sumbawa, Tanimbar and Timor.
+
+ 89.22 BRP VALUE: The Dutch East Indies are worth a total of 30 BRPs. Each of the three main areas which make up the colony may be conquered and controlled separately for BRP purposes as follows:
+
+ A. Java (10 BRPs), with its capital at Batavia.
+
+ B. Sumatra (10 BRPs), with its capital at Palembang.
+
+ C. South Borneo (10 BRPs), with its capital at Balikpapan.
+
+ 89.23 INITIAL JAPANESE CONQUEST AND HEX CONTROL: 
+
+ A. A Japanese declaration of war on either Britain or the United States puts Japan at war with the Dutch East Indies without the need for an additional
+declaration of war. Japan may not attack the Dutch East Indies without declaring war on either Britain or the United States.
+
+ B. 
+The initial Japanese conquest of Java, Sumatra and South Borneo gives Japan control of every hex in the Dutch East Indies at the end of the Japanese combat phase, other than hexes which contain Allied units ( 29.54 ). The initial Japanese conquest of Java, Sumatra and South Borneo does not give Japan control of any hexes other than those entered by Japanese units unless all three areas have been conquered.
+
+ 89.24 CONSIDERED A BRITISH ASSOCIATED MINOR COUNTRY: The Dutch East Indies become a British associated minor country during the second Allied player turn following the outbreak of war between Britain and Japan. Western Allied units may not enter the Dutch East Indies until it associates.
+
+ 89.25 DUTCH UNITS: Dutch forces are always placed on the board at the start of the game. Dutch units in the Dutch East Indies may not be rebuilt once they are eliminated. All Dutch units in the Dutch East Indies are eliminated when Palembang, Batavia and Balikpapan are occupied by Japan.
+
+ 89.26 OIL: Palembang and Brunei are oil centers, the control of which determines whether Japan has adequate oil supplies.
+
+ 89.3 FRENCH INDOCHINA: 
+
+ 89.31 FRENCH INDOCHINA: French Indochina is a French colony worth 10 BRPs, with its capital at Saigon. See 76 .
+
+ 89.4 PHILIPPINES: 
+
+ 89.41 PHILIPPINES: The Philippines are an American associated minor country consisting of Cebu, Leyte, Luzon, Mindanao, Mindoro, Negros, Palawan, Panay and Samar.
+
+ 89.42 BRP VALUE: The Philippines are worth 10 BRPs. The BRPs for the Philippines are included in the American Fall 1939 BRP total of 160 BRPs.
+
+ 89.43 INITIAL JAPANESE CONQUEST AND HEX CONTROL: The initial Japanese conquest of Manila gives Japan control of every hex in the Philippines at the end of the Japanese combat phase, including hexes which contain Allied units ( 29.54 ). All surviving Allied ground units in the Philippines are considered to have surrendered and are returned to their force pool; any American naval units in the Philippines are displaced.
+
+ 89.44 FORCES: Two Filipino 1-2 infantry units are placed on the board at the start of the Campaign Game and the Global War game. Until the Philippines are conquered, one 1-2 Filipino infantry unit may be rebuilt at no BRP cost each turn ( 84.47 ).
+
+ 89.5 THAILAND: 
+
+ 89.51 THAILAND: 
+
+ A. DIPLOMATIC STATUS: Thailand starts the game as a neutral minor country. Thailand associates with Japan when Japan declares war on Britain, provided Japan has occupied all of French Indochina on a previous turn. If Japan delays the occupation of French Indochina until after it declares war on Britain, Thailand associates with Japan in the turn following the Japanese occupation of French Indochina. If Japan does not declare war on Britain or does not occupy all of French Indochina, Thailand remains neutral unless attacked.
+
+ B. HEXES: All Thai hexes are deemed to have been controlled and fully supplied by Japan from the start of the Japanese player turn in which it declared war on Britain. Japan may thus operate air units out of Thailand and construct and use an airbase in a Thai hex in the turn in which it declares war on Britain. Until then, neither sides units may enter Thailand.
+
+ C. FORCES: The Thai forces consist of two 1-2 infantry units, which are placed on the board at the start of the game. Until Thailand is conquered by the Allies, one 1-2 Thai infantry unit may be rebuilt at no BRP cost each turn ( 84.47 ). Thai units may enter hexes adjacent to Thailand but may not attack Western Allied units.
+
+ D. STORM OVER ASIA DIPLOMATIC EFFECTS: Thailand's diplomatic alignment at the end of Storm Over Asia may affect the size and use of Thailand's forces, its economic value prior to the outbreak of war between Japan and the Western Allies, and whether Thailand associates with Japan ( Storm Over Asia transition rule 13.7).
+ 
+In classic A World at War , rule 89.51D does not apply.

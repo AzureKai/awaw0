@@ -1,0 +1,101 @@
+Rule 31. BRIDGEHEADS
+
+ 31. BRIDGEHEADS 
+ 31.1 OVERVIEW 
+
+ 31.2 PLACEMENT OF BRIDGEHEAD COUNTERS 
+
+ 31.3 WHEN BRIDGEHEADS ARE PLACED 
+
+ 31.4 REMOVAL OF BRIDGEHEAD COUNTERS 
+
+ 31.5 STACKING IN BRIDGEHEADS 
+
+ 31.6 COMBAT EFFECTS 
+
+ 31.7 SUPPLY 
+
+ 31.1 OVERVIEW: 
+
+ 31.11 BRIDGEHEAD COUNTERS: There is no limit to the number of bridgehead counters which may be used.
+
+ 31.12 PLACEMENT: 
+Bridgehead counters may be placed during the movement phase (overruns across rivers or crossing arrows) or the combat phase (seaborne invasions; cross-river or crossing arrow attacks), provided the requirements for placement are met ( 31.2 and 31.3 ).
+
+ 31.13 REMOVAL: Bridgehead counters must be removed if their hex comes under enemy control, if they are isolated or when they are no longer relevant to play ( 31.4 ).
+
+ 31.14 EFFECTS: Bridgeheads permit overstacking ( 31.5 ), affect combat in some circumstances ( 31.6 ) and allow supply if created by a seaborne invasion ( 31.7 ).
+
+ 31.2 PLACEMENT OF BRIDGEHEAD COUNTERS: 
+
+ 31.21 REQUIREMENTS: A bridgehead counter may, at the attacker's option, be placed on a hex in the following circumstances: Q&A 
+
+ 31.22 SEABORNE INVASIONS: 
+A bridgehead counter may be placed on a beach hex or one-hex island occupied by a surviving, attacking invading unit (airdropped units, the advance of adjacent units and invasions of ports by commandos do not suffice); provided either of conditions 31.22A or B is met:
+
+ A. 
+The hex was not under friendly control when invaded, whether or not it contained a defending unit; or
+
+ B. 
+The hex was a friendly hex the invader could not possibly fully supply during initial supply determination of its player turn. A partially supplied hex would qualify because the placement of a bridgehead counter provides unlimited supply ( 30.25 ).
+
+ 31.221 A bridgehead may not be placed for supply purposes in a supply zone which contained a hex which was capable of receiving sea supply during the preceding initial supply determination segment, even if the presence of enemy air and naval units made such sea supply a practical impossibility.
+
+ 31.23 RIVER CROSSINGS: A bridgehead counter may be placed on a cross-river hex or crossing arrow hex successfully occupied by a ground combat attack, provided no attacking units were already across the river or crossing arrow adjacent to the hex in question (EXCEPTION: Dropped airborne units). A bridgehead counter may be placed in Maginot or West Wall hexes if all the non-airborne attacking units were on the other side of the Rhine. Bridgeheads may not be placed as a result of attrition combat.
+ The effect of rule 31.23 is simple: bridgeheads may be placed when the defending units received a +1 DM for a river or crossing arrow, or where they failed to receive this +1 DM only because they were simultaneously attacked by dropped airborne units.
+
+ 31.24 OVERRUNS: A bridgehead counter may be placed on a hex entered as a result of an overrun, provided the overrun was conducted across a river or crossing arrow.
+
+ 31.3 WHEN BRIDGEHEADS ARE PLACED: 
+
+ 31.31 OVERRUNS: 
+Where a bridgehead is created by an overrun, a bridgehead counter may be placed on the board immediately after the conclusion of the overrun.
+
+ 31.32 ATTACKS: 
+Where a bridgehead is created by a seaborne invasion, cross-river or crossing arrow attack, the attacker may place the bridgehead counter on the board immediately after its first surviving ground unit occupies the eligible hex. The attacker may then continue to advance other eligible units into the bridgehead hex, up to the bridgehead stacking limit. An attacker that chooses not to place a bridgehead counter in an eligible hex may not later change its mind and place one there.
+
+ 31.4 REMOVAL OF BRIDGEHEAD COUNTERS: 
+
+ 31.41 REMOVAL COMPULSORY: 
+A bridgehead counter must be removed, including in the turn it was placed, in the following circumstances: 
+
+ A. ENEMY CONTROL: 
+A bridgehead is immediately removed if it comes under enemy control.
+
+ B. ISOLATION: 
+A bridgehead is removed at the end of the owning player's post-combat supply determination segment if it fails to receive full or partial supply.
+
+ C. SUPERFLUOUS: 
+A bridgehead is removed at the end of the owning player's turn if both the following conditions are met:
+
+ the bridgehead was placed as a result of a cross-river or crossing arrow attack or, if placed as a result of a seaborne invasion, is not required to trace full or partial sea supply into its hex, because it was placed on a one-hex island, on a beach hex containing a port or on a beach hex in a supply zone containing a port; and
+
+ there are no enemy units of any type within air range (Europe: four hexes; Pacific: three hexes) of the bridgehead by land.
+
+ 31.5 STACKING IN BRIDGEHEADS: 
+
+ 31.51 OVERSTACKING PERMITTED: Up to five ground units, plus up to three specialized units, may stack in a hex containing a bridgehead (EXCEPTION: Bridgehead counters do not increase the stacking capacity of Pacific one-hex islands - 12.13 ).
+
+ 31.52 EFFECTS OF BRIDGEHEAD REMOVAL: Any ground units overstacked at the end of the owner's player turn as a result of the removal of a bridgehead are eliminated. The owner chooses which units are eliminated.
+
+ 31.6 COMBAT EFFECTS: 
+
+ 31.61 ATTACKS FROM BRIDGEHEADS: Only two ground units may attack out of a bridgehead during offensive ground combat (EXCEPTIONS: Airborne, Chindits, marines, commandos, armor units in a breakthrough hex and Russian 3-3 infantry units designated as shock armies).
+
+ 31.62 OVERSTACKED UNITS COUNTED FOR ATTRITIONS: All the ground units in a bridgehead are counted if otherwise eligible to participate in attrition combat. If a bridgehead is adjacent to two fronts, some of the units may make an offensive attack on one front while the remainder are counted for attrition on the other front.
+
+ 31.63 DEFENSE AGAINST ATTACKS: 
+
+ A. 
+All the ground units in a bridgehead defend against enemy offensive attacks.
+
+ B. 
+Infantry and replacement units defending in bridgeheads are not subject to a negative DM when attacked by exploiting armor ( 15.33A ), if their CTL is zero or less ( 15.33C ) or when subject to a "7" or higher winter effect ( 15.33I ).
+
+ 31.64 ATTRITION OCCUPATION: Bridgeheads placed as a result of attacking across a river or crossing-arrow may not be selected for attrition occupation. This benefit does not apply to bridgeheads placed as a result of a seaborne invasion, which may be selected for attrition occupation ( 14.62C ).
+
+ 31.7 SUPPLY: 
+
+ 31.71 UNLIMITED SUPPLY SOURCE FOR TURN OF PLACEMENT: A bridgehead placed by seaborne invasion is an unlimited supply source during post-combat supply determination of the player turn in which it is placed ( 30.25 ).
+
+ 31.72 SEA SUPPLY TO BRIDGEHEADS: Sea supply lines may be traced into bridgeheads in the same manner as to ports.

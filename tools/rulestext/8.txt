@@ -1,0 +1,42 @@
+Rule 8. SEQUENCE OF PLAY
+
+ 8. SEQUENCE OF PLAY 
+ 8.1 GAME TURNS 
+
+ 8.2 PLAYER TURNS 
+
+ 8.3 YEAR START SEQUENCE 
+
+ 8.4 SEQUENCE OF PLAY AID 
+
+ 8.1 GAME TURNS: 
+
+ 8.11 GAME TURN CONSISTS OF TWO PLAYER TURNS: Each game turn consists of a research phase, followed by an Axis, then an Allied, player turn.
+
+ 8.12 AXIS ALWAYS MOVE FIRST: The Axis, including a neutral Italy and Japan, move first in every game turn.
+
+ 8.13 MINOR COUNTRIES: Minor countries which survive an attack by a hostile major power move at the same time as the opposing alliance, whether or not they immediately associate with a major power ( 82.81 , 82.82 ). When Rumania and Finland engage in a border war with Russia they move at the same time as the Axis.
+
+ 8.2 PLAYER TURNS: 
+
+ 8.21 The highlights of each player turn are summarized below:
+
+ 8.22 DIPLOMACY: Each alliance faction may attempt to influence eligible major powers and minor countries. DPs allocated during the YSS are normally triggered during the diplomatic phase.
+
+ 8.23 DECLARATIONS OF WAR: Each major power announces any declarations of war it is making that turn and immediately pays the BRP cost associated with each declaration of war. The forces of minor countries which have been subject to a declaration of war are then set up by an opponent of the major power which made the declaration of war.
+
+ 8.24 MOVEMENT: Movement of units takes place. Supply is determined during the movement phase. Oil shipments and BRP grants may be made. BRP expenditures are incurred during the movement and combat phases when offensive operations are carried out.
+
+ 8.25 COMBAT: After all movement is completed, combat takes place. All offensive combat, including limited offensive operations and exploitation movement and combat, is resolved before attrition combat. Post-combat supply is determined; oil shipments and BRP grants may be made.
+
+ 8.26 UNIT CONSTRUCTION: After post-combat adjustments, including the removal of unsupplied units, unbuilt units may be constructed ( 27 ).
+
+ 8.27 REDEPLOYMENTS: During the redeployment phase, units may be tactically, navally and strategically redeployed (TRed, NRed and SRed - 28 ).
+
+ 8.3 YEAR START SEQUENCE: 
+
+ 8.3 YEAR START SEQUENCE: At the start of every year (after the winter game turn), the BRP bases and levels of each major power are recalculated ( 35 ).
+
+ 8.4 SEQUENCE OF PLAY AID: 
+
+ 8.41 DETAILED SEQUENCE OF PLAY: The detailed Sequence of Play player aid should be consulted by players regularly during play.
